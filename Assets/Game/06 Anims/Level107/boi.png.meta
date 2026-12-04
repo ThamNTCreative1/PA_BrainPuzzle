@@ -1,0 +1,1586 @@
+fileFormatVersion: 2
+guid: c5b8f55e5e4cac6468e7d4a6f0bc0133
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3630241232046731517
+    second: boi_0
+  - first:
+      213: -5599656226839530538
+    second: boi_1
+  - first:
+      213: -339433591429503029
+    second: boi_2
+  - first:
+      213: 9214772379429294060
+    second: boi_3
+  - first:
+      213: -3144961788385881386
+    second: boi_4
+  - first:
+      213: 4630493025863787463
+    second: boi_5
+  - first:
+      213: 693012177478665591
+    second: boi_6
+  - first:
+      213: 8500635653034604297
+    second: boi_7
+  - first:
+      213: -6328284876832981772
+    second: boi_8
+  - first:
+      213: 4667808935399591796
+    second: boi_9
+  - first:
+      213: -2404672971637613945
+    second: boi_10
+  - first:
+      213: -885258810001082806
+    second: boi_11
+  - first:
+      213: 2888312379035636725
+    second: boi_12
+  - first:
+      213: -8204273370350923205
+    second: boi_13
+  - first:
+      213: -2627301017570209833
+    second: boi_14
+  - first:
+      213: 3535320243871125217
+    second: boi_15
+  - first:
+      213: 4726499128549993331
+    second: boi_16
+  - first:
+      213: -7463467350949923716
+    second: boi_17
+  - first:
+      213: 5824741641051975490
+    second: boi_18
+  - first:
+      213: -5435715885575592507
+    second: boi_19
+  - first:
+      213: 8250135564506723201
+    second: boi_20
+  - first:
+      213: -1035243370011292720
+    second: boi_21
+  - first:
+      213: 8201066073744093724
+    second: boi_22
+  - first:
+      213: 6090071672461930067
+    second: boi_23
+  - first:
+      213: 3221671184205861311
+    second: boi_24
+  - first:
+      213: -6226946644882547403
+    second: boi_25
+  - first:
+      213: 9154268150098887536
+    second: boi_26
+  - first:
+      213: 2738401693869759888
+    second: boi_27
+  - first:
+      213: 3006549371287044727
+    second: boi_28
+  - first:
+      213: -6052238588769285032
+    second: boi_29
+  - first:
+      213: 3635561167797534719
+    second: boi_30
+  - first:
+      213: -2199742744697956282
+    second: boi_31
+  - first:
+      213: -4537786211088400999
+    second: boi_32
+  - first:
+      213: 1566056495343574733
+    second: boi_33
+  - first:
+      213: 1495978065116344649
+    second: boi_34
+  - first:
+      213: 7012011127833257065
+    second: boi_35
+  - first:
+      213: 4486211537410602136
+    second: boi_36
+  - first:
+      213: 2362049104071969288
+    second: boi_37
+  - first:
+      213: 2284472819610704551
+    second: boi_38
+  - first:
+      213: -6277165464642610977
+    second: boi_39
+  - first:
+      213: -8338201321174019566
+    second: boi_40
+  - first:
+      213: 9094150128121662141
+    second: boi_41
+  - first:
+      213: -824347298196730973
+    second: boi_42
+  - first:
+      213: -8650133457674414106
+    second: boi_43
+  - first:
+      213: -623656980824342770
+    second: boi_44
+  - first:
+      213: 3058800315696764562
+    second: boi_45
+  - first:
+      213: 184904098059088819
+    second: boi_46
+  - first:
+      213: -4750353576893500304
+    second: boi_47
+  - first:
+      213: -9223196910509933613
+    second: boi_48
+  - first:
+      213: -2581860711358944784
+    second: boi_49
+  - first:
+      213: -338505247813054974
+    second: boi_50
+  - first:
+      213: 7331047575082019896
+    second: boi_51
+  - first:
+      213: 4525362251961229742
+    second: boi_52
+  - first:
+      213: -2798383387881578909
+    second: boi_53
+  - first:
+      213: -480401590841584
+    second: boi_54
+  - first:
+      213: 796840395325211579
+    second: boi_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boi_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 377
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df03f1daa25316230800000000000000
+      internalID: 3630241232046731517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 377
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3fce674560a42b0800000000000000
+      internalID: -5599656226839530538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 377
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7620e62f61a4bf0800000000000000
+      internalID: -339433591429503029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_3
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 377
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefc6f938a271ef70800000000000000
+      internalID: 9214772379429294060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_4
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 377
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2151b8ae9da54d0800000000000000
+      internalID: -3144961788385881386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_5
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 377
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3e885afd0d24040800000000000000
+      internalID: 4630493025863787463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_6
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 346
+        width: 20
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775c2a757e21e9900800000000000000
+      internalID: 693012177478665591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_7
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 383
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907f520961358f570800000000000000
+      internalID: 8500635653034604297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_8
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 344
+        width: 21
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcb4e6ee6a6d28a0800000000000000
+      internalID: -6328284876832981772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_9
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 264
+        width: 458
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f03e1ee7367c040800000000000000
+      internalID: 4667808935399591796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_10
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 259
+        width: 32
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a9e8c3ca2e0aed0800000000000000
+      internalID: -2404672971637613945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_11
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 260
+        width: 163
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46b9977dcde6b3f0800000000000000
+      internalID: -885258810001082806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_12
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 249
+        width: 197
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f358c84ec8551820800000000000000
+      internalID: 2888312379035636725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_13
+      rect:
+        serializedVersion: 2
+        x: 2306
+        y: 377
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32590876d0942e80800000000000000
+      internalID: -8204273370350923205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_14
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 211
+        width: 78
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df84b105a3f98bd0800000000000000
+      internalID: -2627301017570209833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_15
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 213
+        width: 36
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee8f27e70bff0130800000000000000
+      internalID: 3535320243871125217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_16
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 211
+        width: 78
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b6a645ae5e79140800000000000000
+      internalID: 4726499128549993331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_17
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 288
+        width: 169
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7477e9ccff6c6890800000000000000
+      internalID: -7463467350949923716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_18
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 250
+        width: 57
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f245769a3a5d050800000000000000
+      internalID: 5824741641051975490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_19
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 252
+        width: 458
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5a154a3357094b0800000000000000
+      internalID: -5435715885575592507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_20
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 309
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1837d37b59e5e7270800000000000000
+      internalID: 8250135564506723201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_21
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 344
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db0662d3a312a1f0800000000000000
+      internalID: -1035243370011292720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_22
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 339
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c123609942a00d170800000000000000
+      internalID: 8201066073744093724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_23
+      rect:
+        serializedVersion: 2
+        x: 2116
+        y: 226
+        width: 170
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e23c56be7448450800000000000000
+      internalID: 6090071672461930067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_24
+      rect:
+        serializedVersion: 2
+        x: 2289
+        y: 335
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1d3b57fdca5bc20800000000000000
+      internalID: 3221671184205861311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_25
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 205
+        width: 127
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d177ca4017599a0800000000000000
+      internalID: -6226946644882547403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_26
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 205
+        width: 127
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0730151916e7a0f70800000000000000
+      internalID: 9154268150098887536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_27
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 287
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d5f67f4d1c00620800000000000000
+      internalID: 2738401693869759888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_28
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 287
+        width: 21
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7720d3b49b869b920800000000000000
+      internalID: 3006549371287044727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_29
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 309
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85cce74d111220ca0800000000000000
+      internalID: -6052238588769285032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_30
+      rect:
+        serializedVersion: 2
+        x: 2093
+        y: 320
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffb6cdbe9b147230800000000000000
+      internalID: 3635561167797534719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_31
+      rect:
+        serializedVersion: 2
+        x: 2289
+        y: 283
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6481901e0a1f871e0800000000000000
+      internalID: -2199742744697956282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_32
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 1
+        width: 150
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99df865bb7b8601c0800000000000000
+      internalID: -4537786211088400999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_33
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 287
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce952fc510cbb510800000000000000
+      internalID: 1566056495343574733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_34
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 249
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941390bcf18c2c410800000000000000
+      internalID: 1495978065116344649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_35
+      rect:
+        serializedVersion: 2
+        x: 2052
+        y: 249
+        width: 57
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964669338faaf4160800000000000000
+      internalID: 7012011127833257065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_36
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 196
+        width: 158
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8943e92df99324e30800000000000000
+      internalID: 4486211537410602136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_37
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 196
+        width: 158
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a4d3e352fa7c020800000000000000
+      internalID: 2362049104071969288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_38
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 266
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa5eeffce314bf10800000000000000
+      internalID: 2284472819610704551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_39
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 259
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd890ab844703e8a0800000000000000
+      internalID: -6277165464642610977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_40
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 267
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212dab97312c84c80800000000000000
+      internalID: -8338201321174019566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_41
+      rect:
+        serializedVersion: 2
+        x: 2306
+        y: 270
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbac3c0db59e43e70800000000000000
+      internalID: 9094150128121662141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_42
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 6
+        width: 462
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab4e67ff745f84f0800000000000000
+      internalID: -824347298196730973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_43
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 1
+        width: 258
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7589b537d84f780800000000000000
+      internalID: -8650133457674414106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_44
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 6
+        width: 846
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fb54cb7435857f0800000000000000
+      internalID: -623656980824342770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_45
+      rect:
+        serializedVersion: 2
+        x: 2290
+        y: 224
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29655ff4eaa037a20800000000000000
+      internalID: 3058800315696764562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_46
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 171
+        width: 164
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3735a2c49e09200800000000000000
+      internalID: 184904098059088819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_47
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 104
+        width: 158
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074b1cb179a531eb0800000000000000
+      internalID: -4750353576893500304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_48
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 46
+        width: 127
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db3397c64f900080800000000000000
+      internalID: -9223196910509933613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_49
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 46
+        width: 127
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9a9efbc536b2cd0800000000000000
+      internalID: -2581860711358944784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_50
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 104
+        width: 158
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e4f7545436d4bf0800000000000000
+      internalID: -338505247813054974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_51
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 171
+        width: 164
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ca0409dec1db560800000000000000
+      internalID: 7331047575082019896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_52
+      rect:
+        serializedVersion: 2
+        x: 2113
+        y: 1
+        width: 222
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea16c14edf05dce30800000000000000
+      internalID: 4525362251961229742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_53
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 9
+        width: 78
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ed6fb92252a29d0800000000000000
+      internalID: -2798383387881578909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_54
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1
+        width: 36
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f04d9c31b4efff0800000000000000
+      internalID: -480401590841584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boi_55
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 9
+        width: 78
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb38a022e12fe0b00800000000000000
+      internalID: 796840395325211579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boi_0: 3630241232046731517
+      boi_1: -5599656226839530538
+      boi_10: -2404672971637613945
+      boi_11: -885258810001082806
+      boi_12: 2888312379035636725
+      boi_13: -8204273370350923205
+      boi_14: -2627301017570209833
+      boi_15: 3535320243871125217
+      boi_16: 4726499128549993331
+      boi_17: -7463467350949923716
+      boi_18: 5824741641051975490
+      boi_19: -5435715885575592507
+      boi_2: -339433591429503029
+      boi_20: 8250135564506723201
+      boi_21: -1035243370011292720
+      boi_22: 8201066073744093724
+      boi_23: 6090071672461930067
+      boi_24: 3221671184205861311
+      boi_25: -6226946644882547403
+      boi_26: 9154268150098887536
+      boi_27: 2738401693869759888
+      boi_28: 3006549371287044727
+      boi_29: -6052238588769285032
+      boi_3: 9214772379429294060
+      boi_30: 3635561167797534719
+      boi_31: -2199742744697956282
+      boi_32: -4537786211088400999
+      boi_33: 1566056495343574733
+      boi_34: 1495978065116344649
+      boi_35: 7012011127833257065
+      boi_36: 4486211537410602136
+      boi_37: 2362049104071969288
+      boi_38: 2284472819610704551
+      boi_39: -6277165464642610977
+      boi_4: -3144961788385881386
+      boi_40: -8338201321174019566
+      boi_41: 9094150128121662141
+      boi_42: -824347298196730973
+      boi_43: -8650133457674414106
+      boi_44: -623656980824342770
+      boi_45: 3058800315696764562
+      boi_46: 184904098059088819
+      boi_47: -4750353576893500304
+      boi_48: -9223196910509933613
+      boi_49: -2581860711358944784
+      boi_5: 4630493025863787463
+      boi_50: -338505247813054974
+      boi_51: 7331047575082019896
+      boi_52: 4525362251961229742
+      boi_53: -2798383387881578909
+      boi_54: -480401590841584
+      boi_55: 796840395325211579
+      boi_6: 693012177478665591
+      boi_7: 8500635653034604297
+      boi_8: -6328284876832981772
+      boi_9: 4667808935399591796
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

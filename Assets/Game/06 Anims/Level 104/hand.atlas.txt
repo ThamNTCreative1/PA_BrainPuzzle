@@ -1,0 +1,16 @@
+hand.png
+size:648,216
+filter:Linear,Linear
+pma:true
+hand
+bounds:500,100,143,113
+offsets:1,2,146,117
+hummer
+bounds:500,21,141,77
+offsets:3,3,147,83
+pit
+bounds:2,47,272,166
+offsets:4,4,280,174
+vacham
+bounds:276,2,211,222
+rotate:90

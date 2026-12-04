@@ -1,0 +1,14 @@
+door.png
+size:1456,260
+filter:Linear,Linear
+pma:true
+G_fx
+bounds:1169,110,148,284
+offsets:3,6,154,295
+rotate:90
+door_blue
+bounds:2,131,127,1165
+rotate:90
+door_pink
+bounds:2,2,127,1165
+rotate:90
