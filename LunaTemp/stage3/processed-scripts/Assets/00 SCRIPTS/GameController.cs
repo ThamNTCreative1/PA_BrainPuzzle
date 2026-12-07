@@ -14,6 +14,7 @@ public class GameController : MonoBehaviour
     [SerializeField] private GameObject failScene;
 
     [SerializeField] private AudioClip stepSound;
+    [SerializeField, Range(0f, 1f)] private float stepSoundVolume = 1f;
     [SerializeField] private bool complete;
     public bool IsComplete { get { return complete; } }
     public bool HasWon { get { return complete && currentStep >= maxStep; } }
@@ -96,7 +97,7 @@ public class GameController : MonoBehaviour
         currentStepText.text = currentStep.ToString();
         slider.value = (float)currentStep / maxStep;
         MovePlayed?.Invoke();
-        AudioController.Ins.PlaySFX(stepSound);
+        AudioController.Ins.PlaySFX(stepSound, stepSoundVolume);
         if (!complete && currentStep >= maxStep) Complete(DelayComplete);
     }
     private void ShowLast()
@@ -119,12 +120,12 @@ public class GameController : MonoBehaviour
         AudioController.Ins.PlayMusic();
         ShowSub(startSub, 0);
     }
-    public void ShowSub(string text, float delay)
+    public void ShowSub(string text, float delay, AudioSource voice = null)
     {
         if (hideSubtitles || string.IsNullOrEmpty(text)) return;
         if (subCoroutine != null) StopCoroutine(subCoroutine);
 
-        subCoroutine = StartCoroutine(ActiveSub(text, delay));
+        subCoroutine = StartCoroutine(ActiveSub(text, delay, voice));
     }
     public Action OnEnd;
     public Action OnComplete;
@@ -146,12 +147,17 @@ public class GameController : MonoBehaviour
         MovePlayed?.Invoke();
     }
     public Action<bool> SetLockPlay;
-    private IEnumerator ActiveSub(string text, float delay)
+    private IEnumerator ActiveSub(string text, float delay, AudioSource voice)
     {
-        yield return new WaitForSeconds(delay);
+        if (delay > 0f) yield return new WaitForSeconds(delay);
         subText.text = text;
         sub.gameObject.SetActive(true);
-        yield return new WaitForSeconds(subTime);
+        if (voice && voice.clip)
+        {
+            yield return null;
+            while (voice && voice.isPlaying) yield return null;
+        }
+        else yield return new WaitForSeconds(subTime);
         sub.gameObject.SetActive(false);
     }
     private IEnumerator CompleteAfterTime(float delay)

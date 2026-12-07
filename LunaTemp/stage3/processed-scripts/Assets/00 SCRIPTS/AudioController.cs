@@ -54,9 +54,10 @@ public class AudioController : MonoBehaviour
         }
         return CreatNewSource();
     }
-    public void PlaySFX(AudioClip clip)
+    public void PlaySFX(AudioClip clip, float volume = 1f)
     {
         AudioSource source = GetFreeSource();
+        source.volume = volume;
         source.PlayOneShot(clip);
     }
 

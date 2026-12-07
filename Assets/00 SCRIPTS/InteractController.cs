@@ -163,7 +163,7 @@ public struct ItemDrag
     public GameObject DragArea;
     public GameObject Item;
     public RectTransform Icon;
-    public readonly bool IsEmpty => !Item || !Icon;
+    public bool IsEmpty => !Item || !Icon;
     public void ClearItem()
     {
         DragArea = null;

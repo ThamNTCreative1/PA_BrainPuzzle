@@ -7,9 +7,6 @@ public class LunaController : MonoBehaviour
 {
     [LunaPlaygroundField("Time Play")] public float TimePlay;
     [LunaPlaygroundField("Count Play")] public int CountPlay;
-    [LunaPlaygroundField("Try Again Limit")] public int TryAgainLimit = 1;
-    [SerializeField] private Button tryAgain;
-    private int retriesUsed;
     [LunaPlaygroundField("BG Color")] public Color BGColor;
     [LunaPlaygroundField("Game BG Color")] public Color GameBGColor;
     [LunaPlaygroundField("Level Text Color")] public Color LevelTextColor;
@@ -34,12 +31,13 @@ public class LunaController : MonoBehaviour
     private void UpdateCount()
     {
         count++;
-        if (count >= CountPlay) ShowEndCard();
+        if (count - 1 != Mathf.Max(0, CountPlay)) return;
+        ShowEndCard();
+        ClickCTA();
     }
     void Awake()
     {
         CTA.ForEach(b => b.onClick.AddListener(ClickCTA));
-        if (tryAgain) tryAgain.onClick.AddListener(OnTryAgain);
         endCard.gameObject.SetActive(false);
 
         BGImage.color = BGColor;
@@ -67,26 +65,7 @@ public class LunaController : MonoBehaviour
     {
         GameController.Ins.MovePlayed += UpdateCount;
         GameController.Ins.OnEnd += () => complete = true;
-        if (tryAgain) GameController.Ins.OnComplete += CheckRetryLimit;
         StartCoroutine(EndGame());
-    }
-
-    private void CheckRetryLimit()
-    {
-        if (!GameController.Ins.HasWon && retriesUsed >= TryAgainLimit) ShowEndCard();
-    }
-
-    private void OnTryAgain()
-    {
-        if (endCard.gameObject.activeSelf || !GameController.Ins.IsComplete || GameController.Ins.HasWon) return;
-        if (retriesUsed >= TryAgainLimit)
-        {
-            ShowEndCard();
-            return;
-        }
-        retriesUsed++;
-        complete = false;
-        GameController.Ins.RestartAttempt();
     }
 
     private IEnumerator EndGame()

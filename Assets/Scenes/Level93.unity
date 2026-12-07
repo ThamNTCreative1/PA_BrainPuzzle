@@ -1206,8 +1206,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   TimePlay: 85
   CountPlay: 20
-  TryAgainLimit: 1
-  tryAgain: {fileID: 6065706190891174513}
   BGColor: {r: 1, g: 0.7311321, b: 0.7311321, a: 1}
   GameBGColor: {r: 1, g: 1, b: 1, a: 1}
   LevelTextColor: {r: 0.5686275, g: 0.2901961, b: 0.1764706, a: 1}
@@ -1226,6 +1224,7 @@ MonoBehaviour:
   subBG: {fileID: 1224859814}
   endCard: {fileID: 1366412942}
   CTA:
+  - {fileID: 6065706190891174513}
   - {fileID: 1366412939}
   - {fileID: 821271922}
   - {fileID: 328672855}

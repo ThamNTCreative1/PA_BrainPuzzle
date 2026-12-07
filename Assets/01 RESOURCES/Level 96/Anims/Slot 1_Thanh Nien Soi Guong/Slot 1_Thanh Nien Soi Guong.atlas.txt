@@ -1,0 +1,19 @@
+Slot 1_Thanh Nien Soi Guong.png
+size:480,572
+filter:Linear,Linear
+pma:true
+dude1_after
+bounds:128,75,117,495
+dude1_arm_F
+bounds:128,2,71,147
+rotate:90
+dude1_body
+bounds:2,63,124,507
+dude1_forerarm_B
+bounds:277,21,102,102
+dude1_upperarm_B
+bounds:381,31,92,79
+offsets:1,1,94,81
+rotate:90
+mirror
+bounds:247,125,229,445

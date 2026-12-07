@@ -1,0 +1,24 @@
+Slot 6,1_Thanh Nien Ngoai Cua.png
+size:1000,516
+filter:Linear,Linear
+pma:true
+BG_B
+bounds:2,190,323,533
+offsets:201,680,1082,1213
+rotate:90
+dude6
+bounds:537,217,296,458
+rotate:90
+dude6_after
+bounds:2,10,178,474
+rotate:90
+shake_fx
+bounds:537,2,213,446
+offsets:1,1,215,448
+rotate:90
+sign_fx
+bounds:478,166,24,22
+offsets:1,1,26,24
+tear_fx
+bounds:985,204,10,11
+offsets:1,1,12,13

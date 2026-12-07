@@ -1,0 +1,16 @@
+Slot 6_Tap Canh Cua.png
+size:740,324
+filter:Linear,Linear
+pma:true
+door_closed
+bounds:2,83,236,511
+offsets:1,1,238,513
+rotate:90
+door_opened
+bounds:2,2,71,610
+offsets:2,1,74,612
+rotate:90
+impact_fx
+bounds:515,75,244,223
+offsets:1,1,246,225
+rotate:90

@@ -110,7 +110,7 @@ public struct Anim
     public bool UnlockPlay;
     public bool ChangeSkin;
     [SpineSkin(dataField = "skeletonSkin")] public string KeySkin;
-    public readonly bool IsEmpty => KeyAnim == null || KeyAnim == string.Empty;
+    public bool IsEmpty => KeyAnim == null || KeyAnim == string.Empty;
 }
 [System.Serializable]
 public struct Sound
@@ -125,5 +125,5 @@ public struct DropAction
     public float DelayTime;
     public List<Anim> AnimNormal;
     public List<Anim> AnimSpecial;
-    public readonly bool IsEmpty => !Item;
+    public bool IsEmpty => !Item;
 }
