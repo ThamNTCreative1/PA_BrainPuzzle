@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "5b44dfd2230fe054ca8da1b65d37e310",
     "applicationID": 29138,
-    "creativeName": "C1_2612_TamNTM_BEQ_V42_NgocNDL",
+    "creativeName": "C1_2612_TamNTM_BEQ_V43_NgocNDL",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -81,7 +81,7 @@
             "externalJSLibraries": [],
             "scriptingDefines": [],
             "msbuildVersion": "18.8",
-            "monoVersion": "10.0.10",
+            "monoVersion": "10.0.15",
             "dotnetVersion": ""
         },
         "assets": {
@@ -129,9 +129,11 @@
             ]
         },
         "scenes": [
+            "Assets/Scenes/Level111.unity"
+        ],
+        "disabledScenes": [
             "Assets/Scenes/Level114.unity"
         ],
-        "disabledScenes": [],
         "startupScene": 0,
         "packages": {
             "default": {
@@ -9079,10 +9081,6 @@
                 "excluded": false
             },
             {
-                "name": "Spine.UnityColor",
-                "excluded": true
-            },
-            {
                 "name": "Spine.IHasRendererObject",
                 "excluded": true
             },
@@ -9152,6 +9150,10 @@
             },
             {
                 "name": "MakeoverItem",
+                "excluded": false
+            },
+            {
+                "name": "PartyItem",
                 "excluded": false
             }
         ],
@@ -15812,7 +15814,7 @@
                     },
                     {
                         "name": "PingPong",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SmoothDamp",
@@ -16020,7 +16022,7 @@
                     },
                     {
                         "name": "center#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "center#set",
@@ -16064,7 +16066,7 @@
                     },
                     {
                         "name": "size#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "size#set",
@@ -17482,7 +17484,7 @@
                     },
                     {
                         "name": "position#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "lossyScale#get",
@@ -17610,7 +17612,7 @@
                     },
                     {
                         "name": "TransformPoint$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TransformPoint",
@@ -19628,7 +19630,7 @@
                     },
                     {
                         "name": "raycastTarget#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -19758,7 +19760,7 @@
                     },
                     {
                         "name": "maskable#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "rootCanvasRect#get",
@@ -19848,7 +19850,7 @@
                     },
                     {
                         "name": "sprite#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "overrideSprite#get",
@@ -23644,7 +23646,7 @@
                     },
                     {
                         "name": "rect#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "border#get",
@@ -27861,6 +27863,18 @@
                     {
                         "name": "RestartAttempt",
                         "excluded": false
+                    },
+                    {
+                        "name": "UpdateStep$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Complete$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LoseFromMove",
+                        "excluded": false
                     }
                 ]
             },
@@ -28020,7 +28034,7 @@
                     },
                     {
                         "name": "addEvent",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "removeEvent",
@@ -28028,7 +28042,7 @@
                     },
                     {
                         "name": "GetListener",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -28094,7 +28108,7 @@
                     },
                     {
                         "name": "Slots#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IkConstraints#get",
@@ -28140,19 +28154,19 @@
                 "instanceMethods": [
                     {
                         "name": "ClippedVertices#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ClippedTriangles#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ClippedUVs#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ClipTriangles",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -28902,7 +28916,7 @@
                     },
                     {
                         "name": "newClippingAttachment",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "findRegion",
@@ -28940,7 +28954,7 @@
                     },
                     {
                         "name": "LocalToWorld",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "toString",
@@ -29258,7 +29272,7 @@
                     },
                     {
                         "name": "MeshScale#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UpdateMode#get",
@@ -32286,7 +32300,7 @@
                     },
                     {
                         "name": "addEvent",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "removeEvent",
@@ -33333,6 +33347,206 @@
                         "excluded": false
                     }
                 ]
+            },
+            {
+                "className": "Level111Gameplay",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TutorialBonePosition",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetSkin",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Play",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnGirlAnimationEvent",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CanUse",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayPickupSound",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayItemSound",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayDelayedSound",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Drop",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Has",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetItemHeldByPlayer",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetAttempt",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OpenWindow",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyGirl",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Use",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayLoseAnimations",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayLoseReactions",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayBoyVomitSound",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayVomitBeats",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayBoyReaction",
+                        "excluded": false
+                    },
+                    {
+                        "name": "React",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Level111Gameplay.ItemSound",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Level111Item",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "IsPressed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Tap#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UseDragSpriteSize#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetItem",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPointerClick",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPointerDown",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPointerUp",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnBeginDrag",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDrag",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEndDrag",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Restore",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.UnityColor",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
             }
         ],
         "stubberDataList": [],
@@ -33370,6 +33584,16 @@
                         "script": "",
                         "ext": "",
                         "name": "Resources/unity_builtin_extra/Default-Particle"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "jpeg",
+                        "compression": "quantQuality",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level 111/Texture/Room111.png"
                     }
                 ]
             },
@@ -33447,9 +33671,9 @@
                     {
                         "channels": 1,
                         "startTime": "00:00.000",
-                        "endTime": "00:00.000",
-                        "lengthInSeconds": 0.0,
-                        "bitrate": 128,
+                        "endTime": "00:24.341",
+                        "lengthInSeconds": 24.340999603271486,
+                        "bitrate": 32,
                         "script": "",
                         "ext": "",
                         "name": "Assets/01 RESOURCES/Logo/Yeahh.mp3"

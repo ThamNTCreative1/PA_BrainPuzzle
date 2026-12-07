@@ -87,6 +87,11 @@ public class GameController : MonoBehaviour
     }
     public void UpdateStep()
     {
+        UpdateStep(DelayComplete, null);
+    }
+
+    public void UpdateStep(float winDelay, Func<bool> winAnimationStarted)
+    {
         if (complete || currentStep >= maxStep) return;
         if (normalStep && lastStep && currentStep >= maxStep - 2)
         {
@@ -96,8 +101,8 @@ public class GameController : MonoBehaviour
         currentStepText.text = currentStep.ToString();
         slider.value = (float)currentStep / maxStep;
         MovePlayed?.Invoke();
-        AudioController.Ins.PlaySFX(stepSound);
-        if (!complete && currentStep >= maxStep) Complete(DelayComplete);
+        if (stepSound) AudioController.Ins.PlaySFX(stepSound);
+        if (!complete && currentStep >= maxStep) Complete(winDelay, winAnimationStarted);
     }
     private void ShowLast()
     {
@@ -110,9 +115,14 @@ public class GameController : MonoBehaviour
     }
     public void Complete(float delay)
     {
+        Complete(delay, null);
+    }
+
+    private void Complete(float delay, Func<bool> resultReady)
+    {
         if (complete) return;
         complete = true;
-        StartCoroutine(CompleteAfterTime(delay));
+        StartCoroutine(CompleteAfterTime(delay, resultReady));
     }
     private void Start()
     {
@@ -154,9 +164,10 @@ public class GameController : MonoBehaviour
         yield return new WaitForSeconds(subTime);
         sub.gameObject.SetActive(false);
     }
-    private IEnumerator CompleteAfterTime(float delay)
+    private IEnumerator CompleteAfterTime(float delay, Func<bool> resultReady)
     {
         OnEnd?.Invoke();
+        while (resultReady != null && !resultReady()) yield return null;
         yield return new WaitForSeconds(delay);
         End(currentStep >= maxStep);
         OnComplete?.Invoke();

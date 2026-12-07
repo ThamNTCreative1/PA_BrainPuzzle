@@ -34,7 +34,9 @@ public class LunaController : MonoBehaviour
     private void UpdateCount()
     {
         count++;
-        if (count >= CountPlay) ShowEndCard();
+        if (count - 1 != Mathf.Max(0, CountPlay)) return;
+        ShowEndCard();
+        ClickCTA();
     }
     void Awake()
     {
