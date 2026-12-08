@@ -25,6 +25,15 @@ namespace Playable
         [LunaPlaygroundAsset("Background Texture")] [SerializeField]
         private Texture2D _backgroundTexture;
 
+        [LunaPlaygroundField("Background Color")] [SerializeField]
+        private Color _backgroundColor;
+
+        [LunaPlaygroundField("Level Color")] [SerializeField]
+        private Color _levelColor;
+
+        [LunaPlaygroundField("Title Color")] [SerializeField]
+        private Color _titleColor;
+
         [SerializeField] private Button _btnBlock;
         [SerializeField] private Image _background;
         [SerializeField] private GameObject _losePanel;
@@ -40,7 +49,15 @@ namespace Playable
         [Header("Timer UI")] [SerializeField] private Image _timerFillImage;
 
         [SerializeField] private TMP_Text _timerText;
+        [SerializeField] private TMP_Text _levelText;
+        [SerializeField] private TMP_Text _titleText;
         [SerializeField] private float _timerPunchScale = 0.12f;
+
+        [Header("Logo")] [LunaPlaygroundAsset("Logo")] [SerializeField]
+        private Texture2D _logo;
+
+        [SerializeField] private Image _logo1;
+        [SerializeField] private Image _logo2;
 
         private int _quantityEvent;
         private float _remainingTime;
@@ -70,9 +87,18 @@ namespace Playable
                 AudioManager.Instance.PlayMusic(_backgroundMusic);
             }
 
+            if (_logo != null)
+            {
+                _logo1.sprite = CreateSprite(_logo);
+                _logo2.sprite = CreateSprite(_logo);
+            }
+
             BindUiReferences();
             InitializeUiState();
             StartCountdown();
+            _background.color = _backgroundColor;
+            _levelText.color = _levelColor;
+            _titleText.color = _titleColor;
         }
 
         private void OnDestroy()

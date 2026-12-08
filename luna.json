@@ -1,8 +1,8 @@
 {
     "version": "7.2.0",
     "projectId": "2908ef2555f4afa4ab6241b85cbb2f84",
-    "applicationID": 34530,
-    "creativeName": "BM_V26_NgocBTU_HuyNQ",
+    "applicationID": 43267,
+    "creativeName": "C1_2610_HuyNQ_BTNS_V03_NgocBTU",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -83,7 +83,7 @@
                 "LUNA_BUILD"
             ],
             "msbuildVersion": "18.9",
-            "monoVersion": "9.0.18",
+            "monoVersion": "9.0.3",
             "dotnetVersion": ""
         },
         "assets": {
@@ -5339,7 +5339,7 @@
             },
             {
                 "name": "UnityEngine.SpriteMeshType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.SpritePackingMode",
@@ -17429,11 +17429,11 @@
                     },
                     {
                         "name": "width#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "height#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "filterMode#get",
@@ -19715,7 +19715,7 @@
                     },
                     {
                         "name": "color#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -19971,7 +19971,7 @@
                     },
                     {
                         "name": "sprite#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "overrideSprite#get",
@@ -20751,7 +20751,7 @@
                     },
                     {
                         "name": "color#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "alpha#get",
@@ -26381,7 +26381,7 @@
                 "instanceMethods": [
                     {
                         "name": "Create",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Create$1",
@@ -26401,7 +26401,7 @@
                     },
                     {
                         "name": "Create$5",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "name#get",
@@ -26437,7 +26437,7 @@
                     },
                     {
                         "name": "rect#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "border#get",
@@ -31857,7 +31857,7 @@
                     },
                     {
                         "name": "CreateSprite",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ShowLose",
