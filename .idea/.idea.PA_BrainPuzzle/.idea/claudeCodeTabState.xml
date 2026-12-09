@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeTabState">
+    <option name="tabSessions">
+      <map>
+        <entry key="0">
+          <value>
+            <TabSessionState>
+              <option name="projectPath" value="D:\ProjectGitHub\PA_BrainPuzzle" />
+              <option name="provider" value="claude" />
+              <option name="sessionId" value="864e21b5-7fc1-432c-979a-1f236b6e10f7" />
+              <option name="cwd" value="D:\ProjectGitHub\PA_BrainPuzzle" />
+              <option name="model" value="claude-opus-5-5[1m]" />
+              <option name="permissionMode" value="bypassPermissions" />
+            </TabSessionState>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

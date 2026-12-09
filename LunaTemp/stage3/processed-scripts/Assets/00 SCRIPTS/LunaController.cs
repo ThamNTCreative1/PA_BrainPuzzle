@@ -24,6 +24,7 @@ public class LunaController : MonoBehaviour
     [SerializeField] private List<Button> CTA;
 
     [SerializeField] private int count;
+    private Coroutine timer;
     private void UpdateCount()
     {
         count++;
@@ -42,8 +43,9 @@ public class LunaController : MonoBehaviour
     }
     void Start()
     {
-        GameController.Ins.CompleteStep += UpdateCount;
-        StartCoroutine(EndGame());
+        CrushGameController.Ins.OnStepDone += UpdateCount;
+        CrushGameController.Ins.OnGameEnd += OnGameEnd;
+        timer = StartCoroutine(EndGame());
     }
 
     private IEnumerator EndGame()
@@ -62,8 +64,15 @@ public class LunaController : MonoBehaviour
             yield return null;
         }
         time.text = "0";
+        timer = null;
         ShowEndCard();
-        GameController.Ins.Complete();
+        CrushGameController.Ins.TimeUp();
+    }
+    // Thắng/thua: dừng đồng hồ, báo Luna game kết thúc
+    private void OnGameEnd()
+    {
+        if (timer != null) StopCoroutine(timer);
+        timer = null;
         Luna.Unity.LifeCycle.GameEnded();
     }
     public void ShowEndCard()

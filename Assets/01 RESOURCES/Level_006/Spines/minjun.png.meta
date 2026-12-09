@@ -1,0 +1,1482 @@
+fileFormatVersion: 2
+guid: f73f96f095c23484daa492b7d94bee6b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 679536967350859749
+    second: minjun_0
+  - first:
+      213: -862037222221616648
+    second: minjun_1
+  - first:
+      213: -7227264668940135564
+    second: minjun_2
+  - first:
+      213: -985784932225940059
+    second: minjun_3
+  - first:
+      213: 1573336143941492891
+    second: minjun_4
+  - first:
+      213: 8145128956211990210
+    second: minjun_5
+  - first:
+      213: -564600290206548484
+    second: minjun_6
+  - first:
+      213: -8500001966357465618
+    second: minjun_7
+  - first:
+      213: 792226684003001689
+    second: minjun_8
+  - first:
+      213: 7506056881203301635
+    second: minjun_9
+  - first:
+      213: -8896909399274401940
+    second: minjun_10
+  - first:
+      213: -7083644786617055742
+    second: minjun_11
+  - first:
+      213: -1994397292072005534
+    second: minjun_12
+  - first:
+      213: 8473029301396053129
+    second: minjun_13
+  - first:
+      213: -7400685612219559308
+    second: minjun_14
+  - first:
+      213: -7776459301333436245
+    second: minjun_15
+  - first:
+      213: -2030014628554074901
+    second: minjun_16
+  - first:
+      213: -2394127624655743740
+    second: minjun_17
+  - first:
+      213: -2129210447109913818
+    second: minjun_18
+  - first:
+      213: -2861437595105389130
+    second: minjun_19
+  - first:
+      213: 5137083655481454173
+    second: minjun_20
+  - first:
+      213: -1085257176393259776
+    second: minjun_21
+  - first:
+      213: -2593872630316867588
+    second: minjun_22
+  - first:
+      213: -6598632084317071743
+    second: minjun_23
+  - first:
+      213: -2297858820833439724
+    second: minjun_24
+  - first:
+      213: -6502198064205576926
+    second: minjun_25
+  - first:
+      213: 4039681893655443323
+    second: minjun_26
+  - first:
+      213: 3162280752360715023
+    second: minjun_27
+  - first:
+      213: -930098517551103391
+    second: minjun_28
+  - first:
+      213: -807104017710842042
+    second: minjun_29
+  - first:
+      213: -4218312301638044316
+    second: minjun_30
+  - first:
+      213: -5529207608877787540
+    second: minjun_31
+  - first:
+      213: -3202866499868936815
+    second: minjun_32
+  - first:
+      213: 477717730964859742
+    second: minjun_33
+  - first:
+      213: 5839113655600953102
+    second: minjun_34
+  - first:
+      213: 3588203068835978479
+    second: minjun_35
+  - first:
+      213: -2248711965234901866
+    second: minjun_36
+  - first:
+      213: -7987969256506019378
+    second: minjun_37
+  - first:
+      213: -2121857583563955180
+    second: minjun_38
+  - first:
+      213: 6079417732421411375
+    second: minjun_39
+  - first:
+      213: 2895834664139475073
+    second: minjun_40
+  - first:
+      213: -8561982341025281471
+    second: minjun_41
+  - first:
+      213: -4846045483994016839
+    second: minjun_42
+  - first:
+      213: 6039597871947986589
+    second: minjun_43
+  - first:
+      213: 155353643353792557
+    second: minjun_44
+  - first:
+      213: -5375769280331732864
+    second: minjun_45
+  - first:
+      213: 1609628696377827911
+    second: minjun_46
+  - first:
+      213: 2567787728300543138
+    second: minjun_47
+  - first:
+      213: 260732301522492378
+    second: minjun_48
+  - first:
+      213: -4961557252812563085
+    second: minjun_49
+  - first:
+      213: -1038699630101545532
+    second: minjun_50
+  - first:
+      213: -6181964882638883038
+    second: minjun_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: minjun_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 939
+        width: 161
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7b1be75433e6900800000000000000
+      internalID: 679536967350859749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_1
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1142
+        width: 113
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9e052b6bd6904f0800000000000000
+      internalID: -862037222221616648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_2
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1061
+        width: 117
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4739716431993bb90800000000000000
+      internalID: -7227264668940135564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_3
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1052
+        width: 114
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a58db9b3d9c152f0800000000000000
+      internalID: -985784932225940059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_4
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 1143
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b906ae313ec95d510800000000000000
+      internalID: 1573336143941492891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_5
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1162
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce83c481af490170800000000000000
+      internalID: 8145128956211990210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_6
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1143
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdf72607032a28f0800000000000000
+      internalID: -564600290206548484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_7
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1119
+        width: 85
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5342d1f3de90a80800000000000000
+      internalID: -8500001966357465618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_8
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 940
+        width: 112
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955a591c8fd8efa00800000000000000
+      internalID: 792226684003001689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_9
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 934
+        width: 116
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30dcff3f6feda2860800000000000000
+      internalID: 7506056881203301635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_10
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 929
+        width: 110
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f4a690a04d78480800000000000000
+      internalID: -8896909399274401940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_11
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 1028
+        width: 114
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20684aae896d1bd90800000000000000
+      internalID: -7083644786617055742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_12
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 1035
+        width: 111
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2601c09ca3a7254e0800000000000000
+      internalID: -1994397292072005534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_13
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 962
+        width: 70
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c1031f14f369570800000000000000
+      internalID: 8473029301396053129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_14
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 923
+        width: 113
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4721f4d65ab7b4990800000000000000
+      internalID: -7400685612219559308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_15
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1035
+        width: 109
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8fcb58777741490800000000000000
+      internalID: -7776459301333436245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_16
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1035
+        width: 79
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be410386370f3d3e0800000000000000
+      internalID: -2030014628554074901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_17
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 963
+        width: 114
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405d1792c9956ced0800000000000000
+      internalID: -2394127624655743740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_18
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 970
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62386ff11668372e0800000000000000
+      internalID: -2129210447109913818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_19
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 873
+        width: 98
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b59bc4faa12a48d0800000000000000
+      internalID: -2861437595105389130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_20
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 970
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5eef620e569a4740800000000000000
+      internalID: 5137083655481454173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_21
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 618
+        width: 234
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005e227195460f0f0800000000000000
+      internalID: -1085257176393259776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_22
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 832
+        width: 125
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffda5de596b00cd0800000000000000
+      internalID: -2593872630316867588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_23
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 781
+        width: 176
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18619c29413fc64a0800000000000000
+      internalID: -6598632084317071743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_24
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 809
+        width: 161
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4109938b39d5c10e0800000000000000
+      internalID: -2297858820833439724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_25
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 808
+        width: 114
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2254bcb8f4d83c5a0800000000000000
+      internalID: -6502198064205576926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_26
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 764
+        width: 110
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77f8e47745df0830800000000000000
+      internalID: 4039681893655443323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_27
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 873
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03f38cf69da2eb20800000000000000
+      internalID: 3162280752360715023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_28
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 618
+        width: 126
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162cf3f7350a713f0800000000000000
+      internalID: -930098517551103391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_29
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 609
+        width: 179
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ffd8f0c279cc4f0800000000000000
+      internalID: -807104017710842042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_30
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 662
+        width: 186
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465343daf4b8575c0800000000000000
+      internalID: -4218312301638044316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_31
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 759
+        width: 61
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66d37789fe4443b0800000000000000
+      internalID: -5529207608877787540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_32
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 662
+        width: 95
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195305c43e12d83d0800000000000000
+      internalID: -3202866499868936815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_33
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 666
+        width: 94
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5be019ceb131a600800000000000000
+      internalID: 477717730964859742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_34
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 327
+        height: 617
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e073a3dcee2b80150800000000000000
+      internalID: 5839113655600953102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_35
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 504
+        width: 229
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec5fe31eabdbc130800000000000000
+      internalID: 3588203068835978479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_36
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 517
+        width: 192
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cc00eb168fac0e0800000000000000
+      internalID: -2248711965234901866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_37
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 517
+        width: 78
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1b7358848052190800000000000000
+      internalID: -7987969256506019378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_38
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 568
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414a3b315c5ad82e0800000000000000
+      internalID: -2121857583563955180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_39
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 476
+        width: 103
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22603ea73e6e5450800000000000000
+      internalID: 6079417732421411375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_40
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 360
+        width: 273
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188cb44c842103820800000000000000
+      internalID: 2895834664139475073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_41
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 503
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a45069c6abd2980800000000000000
+      internalID: -8561982341025281471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_42
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 403
+        width: 201
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b39629ce436fbcb0800000000000000
+      internalID: -4846045483994016839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_43
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 380
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d963aafe346f0d350800000000000000
+      internalID: 6039597871947986589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_44
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 361
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d206aa6c05de72200800000000000000
+      internalID: 155353643353792557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_45
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 258
+        width: 160
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088ae53525e6565b0800000000000000
+      internalID: -5375769280331732864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_46
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 375
+        width: 103
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74220eb65cc865610800000000000000
+      internalID: 1609628696377827911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_47
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1
+        width: 338
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac06fb855d92a320800000000000000
+      internalID: 2567787728300543138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_48
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 2
+        width: 156
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbd7b595ae4e9300800000000000000
+      internalID: 260732301522492378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_49
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 239
+        width: 96
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d185d47f1052bb0800000000000000
+      internalID: -4961557252812563085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_50
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 127
+        width: 111
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdb77f803cc591f0800000000000000
+      internalID: -1038699630101545532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: minjun_51
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1
+        width: 111
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227be5451bf353aa0800000000000000
+      internalID: -6181964882638883038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      minjun_0: 679536967350859749
+      minjun_1: -862037222221616648
+      minjun_10: -8896909399274401940
+      minjun_11: -7083644786617055742
+      minjun_12: -1994397292072005534
+      minjun_13: 8473029301396053129
+      minjun_14: -7400685612219559308
+      minjun_15: -7776459301333436245
+      minjun_16: -2030014628554074901
+      minjun_17: -2394127624655743740
+      minjun_18: -2129210447109913818
+      minjun_19: -2861437595105389130
+      minjun_2: -7227264668940135564
+      minjun_20: 5137083655481454173
+      minjun_21: -1085257176393259776
+      minjun_22: -2593872630316867588
+      minjun_23: -6598632084317071743
+      minjun_24: -2297858820833439724
+      minjun_25: -6502198064205576926
+      minjun_26: 4039681893655443323
+      minjun_27: 3162280752360715023
+      minjun_28: -930098517551103391
+      minjun_29: -807104017710842042
+      minjun_3: -985784932225940059
+      minjun_30: -4218312301638044316
+      minjun_31: -5529207608877787540
+      minjun_32: -3202866499868936815
+      minjun_33: 477717730964859742
+      minjun_34: 5839113655600953102
+      minjun_35: 3588203068835978479
+      minjun_36: -2248711965234901866
+      minjun_37: -7987969256506019378
+      minjun_38: -2121857583563955180
+      minjun_39: 6079417732421411375
+      minjun_4: 1573336143941492891
+      minjun_40: 2895834664139475073
+      minjun_41: -8561982341025281471
+      minjun_42: -4846045483994016839
+      minjun_43: 6039597871947986589
+      minjun_44: 155353643353792557
+      minjun_45: -5375769280331732864
+      minjun_46: 1609628696377827911
+      minjun_47: 2567787728300543138
+      minjun_48: 260732301522492378
+      minjun_49: -4961557252812563085
+      minjun_5: 8145128956211990210
+      minjun_50: -1038699630101545532
+      minjun_51: -6181964882638883038
+      minjun_6: -564600290206548484
+      minjun_7: -8500001966357465618
+      minjun_8: 792226684003001689
+      minjun_9: 7506056881203301635
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

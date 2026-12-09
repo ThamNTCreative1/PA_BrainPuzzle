@@ -1,0 +1,7 @@
+curtain.png
+size:180,504
+filter:Linear,Linear
+pma:true
+curtain
+bounds:2,2,176,500
+offsets:2,1,180,501

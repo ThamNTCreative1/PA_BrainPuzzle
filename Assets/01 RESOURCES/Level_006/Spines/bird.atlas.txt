@@ -1,0 +1,7 @@
+bird.png
+size:80,72
+filter:Linear,Linear
+pma:true
+Layer 17
+bounds:2,2,75,67
+offsets:3,3,81,73
