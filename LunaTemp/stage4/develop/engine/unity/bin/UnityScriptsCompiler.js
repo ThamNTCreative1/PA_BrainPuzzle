@@ -1,6 +1,6 @@
-if ( TRACE ) { TRACE( JSON.parse( '["ActiveObject#getDefaultValue","ActiveObject#IsSkip#get","ActiveObject#ctor","ActiveObject#getHashCode","ActiveObject#equals","ActiveObject#$clone","Anim#getDefaultValue","Anim#ctor","Anim#getHashCode","Anim#equals","Anim#$clone","AnimationController#Awake","AnimationController#Start","AnimationController#InitActionMap","AnimationController#StartAction","AnimationController#PlayAnimation","AnimationController#PlaySFX","AnimationController#WaitToAct","AudioController#CreateIns","AudioController#Awake","AudioController#InitPool","AudioController#PlayMusic","AudioController#StopMusic","AudioController#GetFreeSource","AudioController#PlaySFX","AudioController#CreatNewSource","CrushGameController#SetAlpha","CrushGameController#AnimDuration","CrushGameController#MaxStep#get","CrushGameController#init","CrushGameController#Awake","CrushGameController#Start","CrushGameController#OnDestroy","CrushGameController#Update","CrushGameController#PointerDown","CrushGameController#RaycastItem","CrushGameController#BeginDrag","CrushGameController#MoveDrag","CrushGameController#PointerUp","CrushGameController#ReturnItem","CrushGameController#CompleteItem","CrushGameController#UpdateProgressUI","CrushGameController#TimeUp","CrushGameController#EndRoutine","CrushGameController#PrepareComic","CrushGameController#PlayComic","CrushGameController#PopChat","CrushGameController#ShowTutorial","CrushGameController#OnHintClick","CrushGameController#UpdateHintUI","CrushGameController#FirstAvailable","CrushGameController#PlayHandOn","CrushGameController#KillHand","CrushGameController#HideHand","CrushGameController#ClickCTA","CrushGameController#ExtendAnimEnd","CrushGameController#SetAnim","CrushGameController#PlayTimed","CrushGameController#TimedAnim","CrushGameController#StopAnimRoutine","CrushGameController#HideSlot","CrushGameController#ShowSlot","CrushGameController#ApplyHiddenSlot","CrushGameController#PlaySfx","CrushGameController#PlayDelayed","CrushGameController#PlayClip","CrushGameController.ComicBlock#init","CrushItem#Available#get","CrushItem#init","DG.Tweening.DOTweenAnimation#Dispatch_OnReset","DG.Tweening.DOTweenAnimation#TypeToDOTargetType","DG.Tweening.DOTweenAnimation#init","DG.Tweening.DOTweenAnimation#Awake","DG.Tweening.DOTweenAnimation#Start","DG.Tweening.DOTweenAnimation#Reset","DG.Tweening.DOTweenAnimation#OnDestroy","DG.Tweening.DOTweenAnimation#RewindThenRecreateTween","DG.Tweening.DOTweenAnimation#RewindThenRecreateTweenAndPlay","DG.Tweening.DOTweenAnimation#RecreateTween","DG.Tweening.DOTweenAnimation#RecreateTweenAndPlay","DG.Tweening.DOTweenAnimation#CreateTween","DG.Tweening.DOTweenAnimation#GetTweens","DG.Tweening.DOTweenAnimation#SetAnimationTarget","DG.Tweening.DOTweenAnimation#DOPlay","DG.Tweening.DOTweenAnimation#DOPlayBackwards","DG.Tweening.DOTweenAnimation#DOPlayForward","DG.Tweening.DOTweenAnimation#DOPause","DG.Tweening.DOTweenAnimation#DOTogglePause","DG.Tweening.DOTweenAnimation#DORewind","DG.Tweening.DOTweenAnimation#DORestart","DG.Tweening.DOTweenAnimation#DORestart$1","DG.Tweening.DOTweenAnimation#DOComplete","DG.Tweening.DOTweenAnimation#DOKill","DG.Tweening.DOTweenAnimation#DOPlayById","DG.Tweening.DOTweenAnimation#DOPlayAllById","DG.Tweening.DOTweenAnimation#DOPauseAllById","DG.Tweening.DOTweenAnimation#DOPlayBackwardsById","DG.Tweening.DOTweenAnimation#DOPlayBackwardsAllById","DG.Tweening.DOTweenAnimation#DOPlayForwardById","DG.Tweening.DOTweenAnimation#DOPlayForwardAllById","DG.Tweening.DOTweenAnimation#DOPlayNext","DG.Tweening.DOTweenAnimation#DORewindAndPlayNext","DG.Tweening.DOTweenAnimation#DORewindAllById","DG.Tweening.DOTweenAnimation#DORestartById","DG.Tweening.DOTweenAnimation#DORestartAllById","DG.Tweening.DOTweenAnimation#DOKillById","DG.Tweening.DOTweenAnimation#DOKillAllById","DG.Tweening.DOTweenAnimation#CreateEditorPreview","DG.Tweening.DOTweenAnimation#GetTweenGO","DG.Tweening.DOTweenAnimation#GetTweenTarget","DG.Tweening.DOTweenAnimation#ReEvaluateRelativeTween","DG.Tweening.DOTweenAnimationExtensions#IsSameOrSubclassOf","DG.Tweening.DOTweenCYInstruction.WaitForCompletion#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForCompletion#ctor","DG.Tweening.DOTweenCYInstruction.WaitForElapsedLoops#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForElapsedLoops#ctor","DG.Tweening.DOTweenCYInstruction.WaitForKill#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForKill#ctor","DG.Tweening.DOTweenCYInstruction.WaitForPosition#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForPosition#ctor","DG.Tweening.DOTweenCYInstruction.WaitForRewind#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForRewind#ctor","DG.Tweening.DOTweenCYInstruction.WaitForStart#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForStart#ctor","DG.Tweening.DOTweenModuleSprite#DOColor","DG.Tweening.DOTweenModuleSprite#DOFade","DG.Tweening.DOTweenModuleSprite#DOGradientColor","DG.Tweening.DOTweenModuleSprite#DOBlendableColor","DG.Tweening.DOTweenModuleUI#DOFade","DG.Tweening.DOTweenModuleUI#DOFade$1","DG.Tweening.DOTweenModuleUI#DOFade$2","DG.Tweening.DOTweenModuleUI#DOFade$3","DG.Tweening.DOTweenModuleUI#DOFade$4","DG.Tweening.DOTweenModuleUI#DOColor","DG.Tweening.DOTweenModuleUI#DOColor$1","DG.Tweening.DOTweenModuleUI#DOColor$2","DG.Tweening.DOTweenModuleUI#DOColor$3","DG.Tweening.DOTweenModuleUI#DOFillAmount","DG.Tweening.DOTweenModuleUI#DOGradientColor","DG.Tweening.DOTweenModuleUI#DOFlexibleSize","DG.Tweening.DOTweenModuleUI#DOMinSize","DG.Tweening.DOTweenModuleUI#DOPreferredSize","DG.Tweening.DOTweenModuleUI#DOScale","DG.Tweening.DOTweenModuleUI#DOAnchorPos","DG.Tweening.DOTweenModuleUI#DOAnchorPosX","DG.Tweening.DOTweenModuleUI#DOAnchorPosY","DG.Tweening.DOTweenModuleUI#DOAnchorPos3D","DG.Tweening.DOTweenModuleUI#DOAnchorPos3DX","DG.Tweening.DOTweenModuleUI#DOAnchorPos3DY","DG.Tweening.DOTweenModuleUI#DOAnchorPos3DZ","DG.Tweening.DOTweenModuleUI#DOAnchorMax","DG.Tweening.DOTweenModuleUI#DOAnchorMin","DG.Tweening.DOTweenModuleUI#DOPivot","DG.Tweening.DOTweenModuleUI#DOPivotX","DG.Tweening.DOTweenModuleUI#DOPivotY","DG.Tweening.DOTweenModuleUI#DOSizeDelta","DG.Tweening.DOTweenModuleUI#DOPunchAnchorPos","DG.Tweening.DOTweenModuleUI#DOShakeAnchorPos","DG.Tweening.DOTweenModuleUI#DOShakeAnchorPos$1","DG.Tweening.DOTweenModuleUI#DOJumpAnchorPos","DG.Tweening.DOTweenModuleUI#DONormalizedPos","DG.Tweening.DOTweenModuleUI#DOHorizontalNormalizedPos","DG.Tweening.DOTweenModuleUI#DOVerticalNormalizedPos","DG.Tweening.DOTweenModuleUI#DOValue","DG.Tweening.DOTweenModuleUI#DOCounter","DG.Tweening.DOTweenModuleUI#DOText","DG.Tweening.DOTweenModuleUI#DOBlendableColor","DG.Tweening.DOTweenModuleUI#DOBlendableColor$1","DG.Tweening.DOTweenModuleUI#DOBlendableColor$2","DG.Tweening.DOTweenModuleUI#DOShapeCircle","DG.Tweening.DOTweenModuleUI.Utils#SwitchToRectTransform","DG.Tweening.DOTweenModuleUnityVersion#DOGradientColor","DG.Tweening.DOTweenModuleUnityVersion#DOGradientColor$1","DG.Tweening.DOTweenModuleUnityVersion#WaitForCompletion","DG.Tweening.DOTweenModuleUnityVersion#WaitForRewind","DG.Tweening.DOTweenModuleUnityVersion#WaitForKill","DG.Tweening.DOTweenModuleUnityVersion#WaitForElapsedLoops","DG.Tweening.DOTweenModuleUnityVersion#WaitForPosition","DG.Tweening.DOTweenModuleUnityVersion#WaitForStart","DG.Tweening.DOTweenModuleUnityVersion#DOOffset","DG.Tweening.DOTweenModuleUnityVersion#DOTiling","DG.Tweening.DOTweenModuleUtils#Init","DG.Tweening.DOTweenModuleUtils#Preserver","DG.Tweening.DOTweenModuleUtils.Physics#SetOrientationOnPath","DG.Tweening.DOTweenModuleUtils.Physics#HasRigidbody2D","DG.Tweening.DOTweenModuleUtils.Physics#HasRigidbody","DG.Tweening.DOTweenModuleUtils.Physics#CreateDOTweenPathTween","DG.Tweening.DOTweenProShortcuts#ctor","DG.Tweening.DOTweenProShortcuts#DOSpiral","GameController#CreateIns","GameController#InitSubMap","GameController#Awake","GameController#InitSkeletonMap","GameController#PlayAnimation","GameController#UpdateStep","GameController#LockPlay","GameController#Complete","GameController#Win","GameController#ShowWin","GameController#ShowFail","GameController#Fail","GameController#Start","GameController#ShowSub","GameController#ActiveSub","GameController#EndAfterTime","InputButton#getDefaultValue","InputButton#ctor","InputButton#getHashCode","InputButton#equals","InputButton#$clone","InteractController#init","InteractController#Awake","InteractController#Start","InteractController#InitDragMap","InteractController#SetLockPlay","InteractController#Update","InteractController#MoveTarget","InteractController#SetTarget","InteractController#RemoveTarget","InteractController#ClickItem","InteractController#DropItem","InteractController#CheckInputDown","InteractController#CheckInputUp","ItemAction#getDefaultValue","ItemAction#IsEmpty#get","ItemAction#ctor","ItemAction#getHashCode","ItemAction#equals","ItemAction#$clone","ItemDrag#getDefaultValue","ItemDrag#IsEmpty#get","ItemDrag#ctor","ItemDrag#ClearItem","ItemDrag#getHashCode","ItemDrag#equals","ItemDrag#$clone","LayoutController#Start","LayoutController#Update","LayoutController#Fit","LockController#init","LockController#Start","LockController#ShowLock","LockController#HideLock","LockController#PlayAnimation","LockController#InputNumber","LockController#ShowInput","LockController#CheckPassword","LockController#Reset","LockController#Correct","LockController#NotCorrect","LunaController#init","LunaController#UpdateCount","LunaController#Awake","LunaController#Start","LunaController#EndGame","LunaController#OnGameEnd","LunaController#ShowEndCard","LunaController#ClickCTA","SharpJson.JsonDecoder#DecodeText","SharpJson.JsonDecoder#ctor","SharpJson.JsonDecoder#Decode","SharpJson.JsonDecoder#ParseObject","SharpJson.JsonDecoder#ParseArray","SharpJson.JsonDecoder#ParseValue","SharpJson.JsonDecoder#TriggerError","SharpJson.JsonDecoder#EvalLexer","SharpJson.Lexer#NextToken","SharpJson.Lexer#hasError#get","SharpJson.Lexer#init","SharpJson.Lexer#ctor","SharpJson.Lexer#Reset","SharpJson.Lexer#ParseString","SharpJson.Lexer#GetNumberString","SharpJson.Lexer#ParseFloatNumber","SharpJson.Lexer#ParseDoubleNumber","SharpJson.Lexer#GetLastIndexOfNumber","SharpJson.Lexer#SkipWhiteSpaces","SharpJson.Lexer#LookAhead","SharpJson.Lexer#NextToken","SkeletonMap#getDefaultValue","SkeletonMap#ctor","SkeletonMap#getHashCode","SkeletonMap#equals","SkeletonMap#$clone","Sound#getDefaultValue","Sound#ctor","Sound#getHashCode","Sound#equals","Sound#$clone","Spine.Timeline#Search","Spine.Timeline#Search$1","Spine.Timeline#PropertyIds#get","Spine.Timeline#Frames#get","Spine.Timeline#FrameEntries#get","Spine.Timeline#FrameCount#get","Spine.Timeline#Duration#get","Spine.Timeline#ctor","Spine.Animation#Timelines#get","Spine.Animation#Timelines#set","Spine.Animation#Duration#get","Spine.Animation#Duration#set","Spine.Animation#Name#get","Spine.Animation#ctor","Spine.Animation#SetTimelines","Spine.Animation#HasTimeline","Spine.Animation#Apply","Spine.Animation#toString","Spine.AnimationState#init","Spine.AnimationState#ApplyRotateTimeline","Spine.AnimationState#TimeScale#get","Spine.AnimationState#TimeScale#set","Spine.AnimationState#Data#get","Spine.AnimationState#Data#set","Spine.AnimationState#Tracks#get","Spine.AnimationState#init","Spine.AnimationState#ctor","Spine.AnimationState#OnStart","Spine.AnimationState#OnInterrupt","Spine.AnimationState#OnEnd","Spine.AnimationState#OnDispose","Spine.AnimationState#OnComplete","Spine.AnimationState#OnEvent","Spine.AnimationState#AssignEventSubscribersFrom","Spine.AnimationState#AddEventSubscribersFrom","Spine.AnimationState#Update","Spine.AnimationState#UpdateMixingFrom","Spine.AnimationState#Apply","Spine.AnimationState#ApplyEventTimelinesOnly","Spine.AnimationState#ApplyMixingFrom","Spine.AnimationState#ApplyMixingFromEventTimelinesOnly","Spine.AnimationState#ApplyAttachmentTimeline","Spine.AnimationState#SetAttachment","Spine.AnimationState#QueueEvents","Spine.AnimationState#ClearTracks","Spine.AnimationState#ClearTrack","Spine.AnimationState#SetCurrent","Spine.AnimationState#SetAnimation$1","Spine.AnimationState#SetAnimation","Spine.AnimationState#AddAnimation$1","Spine.AnimationState#AddAnimation","Spine.AnimationState#SetEmptyAnimation","Spine.AnimationState#AddEmptyAnimation","Spine.AnimationState#SetEmptyAnimations","Spine.AnimationState#ExpandToIndex","Spine.AnimationState#NewTrackEntry","Spine.AnimationState#ClearNext","Spine.AnimationState#AnimationsChanged","Spine.AnimationState#ComputeHold","Spine.AnimationState#GetCurrent","Spine.AnimationState#ClearListenerNotifications","Spine.AnimationState#toString","Spine.AnimationStateData#SkeletonData#get","Spine.AnimationStateData#DefaultMix#get","Spine.AnimationStateData#DefaultMix#set","Spine.AnimationStateData#init","Spine.AnimationStateData#ctor","Spine.AnimationStateData#SetMix$1","Spine.AnimationStateData#SetMix","Spine.AnimationStateData#GetMix","Spine.AnimationStateData.AnimationPair#getDefaultValue","Spine.AnimationStateData.AnimationPair#$ctor1","Spine.AnimationStateData.AnimationPair#ctor","Spine.AnimationStateData.AnimationPair#toString","Spine.AnimationStateData.AnimationPair#getHashCode","Spine.AnimationStateData.AnimationPair#equals","Spine.AnimationStateData.AnimationPair#$clone","Spine.TextureRegion#OriginalWidth#get","Spine.TextureRegion#OriginalHeight#get","Spine.AtlasPage#init","Spine.AtlasPage#Clone","Spine.Attachment#$ctor1","Spine.Attachment#ctor","Spine.Attachment#toString","Spine.BoneData#Index#get","Spine.BoneData#Name#get","Spine.BoneData#Parent#get","Spine.BoneData#Length#get","Spine.BoneData#Length#set","Spine.BoneData#X#get","Spine.BoneData#X#set","Spine.BoneData#Y#get","Spine.BoneData#Y#set","Spine.BoneData#Rotation#get","Spine.BoneData#Rotation#set","Spine.BoneData#ScaleX#get","Spine.BoneData#ScaleX#set","Spine.BoneData#ScaleY#get","Spine.BoneData#ScaleY#set","Spine.BoneData#ShearX#get","Spine.BoneData#ShearX#set","Spine.BoneData#ShearY#get","Spine.BoneData#ShearY#set","Spine.BoneData#Inherit#get","Spine.BoneData#Inherit#set","Spine.BoneData#SkinRequired#get","Spine.BoneData#SkinRequired#set","Spine.BoneData#init","Spine.BoneData#ctor","Spine.BoneData#toString","Spine.BoneMatrix#CalculateSetupWorld","Spine.BoneMatrix#GetInheritedInternal","Spine.BoneMatrix#getDefaultValue","Spine.BoneMatrix#$ctor2","Spine.BoneMatrix#$ctor1","Spine.BoneMatrix#ctor","Spine.BoneMatrix#TransformMatrix","Spine.BoneMatrix#getHashCode","Spine.BoneMatrix#equals","Spine.BoneMatrix#$clone","Spine.ConstraintData#Name#get","Spine.ConstraintData#Order#get","Spine.ConstraintData#Order#set","Spine.ConstraintData#SkinRequired#get","Spine.ConstraintData#SkinRequired#set","Spine.ConstraintData#ctor","Spine.ConstraintData#toString","Spine.Event#Data#get","Spine.Event#Time#get","Spine.Event#Int#get","Spine.Event#Int#set","Spine.Event#Float#get","Spine.Event#Float#set","Spine.Event#String#get","Spine.Event#String#set","Spine.Event#Volume#get","Spine.Event#Volume#set","Spine.Event#Balance#get","Spine.Event#Balance#set","Spine.Event#ctor","Spine.Event#toString","Spine.EventData#Name#get","Spine.EventData#ctor","Spine.EventData#toString","Spine.EventQueue#init","Spine.EventQueue#ctor","Spine.EventQueue#Start","Spine.EventQueue#Interrupt","Spine.EventQueue#End","Spine.EventQueue#Dispose","Spine.EventQueue#Complete","Spine.EventQueue#Event","Spine.EventQueue#Drain","Spine.EventQueue#Clear","Spine.EventQueue.EventQueueEntry#getDefaultValue","Spine.EventQueue.EventQueueEntry#$ctor1","Spine.EventQueue.EventQueueEntry#ctor","Spine.EventQueue.EventQueueEntry#getHashCode","Spine.EventQueue.EventQueueEntry#equals","Spine.EventQueue.EventQueueEntry#$clone","Spine.ExposedList$1#init","Spine.ExposedList$1#CheckMatch","Spine.ExposedList$1#Capacity#get","Spine.ExposedList$1#Capacity#set","Spine.ExposedList$1#ctor","Spine.ExposedList$1#$ctor2","Spine.ExposedList$1#$ctor3","Spine.ExposedList$1#$ctor1","Spine.ExposedList$1#Add","Spine.ExposedList$1#GrowIfNeeded","Spine.ExposedList$1#Resize","Spine.ExposedList$1#EnsureCapacity","Spine.ExposedList$1#CheckRange","Spine.ExposedList$1#AddCollection","Spine.ExposedList$1#AddEnumerable","Spine.ExposedList$1#AddRange","Spine.ExposedList$1#AddRange$1","Spine.ExposedList$1#BinarySearch","Spine.ExposedList$1#BinarySearch$1","Spine.ExposedList$1#BinarySearch$2","Spine.ExposedList$1#Clear","Spine.ExposedList$1#Contains","Spine.ExposedList$1#ConvertAll","Spine.ExposedList$1#CopyTo","Spine.ExposedList$1#CopyTo$1","Spine.ExposedList$1#CopyTo$2","Spine.ExposedList$1#Exists","Spine.ExposedList$1#Find","Spine.ExposedList$1#FindAll","Spine.ExposedList$1#FindAllList","Spine.ExposedList$1#FindIndex$2","Spine.ExposedList$1#FindIndex$1","Spine.ExposedList$1#FindIndex","Spine.ExposedList$1#GetIndex","Spine.ExposedList$1#FindLast","Spine.ExposedList$1#FindLastIndex$2","Spine.ExposedList$1#FindLastIndex$1","Spine.ExposedList$1#FindLastIndex","Spine.ExposedList$1#GetLastIndex","Spine.ExposedList$1#ForEach","Spine.ExposedList$1#GetEnumerator","Spine.ExposedList$1#System$Collections$Generic$IEnumerable$1$GetEnumerator","Spine.ExposedList$1#System$Collections$IEnumerable$GetEnumerator","Spine.ExposedList$1#GetRange","Spine.ExposedList$1#IndexOf","Spine.ExposedList$1#IndexOf$1","Spine.ExposedList$1#IndexOf$2","Spine.ExposedList$1#Shift","Spine.ExposedList$1#CheckIndex","Spine.ExposedList$1#Insert","Spine.ExposedList$1#CheckCollection","Spine.ExposedList$1#InsertRange","Spine.ExposedList$1#InsertCollection","Spine.ExposedList$1#InsertEnumeration","Spine.ExposedList$1#LastIndexOf","Spine.ExposedList$1#LastIndexOf$1","Spine.ExposedList$1#LastIndexOf$2","Spine.ExposedList$1#Remove","Spine.ExposedList$1#RemoveAll","Spine.ExposedList$1#RemoveAt","Spine.ExposedList$1#Pop","Spine.ExposedList$1#RemoveRange","Spine.ExposedList$1#Reverse","Spine.ExposedList$1#Reverse$1","Spine.ExposedList$1#Sort","Spine.ExposedList$1#Sort$1","Spine.ExposedList$1#Sort$2","Spine.ExposedList$1#Sort$3","Spine.ExposedList$1#ToArray","Spine.ExposedList$1#TrimExcess","Spine.ExposedList$1#TrueForAll","Spine.ExposedList$1.Enumerator#getDefaultValue","Spine.ExposedList$1.Enumerator#Current#get","Spine.ExposedList$1.Enumerator#System$Collections$IEnumerator$Current#get","Spine.ExposedList$1.Enumerator#init","Spine.ExposedList$1.Enumerator#$ctor1","Spine.ExposedList$1.Enumerator#ctor","Spine.ExposedList$1.Enumerator#Dispose","Spine.ExposedList$1.Enumerator#VerifyState","Spine.ExposedList$1.Enumerator#moveNext","Spine.ExposedList$1.Enumerator#System$Collections$IEnumerator$reset","Spine.ExposedList$1.Enumerator#getHashCode","Spine.ExposedList$1.Enumerator#equals","Spine.ExposedList$1.Enumerator#$clone","Spine.HashSetExtensions#AddAll","Spine.IInterpolation#init","Spine.IInterpolation#Apply","Spine.InheritEnum#init","Spine.Json#Deserialize","Spine.MathUtils#init","Spine.MathUtils#Sin","Spine.MathUtils#Cos","Spine.MathUtils#SinDeg","Spine.MathUtils#CosDeg","Spine.MathUtils#Atan2Deg","Spine.MathUtils#Atan2","Spine.MathUtils#Clamp","Spine.MathUtils#RandomTriangle","Spine.MathUtils#RandomTriangle$1","Spine.Polygon#ctor","Spine.Pool$1#Count#get","Spine.Pool$1#ctor","Spine.Pool$1#Obtain","Spine.Pool$1#Free","Spine.Pool$1#Clear","Spine.Pool$1#Reset","Spine.Sequence#init","Spine.Sequence#Start#get","Spine.Sequence#Start#set","Spine.Sequence#Digits#get","Spine.Sequence#Digits#set","Spine.Sequence#SetupIndex#get","Spine.Sequence#SetupIndex#set","Spine.Sequence#Regions#get","Spine.Sequence#Id#get","Spine.Sequence#$ctor1","Spine.Sequence#ctor","Spine.Sequence#Apply","Spine.Sequence#GetPath","Spine.Skeleton#init","Spine.Skeleton#SortReset","Spine.Skeleton#Data#get","Spine.Skeleton#Bones#get","Spine.Skeleton#UpdateCacheList#get","Spine.Skeleton#Slots#get","Spine.Skeleton#DrawOrder#get","Spine.Skeleton#IkConstraints#get","Spine.Skeleton#PathConstraints#get","Spine.Skeleton#PhysicsConstraints#get","Spine.Skeleton#TransformConstraints#get","Spine.Skeleton#Skin#get","Spine.Skeleton#Skin#set","Spine.Skeleton#R#get","Spine.Skeleton#R#set","Spine.Skeleton#G#get","Spine.Skeleton#G#set","Spine.Skeleton#B#get","Spine.Skeleton#B#set","Spine.Skeleton#A#get","Spine.Skeleton#A#set","Spine.Skeleton#X#get","Spine.Skeleton#X#set","Spine.Skeleton#Y#get","Spine.Skeleton#Y#set","Spine.Skeleton#ScaleX#get","Spine.Skeleton#ScaleX#set","Spine.Skeleton#ScaleY#get","Spine.Skeleton#ScaleY#set","Spine.Skeleton#FlipX#get","Spine.Skeleton#FlipX#set","Spine.Skeleton#FlipY#get","Spine.Skeleton#FlipY#set","Spine.Skeleton#Time#get","Spine.Skeleton#Time#set","Spine.Skeleton#RootBone#get","Spine.Skeleton#init","Spine.Skeleton#$ctor1","Spine.Skeleton#ctor","Spine.Skeleton#UpdateCache","Spine.Skeleton#SortIkConstraint","Spine.Skeleton#SortTransformConstraint","Spine.Skeleton#SortPathConstraint","Spine.Skeleton#SortPathConstraintAttachment$1","Spine.Skeleton#SortPathConstraintAttachment","Spine.Skeleton#SortPhysicsConstraint","Spine.Skeleton#SortBone","Spine.Skeleton#UpdateWorldTransform","Spine.Skeleton#UpdateWorldTransform$1","Spine.Skeleton#PhysicsTranslate","Spine.Skeleton#PhysicsRotate","Spine.Skeleton#Update","Spine.Skeleton#SetToSetupPose","Spine.Skeleton#SetBonesToSetupPose","Spine.Skeleton#SetSlotsToSetupPose","Spine.Skeleton#FindBone","Spine.Skeleton#FindSlot","Spine.Skeleton#SetSkin$1","Spine.Skeleton#SetSkin","Spine.Skeleton#GetAttachment$1","Spine.Skeleton#GetAttachment","Spine.Skeleton#SetAttachment","Spine.Skeleton#FindIkConstraint","Spine.Skeleton#FindTransformConstraint","Spine.Skeleton#FindPathConstraint","Spine.Skeleton#FindPhysicsConstraint","Spine.Skeleton#GetBounds","Spine.Skeleton#toString","Spine.SkeletonLoader#Scale#get","Spine.SkeletonLoader#Scale#set","Spine.SkeletonLoader#init","Spine.SkeletonLoader#ctor","Spine.SkeletonLoader#$ctor1","Spine.SkeletonBinary.LinkedMesh#ctor","Spine.SkeletonBinary.SkeletonInput#init","Spine.SkeletonBinary.SkeletonInput#ctor","Spine.SkeletonBinary.SkeletonInput#Read","Spine.SkeletonBinary.SkeletonInput#ReadUByte","Spine.SkeletonBinary.SkeletonInput#ReadSByte","Spine.SkeletonBinary.SkeletonInput#ReadBoolean","Spine.SkeletonBinary.SkeletonInput#ReadFloat","Spine.SkeletonBinary.SkeletonInput#ReadInt","Spine.SkeletonBinary.SkeletonInput#ReadInt$1","Spine.SkeletonBinary.SkeletonInput#ReadLong","Spine.SkeletonBinary.SkeletonInput#ReadString","Spine.SkeletonBinary.SkeletonInput#ReadStringRef","Spine.SkeletonBinary.SkeletonInput#ReadFully","Spine.SkeletonBinary.SkeletonInput#GetVersionString","Spine.SkeletonBinary.SkeletonInput#GetVersionStringOld3X","Spine.SkeletonBounds#MinX#get","Spine.SkeletonBounds#MinX#set","Spine.SkeletonBounds#MinY#get","Spine.SkeletonBounds#MinY#set","Spine.SkeletonBounds#MaxX#get","Spine.SkeletonBounds#MaxX#set","Spine.SkeletonBounds#MaxY#get","Spine.SkeletonBounds#MaxY#set","Spine.SkeletonBounds#Width#get","Spine.SkeletonBounds#Height#get","Spine.SkeletonBounds#init","Spine.SkeletonBounds#ctor","Spine.SkeletonBounds#Update","Spine.SkeletonBounds#AabbCompute","Spine.SkeletonBounds#AabbContainsPoint","Spine.SkeletonBounds#AabbIntersectsSegment","Spine.SkeletonBounds#AabbIntersectsSkeleton","Spine.SkeletonBounds#ContainsPoint$1","Spine.SkeletonBounds#ContainsPoint","Spine.SkeletonBounds#IntersectsSegment","Spine.SkeletonBounds#IntersectsSegment$1","Spine.SkeletonBounds#GetPolygon","Spine.SkeletonClipping#MakeClockwise","Spine.SkeletonClipping#ClippedVertices#get","Spine.SkeletonClipping#ClippedTriangles#get","Spine.SkeletonClipping#ClippedUVs#get","Spine.SkeletonClipping#IsClipping#get","Spine.SkeletonClipping#init","Spine.SkeletonClipping#ClipStart","Spine.SkeletonClipping#ClipEnd$1","Spine.SkeletonClipping#ClipEnd","Spine.SkeletonClipping#ClipTriangles","Spine.SkeletonClipping#ClipTriangles$1","Spine.SkeletonClipping#Clip","Spine.SkeletonData#Name#get","Spine.SkeletonData#Name#set","Spine.SkeletonData#Bones#get","Spine.SkeletonData#Slots#get","Spine.SkeletonData#Skins#get","Spine.SkeletonData#Skins#set","Spine.SkeletonData#DefaultSkin#get","Spine.SkeletonData#DefaultSkin#set","Spine.SkeletonData#Events#get","Spine.SkeletonData#Events#set","Spine.SkeletonData#Animations#get","Spine.SkeletonData#Animations#set","Spine.SkeletonData#IkConstraints#get","Spine.SkeletonData#IkConstraints#set","Spine.SkeletonData#TransformConstraints#get","Spine.SkeletonData#TransformConstraints#set","Spine.SkeletonData#PathConstraints#get","Spine.SkeletonData#PathConstraints#set","Spine.SkeletonData#PhysicsConstraints#get","Spine.SkeletonData#PhysicsConstraints#set","Spine.SkeletonData#X#get","Spine.SkeletonData#X#set","Spine.SkeletonData#Y#get","Spine.SkeletonData#Y#set","Spine.SkeletonData#Width#get","Spine.SkeletonData#Width#set","Spine.SkeletonData#Height#get","Spine.SkeletonData#Height#set","Spine.SkeletonData#ReferenceScale#get","Spine.SkeletonData#ReferenceScale#set","Spine.SkeletonData#Version#get","Spine.SkeletonData#Version#set","Spine.SkeletonData#Hash#get","Spine.SkeletonData#Hash#set","Spine.SkeletonData#ImagesPath#get","Spine.SkeletonData#ImagesPath#set","Spine.SkeletonData#AudioPath#get","Spine.SkeletonData#AudioPath#set","Spine.SkeletonData#Fps#get","Spine.SkeletonData#Fps#set","Spine.SkeletonData#init","Spine.SkeletonData#FindBone","Spine.SkeletonData#FindSlot","Spine.SkeletonData#FindSkin","Spine.SkeletonData#FindEvent","Spine.SkeletonData#FindAnimation","Spine.SkeletonData#FindIkConstraint","Spine.SkeletonData#FindTransformConstraint","Spine.SkeletonData#FindPathConstraint","Spine.SkeletonData#FindPhysicsConstraint","Spine.SkeletonData#toString","Spine.SkeletonJson.LinkedMesh#ctor","Spine.Skin#Name#get","Spine.Skin#Attachments#get","Spine.Skin#Bones#get","Spine.Skin#Constraints#get","Spine.Skin#init","Spine.Skin#ctor","Spine.Skin#SetAttachment","Spine.Skin#AddSkin","Spine.Skin#CopySkin","Spine.Skin#GetAttachment","Spine.Skin#RemoveAttachment","Spine.Skin#GetAttachments","Spine.Skin#Clear","Spine.Skin#toString","Spine.Skin#AttachAll","Spine.Skin.SkinEntry#getDefaultValue","Spine.Skin.SkinEntry#SlotIndex#get","Spine.Skin.SkinEntry#Name#get","Spine.Skin.SkinEntry#Attachment#get","Spine.Skin.SkinEntry#$ctor1","Spine.Skin.SkinEntry#ctor","Spine.Skin.SkinEntry#getHashCode","Spine.Skin.SkinEntry#equals","Spine.Skin.SkinEntry#$clone","Spine.Skin.SkinKey#getDefaultValue","Spine.Skin.SkinKey#$ctor1","Spine.Skin.SkinKey#ctor","Spine.Skin.SkinKey#getHashCode","Spine.Skin.SkinKey#equals","Spine.Skin.SkinKey#$clone","Spine.Slot#Data#get","Spine.Slot#Bone#get","Spine.Slot#Skeleton#get","Spine.Slot#R#get","Spine.Slot#R#set","Spine.Slot#G#get","Spine.Slot#G#set","Spine.Slot#B#get","Spine.Slot#B#set","Spine.Slot#A#get","Spine.Slot#A#set","Spine.Slot#R2#get","Spine.Slot#R2#set","Spine.Slot#G2#get","Spine.Slot#G2#set","Spine.Slot#B2#get","Spine.Slot#B2#set","Spine.Slot#HasSecondColor#get","Spine.Slot#HasSecondColor#set","Spine.Slot#Attachment#get","Spine.Slot#Attachment#set","Spine.Slot#SequenceIndex#get","Spine.Slot#SequenceIndex#set","Spine.Slot#Deform#get","Spine.Slot#Deform#set","Spine.Slot#init","Spine.Slot#$ctor1","Spine.Slot#ctor","Spine.Slot#ClampColor","Spine.Slot#ClampSecondColor","Spine.Slot#SetToSetupPose","Spine.Slot#toString","Spine.SlotData#Index#get","Spine.SlotData#Name#get","Spine.SlotData#BoneData#get","Spine.SlotData#R#get","Spine.SlotData#R#set","Spine.SlotData#G#get","Spine.SlotData#G#set","Spine.SlotData#B#get","Spine.SlotData#B#set","Spine.SlotData#A#get","Spine.SlotData#A#set","Spine.SlotData#R2#get","Spine.SlotData#R2#set","Spine.SlotData#G2#get","Spine.SlotData#G2#set","Spine.SlotData#B2#get","Spine.SlotData#B2#set","Spine.SlotData#HasSecondColor#get","Spine.SlotData#HasSecondColor#set","Spine.SlotData#AttachmentName#get","Spine.SlotData#AttachmentName#set","Spine.SlotData#BlendMode#get","Spine.SlotData#BlendMode#set","Spine.SlotData#init","Spine.SlotData#ctor","Spine.SlotData#toString","Spine.SpineSkeletonExtensions#IsWeighted","Spine.SpineSkeletonExtensions#InheritsRotation","Spine.SpineSkeletonExtensions#InheritsScale","Spine.Triangulator#IsConcave","Spine.Triangulator#PositiveArea","Spine.Triangulator#Winding","Spine.Triangulator#init","Spine.Triangulator#Triangulate","Spine.Triangulator#Decompose","Spine.Unity.ActivateBasedOnFlipDirection#init","Spine.Unity.ActivateBasedOnFlipDirection#Start","Spine.Unity.ActivateBasedOnFlipDirection#FixedUpdate","Spine.Unity.ActivateBasedOnFlipDirection#HandleFlip","Spine.Unity.ActivateBasedOnFlipDirection#ResetJointPositions","Spine.Unity.ActivateBasedOnFlipDirection#CompensateMovementAfterFlipX","Spine.Unity.AnimationTools.TimelineExtensions#Evaluate$1","Spine.Unity.AnimationTools.TimelineExtensions#Evaluate$2","Spine.Unity.AnimationTools.TimelineExtensions#Evaluate","Spine.Unity.AnimationTools.TimelineExtensions#EvaluateTranslateXYMix","Spine.Unity.AnimationTools.TimelineExtensions#EvaluateRotateMix","Spine.Unity.AnimationTools.TimelineExtensions#FindTranslateTimelineForBone","Spine.Unity.AnimationTools.TimelineExtensions#FindTimelineForBone","Spine.Unity.AnimationTools.TimelineExtensions#FindTransformConstraintTimeline","Spine.Unity.AtlasAssetBase#TextureLoadingMode#get","Spine.Unity.AtlasAssetBase#TextureLoadingMode#set","Spine.Unity.AtlasAssetBase#OnDemandTextureLoader#get","Spine.Unity.AtlasAssetBase#OnDemandTextureLoader#set","Spine.Unity.AtlasAssetBase#init","Spine.Unity.AtlasAssetBase#BeginCustomTextureLoading","Spine.Unity.AtlasAssetBase#EndCustomTextureLoading","Spine.Unity.AtlasAssetBase#RequireTexturesLoaded","Spine.Unity.AtlasAssetBase#RequireTextureLoaded","Spine.Unity.AttachmentTools.AtlasUtilities#init","Spine.Unity.AttachmentTools.AtlasUtilities#Init","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegion$2","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegion$3","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegion","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegion$1","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegion$4","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegionPMAClone$2","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegionPMAClone$3","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegionPMAClone","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegionPMAClone$1","Spine.Unity.AttachmentTools.AtlasUtilities#ToSpineAtlasPage","Spine.Unity.AttachmentTools.AtlasUtilities#GetRepackedAttachments","Spine.Unity.AttachmentTools.AtlasUtilities#GetRepackedAttachments$1","Spine.Unity.AttachmentTools.AtlasUtilities#AddRegionTexturesToPack","Spine.Unity.AttachmentTools.AtlasUtilities#GetRepackedSkin","Spine.Unity.AttachmentTools.AtlasUtilities#GetRepackedSkin$1","Spine.Unity.AttachmentTools.AtlasUtilities#ToSprite","Spine.Unity.AttachmentTools.AtlasUtilities#ClearCache","Spine.Unity.AttachmentTools.AtlasUtilities#ToTexture","Spine.Unity.AttachmentTools.AtlasUtilities#ToTexture$1","Spine.Unity.AttachmentTools.AtlasUtilities#GetClone","Spine.Unity.AttachmentTools.AtlasUtilities#CopyTexture","Spine.Unity.AttachmentTools.AtlasUtilities#CopyTextureApplyPMA","Spine.Unity.AttachmentTools.AtlasUtilities#IsRenderable","Spine.Unity.AttachmentTools.AtlasUtilities#SpineUnityFlipRect","Spine.Unity.AttachmentTools.AtlasUtilities#GetUnityRect","Spine.Unity.AttachmentTools.AtlasUtilities#GetUnityRect$1","Spine.Unity.AttachmentTools.AtlasUtilities#GetSpineAtlasRect","Spine.Unity.AttachmentTools.AtlasUtilities#UVRectToTextureRect","Spine.Unity.AttachmentTools.AtlasUtilities#TextureRectToUVRect","Spine.Unity.AttachmentTools.AtlasUtilities#UVRectToAtlasRegion","Spine.Unity.AttachmentTools.AtlasUtilities#GetMainTexture","Spine.Unity.AttachmentTools.AtlasUtilities#GetTexture$1","Spine.Unity.AttachmentTools.AtlasUtilities#GetTexture","Spine.Unity.AttachmentTools.AtlasUtilities#CopyTextureAttributesFrom","Spine.Unity.AttachmentTools.AtlasUtilities#InverseLerp","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#getDefaultValue","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#$ctor1","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#ctor","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#getHashCode","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#equals","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#$clone","Spine.Unity.AttachmentTools.AttachmentCloneExtensions#GetRemappedClone$1","Spine.Unity.AttachmentTools.AttachmentCloneExtensions#GetRemappedClone","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#ToRegionAttachment$2","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#ToRegionAttachment$1","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#ToRegionAttachment","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#ToRegionAttachmentPMAClone$1","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#ToRegionAttachmentPMAClone","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#SetScale$1","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#SetScale","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#SetPositionOffset$1","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#SetPositionOffset","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#SetRotation","Spine.Unity.BlendModeMaterials#init","Spine.Unity.BlendModeMaterials#CreateAndAssignMaterials","Spine.Unity.BlendModeMaterials#CreateAndAssignMaterials$1","Spine.Unity.BlendModeMaterials#CreateForRegion","Spine.Unity.BlendModeMaterials#CreateReplacementMaterial","Spine.Unity.BlendModeMaterials#RequiresBlendModeMaterials#get","Spine.Unity.BlendModeMaterials#RequiresBlendModeMaterials#set","Spine.Unity.BlendModeMaterials#init","Spine.Unity.BlendModeMaterials#BlendModeForMaterial","Spine.Unity.BlendModeMaterials#UpdateBlendmodeMaterialsRequiredState","Spine.Unity.BlendModeMaterials#ApplyMaterials","Spine.Unity.BlendModeMaterials#CloneAtlasRegionWithMaterial","Spine.Unity.BlendModeMaterialsAsset.AtlasMaterialCache#init","Spine.Unity.BlendModeMaterialsAsset.AtlasMaterialCache#CloneAtlasRegionWithMaterial","Spine.Unity.BlendModeMaterialsAsset.AtlasMaterialCache#GetAtlasPageWithMaterial","Spine.Unity.BlendModeMaterialsAsset.AtlasMaterialCache#Dispose","Spine.Unity.BoneFollower#SkeletonRenderer#get","Spine.Unity.BoneFollower#SkeletonRenderer#set","Spine.Unity.BoneFollower#init","Spine.Unity.BoneFollower#SetBone","Spine.Unity.BoneFollower#Awake","Spine.Unity.BoneFollower#HandleRebuildRenderer","Spine.Unity.BoneFollower#Initialize","Spine.Unity.BoneFollower#OnDestroy","Spine.Unity.BoneFollower#LateUpdate","Spine.Unity.BoneFollower#GetAttachmentZPosition","Spine.Unity.BoneFollowerGraphic#SkeletonGraphic#get","Spine.Unity.BoneFollowerGraphic#SkeletonGraphic#set","Spine.Unity.BoneFollowerGraphic#init","Spine.Unity.BoneFollowerGraphic#SetBone","Spine.Unity.BoneFollowerGraphic#Awake","Spine.Unity.BoneFollowerGraphic#Initialize","Spine.Unity.BoneFollowerGraphic#LateUpdate","Spine.Unity.BoneFollowerGraphic#GetAttachmentZPosition","Spine.Unity.BoundingBoxFollower#init","Spine.Unity.BoundingBoxFollower#Slot#get","Spine.Unity.BoundingBoxFollower#CurrentAttachment#get","Spine.Unity.BoundingBoxFollower#CurrentAttachmentName#get","Spine.Unity.BoundingBoxFollower#CurrentCollider#get","Spine.Unity.BoundingBoxFollower#IsTrigger#get","Spine.Unity.BoundingBoxFollower#init","Spine.Unity.BoundingBoxFollower#Start","Spine.Unity.BoundingBoxFollower#OnEnable","Spine.Unity.BoundingBoxFollower#HandleRebuild","Spine.Unity.BoundingBoxFollower#Initialize","Spine.Unity.BoundingBoxFollower#AddCollidersForSkin","Spine.Unity.BoundingBoxFollower#OnDisable","Spine.Unity.BoundingBoxFollower#ClearState","Spine.Unity.BoundingBoxFollower#DisposeExcessCollidersAfter","Spine.Unity.BoundingBoxFollower#LateUpdate","Spine.Unity.BoundingBoxFollower#MatchAttachment","Spine.Unity.BoundingBoxFollowerGraphic#init","Spine.Unity.BoundingBoxFollowerGraphic#Slot#get","Spine.Unity.BoundingBoxFollowerGraphic#CurrentAttachment#get","Spine.Unity.BoundingBoxFollowerGraphic#CurrentAttachmentName#get","Spine.Unity.BoundingBoxFollowerGraphic#CurrentCollider#get","Spine.Unity.BoundingBoxFollowerGraphic#IsTrigger#get","Spine.Unity.BoundingBoxFollowerGraphic#init","Spine.Unity.BoundingBoxFollowerGraphic#Start","Spine.Unity.BoundingBoxFollowerGraphic#OnEnable","Spine.Unity.BoundingBoxFollowerGraphic#HandleRebuild","Spine.Unity.BoundingBoxFollowerGraphic#Initialize","Spine.Unity.BoundingBoxFollowerGraphic#AddCollidersForSkin","Spine.Unity.BoundingBoxFollowerGraphic#OnDisable","Spine.Unity.BoundingBoxFollowerGraphic#ClearState","Spine.Unity.BoundingBoxFollowerGraphic#DisposeExcessCollidersAfter","Spine.Unity.BoundingBoxFollowerGraphic#LateUpdate","Spine.Unity.BoundingBoxFollowerGraphic#MatchAttachment","Spine.Unity.DoubleBuffered$1#init","Spine.Unity.DoubleBuffered$1#GetCurrent","Spine.Unity.DoubleBuffered$1#GetNext","Spine.Unity.EventDataReferenceAsset#init","Spine.Unity.EventDataReferenceAsset#op_Implicit","Spine.Unity.EventDataReferenceAsset#EventData#get","Spine.Unity.EventDataReferenceAsset#Initialize","Spine.Unity.ISpineComponentExtensions#IsNullOrDestroyed","Spine.Unity.MeshGenerator#init","Spine.Unity.MeshGenerator#GenerateSingleSubmeshInstruction","Spine.Unity.MeshGenerator#RequiresMultipleSubmeshesByDrawOrder","Spine.Unity.MeshGenerator#GenerateSkeletonRendererInstruction","Spine.Unity.MeshGenerator#TryReplaceMaterials","Spine.Unity.MeshGenerator#SolveTangents2DEnsureSize","Spine.Unity.MeshGenerator#SolveTangents2DTriangles","Spine.Unity.MeshGenerator#SolveTangents2DBuffer","Spine.Unity.MeshGenerator#FillMeshLocal$1","Spine.Unity.MeshGenerator#FillMeshLocal","Spine.Unity.MeshGenerator#UV2#get","Spine.Unity.MeshGenerator#UV3#get","Spine.Unity.MeshGenerator#VertexCount#get","Spine.Unity.MeshGenerator#Buffers#get","Spine.Unity.MeshGenerator#SkeletonClipping#get","Spine.Unity.MeshGenerator#init","Spine.Unity.MeshGenerator#ctor","Spine.Unity.MeshGenerator#SubmeshIndexCount","Spine.Unity.MeshGenerator#Begin","Spine.Unity.MeshGenerator#AddSubmesh","Spine.Unity.MeshGenerator#BuildMesh","Spine.Unity.MeshGenerator#BuildMeshWithArrays","Spine.Unity.MeshGenerator#ScaleVertexData","Spine.Unity.MeshGenerator#ScaleAndOffsetVertexData","Spine.Unity.MeshGenerator#GetMeshBounds","Spine.Unity.MeshGenerator#AddAttachmentTintBlack","Spine.Unity.MeshGenerator#PrepareOptionalUVBuffer","Spine.Unity.MeshGenerator#ResizeOptionalUVBuffer","Spine.Unity.MeshGenerator#FillVertexData","Spine.Unity.MeshGenerator#FillLateVertexData","Spine.Unity.MeshGenerator#FillTriangles","Spine.Unity.MeshGenerator#EnsureVertexCapacity","Spine.Unity.MeshGenerator#TrimExcess","Spine.Unity.MeshGenerator.Settings#Default#get","Spine.Unity.MeshGenerator.Settings#getDefaultValue","Spine.Unity.MeshGenerator.Settings#ctor","Spine.Unity.MeshGenerator.Settings#getHashCode","Spine.Unity.MeshGenerator.Settings#equals","Spine.Unity.MeshGenerator.Settings#$clone","Spine.Unity.MeshGeneratorBuffers#getDefaultValue","Spine.Unity.MeshGeneratorBuffers#uv2Buffer#get","Spine.Unity.MeshGeneratorBuffers#uv3Buffer#get","Spine.Unity.MeshGeneratorBuffers#ctor","Spine.Unity.MeshGeneratorBuffers#getHashCode","Spine.Unity.MeshGeneratorBuffers#equals","Spine.Unity.MeshGeneratorBuffers#$clone","Spine.Unity.MeshRendererBuffers#init","Spine.Unity.MeshRendererBuffers#Initialize","Spine.Unity.MeshRendererBuffers#GetUpdatedSharedMaterialsArray","Spine.Unity.MeshRendererBuffers#MaterialsChangedInLastUpdate","Spine.Unity.MeshRendererBuffers#UpdateSharedMaterials","Spine.Unity.MeshRendererBuffers#GetNextMesh","Spine.Unity.MeshRendererBuffers#Clear","Spine.Unity.MeshRendererBuffers#Dispose","Spine.Unity.MeshRendererBuffers.SmartMesh#init","Spine.Unity.MeshRendererBuffers.SmartMesh#Clear","Spine.Unity.MeshRendererBuffers.SmartMesh#Dispose","Spine.Unity.OnDemandTextureLoader#addTextureRequested","Spine.Unity.OnDemandTextureLoader#removeTextureRequested","Spine.Unity.OnDemandTextureLoader#addTextureLoaded","Spine.Unity.OnDemandTextureLoader#removeTextureLoaded","Spine.Unity.OnDemandTextureLoader#addTextureLoadFailed","Spine.Unity.OnDemandTextureLoader#removeTextureLoadFailed","Spine.Unity.OnDemandTextureLoader#addTextureUnloaded","Spine.Unity.OnDemandTextureLoader#removeTextureUnloaded","Spine.Unity.OnDemandTextureLoader#HasNullMainTexturesAssigned","Spine.Unity.OnDemandTextureLoader#OnTextureRequested","Spine.Unity.OnDemandTextureLoader#OnTextureLoaded","Spine.Unity.OnDemandTextureLoader#OnTextureLoadFailed","Spine.Unity.OnDemandTextureLoader#OnTextureUnloaded","Spine.Unity.SkeletonDataAsset#CreateRuntimeInstance","Spine.Unity.SkeletonDataAsset#CreateRuntimeInstance$1","Spine.Unity.SkeletonDataAsset#ReadSkeletonData","Spine.Unity.SkeletonDataAsset#ReadSkeletonData$1","Spine.Unity.SkeletonDataAsset#ReadSkeletonData$2","Spine.Unity.SkeletonDataAsset#IsLoaded#get","Spine.Unity.SkeletonDataAsset#init","Spine.Unity.SkeletonDataAsset#Reset","Spine.Unity.SkeletonDataAsset#SetupRuntimeBlendModeMaterials","Spine.Unity.SkeletonDataAsset#Clear","Spine.Unity.SkeletonDataAsset#GetAnimationStateData","Spine.Unity.SkeletonDataAsset#GetSkeletonData","Spine.Unity.SkeletonDataAsset#InitializeWithData","Spine.Unity.SkeletonDataAsset#FillStateData","Spine.Unity.SkeletonDataAsset#GetAtlasArray","Spine.Unity.SkeletonDataCompatibility.CompatibilityProblemInfo#DescriptionString","Spine.Unity.SkeletonExtensions#init","Spine.Unity.SkeletonExtensions#GetColor$2","Spine.Unity.SkeletonExtensions#GetColor$1","Spine.Unity.SkeletonExtensions#GetColor","Spine.Unity.SkeletonExtensions#GetColor$3","Spine.Unity.SkeletonExtensions#GetColorTintBlack","Spine.Unity.SkeletonExtensions#SetColor$4","Spine.Unity.SkeletonExtensions#SetColor$5","Spine.Unity.SkeletonExtensions#SetColor$6","Spine.Unity.SkeletonExtensions#SetColor$7","Spine.Unity.SkeletonExtensions#SetColor$2","Spine.Unity.SkeletonExtensions#SetColor$3","Spine.Unity.SkeletonExtensions#SetColor","Spine.Unity.SkeletonExtensions#SetColor$1","Spine.Unity.SkeletonExtensions#SetLocalScale","Spine.Unity.SkeletonExtensions#GetMatrix4x4","Spine.Unity.SkeletonExtensions#SetLocalPosition","Spine.Unity.SkeletonExtensions#SetLocalPosition$1","Spine.Unity.SkeletonExtensions#GetLocalPosition","Spine.Unity.SkeletonExtensions#GetSkeletonSpacePosition","Spine.Unity.SkeletonExtensions#GetSkeletonSpacePosition$1","Spine.Unity.SkeletonExtensions#GetWorldPosition","Spine.Unity.SkeletonExtensions#GetWorldPosition$1","Spine.Unity.SkeletonExtensions#GetWorldPosition$2","Spine.Unity.SkeletonExtensions#GetWorldPosition$4","Spine.Unity.SkeletonExtensions#GetWorldPosition$3","Spine.Unity.SkeletonExtensions#GetQuaternion","Spine.Unity.SkeletonExtensions#GetLocalQuaternion","Spine.Unity.SkeletonExtensions#GetLocalScale","Spine.Unity.SkeletonExtensions#GetWorldToLocalMatrix","Spine.Unity.SkeletonExtensions#WorldToLocal","Spine.Unity.SkeletonExtensions#SetPositionSkeletonSpace","Spine.Unity.SkeletonExtensions#GetMaterial","Spine.Unity.SkeletonExtensions#GetLocalVertices","Spine.Unity.SkeletonExtensions#GetWorldVertices","Spine.Unity.SkeletonGraphicCustomMaterials#init","Spine.Unity.SkeletonGraphicCustomMaterials#SetCustomMaterialOverrides","Spine.Unity.SkeletonGraphicCustomMaterials#RemoveCustomMaterialOverrides","Spine.Unity.SkeletonGraphicCustomMaterials#SetCustomTextureOverrides","Spine.Unity.SkeletonGraphicCustomMaterials#RemoveCustomTextureOverrides","Spine.Unity.SkeletonGraphicCustomMaterials#OnEnable","Spine.Unity.SkeletonGraphicCustomMaterials#OnDisable","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#inherits","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#getDefaultValue","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#ctor","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#equalsT","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#getHashCode","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#$clone","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#inherits","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#getDefaultValue","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#ctor","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#equalsT","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#getHashCode","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#$clone","Spine.Unity.SkeletonMecanim.MecanimTranslator#init","Spine.Unity.SkeletonMecanim.MecanimTranslator#AnimationTime","Spine.Unity.SkeletonMecanim.MecanimTranslator#ToSpineAnimationTime","Spine.Unity.SkeletonMecanim.MecanimTranslator#Animator#get","Spine.Unity.SkeletonMecanim.MecanimTranslator#MecanimLayerCount#get","Spine.Unity.SkeletonMecanim.MecanimTranslator#MecanimLayerNames#get","Spine.Unity.SkeletonMecanim.MecanimTranslator#init","Spine.Unity.SkeletonMecanim.MecanimTranslator#addOnClipApplied","Spine.Unity.SkeletonMecanim.MecanimTranslator#removeOnClipApplied","Spine.Unity.SkeletonMecanim.MecanimTranslator#Initialize","Spine.Unity.SkeletonMecanim.MecanimTranslator#ApplyAnimation","Spine.Unity.SkeletonMecanim.MecanimTranslator#ApplyInterruptionAnimation","Spine.Unity.SkeletonMecanim.MecanimTranslator#OnClipAppliedCallback","Spine.Unity.SkeletonMecanim.MecanimTranslator#Apply","Spine.Unity.SkeletonMecanim.MecanimTranslator#MatchWeights","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetActiveAnimationAndTime","Spine.Unity.SkeletonMecanim.MecanimTranslator#InitClipInfosForLayers","Spine.Unity.SkeletonMecanim.MecanimTranslator#ClearClipInfosForLayers","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetMixMode","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetStateUpdatesFromAnimator","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetAnimatorClipInfos","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetAnimatorStateInfos","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetAnimation","Spine.Unity.SkeletonMecanim.MecanimTranslator.AnimationClipEqualityComparer#init","Spine.Unity.SkeletonMecanim.MecanimTranslator.AnimationClipEqualityComparer#equals2","Spine.Unity.SkeletonMecanim.MecanimTranslator.AnimationClipEqualityComparer#getHashCode2","Spine.Unity.SkeletonMecanim.MecanimTranslator.ClipInfos#init","Spine.Unity.SkeletonMecanim.MecanimTranslator.IntEqualityComparer#init","Spine.Unity.SkeletonMecanim.MecanimTranslator.IntEqualityComparer#equals2","Spine.Unity.SkeletonMecanim.MecanimTranslator.IntEqualityComparer#getHashCode2","Spine.Unity.SkeletonRootMotionBase#RootMotionBone#get","Spine.Unity.SkeletonRootMotionBase#UsesRigidbody#get","Spine.Unity.SkeletonRootMotionBase#PreviousRigidbodyRootMotion2D#get","Spine.Unity.SkeletonRootMotionBase#PreviousRigidbodyRootMotion3D#get","Spine.Unity.SkeletonRootMotionBase#AdditionalRigidbody2DMovement#get","Spine.Unity.SkeletonRootMotionBase#AdditionalRigidbody2DMovement#set","Spine.Unity.SkeletonRootMotionBase#SkeletonAnimationUsesFixedUpdate#get","Spine.Unity.SkeletonRootMotionBase#AdditionalScale#get","Spine.Unity.SkeletonRootMotionBase#TargetSkeletonComponent#get","Spine.Unity.SkeletonRootMotionBase#TargetSkeletonAnimationComponent#get","Spine.Unity.SkeletonRootMotionBase#init","Spine.Unity.SkeletonRootMotionBase#Reset","Spine.Unity.SkeletonRootMotionBase#Start","Spine.Unity.SkeletonRootMotionBase#InitializeOnRebuild","Spine.Unity.SkeletonRootMotionBase#Initialize","Spine.Unity.SkeletonRootMotionBase#FixedUpdate","Spine.Unity.SkeletonRootMotionBase#PhysicsUpdate","Spine.Unity.SkeletonRootMotionBase#OnDisable","Spine.Unity.SkeletonRootMotionBase#FindRigidbodyComponent","Spine.Unity.SkeletonRootMotionBase#CalculateAnimationsRotationDelta","Spine.Unity.SkeletonRootMotionBase#SetRootMotionBone","Spine.Unity.SkeletonRootMotionBase#AdjustRootMotionToDistance","Spine.Unity.SkeletonRootMotionBase#GetAnimationRootMotion","Spine.Unity.SkeletonRootMotionBase#GetAnimationRootMotion$1","Spine.Unity.SkeletonRootMotionBase#GetAnimationRootMotionRotation","Spine.Unity.SkeletonRootMotionBase#GetAnimationRootMotionRotation$1","Spine.Unity.SkeletonRootMotionBase#ApplyConstraintToPos","Spine.Unity.SkeletonRootMotionBase#ApplyConstraintToRotation","Spine.Unity.SkeletonRootMotionBase#UpdateLastConstraintPos","Spine.Unity.SkeletonRootMotionBase#UpdateLastConstraintRotation","Spine.Unity.SkeletonRootMotionBase#GetAnimationRootMotionInfo","Spine.Unity.SkeletonRootMotionBase#GetConstraintLastPosIndex","Spine.Unity.SkeletonRootMotionBase#FindTransformConstraintsAffectingBone","Spine.Unity.SkeletonRootMotionBase#GetTimelineMovementDelta","Spine.Unity.SkeletonRootMotionBase#GatherTopLevelBones","Spine.Unity.SkeletonRootMotionBase#HandleUpdateLocal","Spine.Unity.SkeletonRootMotionBase#ApplyRootMotion","Spine.Unity.SkeletonRootMotionBase#ApplyTransformConstraints","Spine.Unity.SkeletonRootMotionBase#GetScaleAffectingRootMotion","Spine.Unity.SkeletonRootMotionBase#GetScaleAffectingRootMotion$1","Spine.Unity.SkeletonRootMotionBase#GetSkeletonSpaceMovementDelta","Spine.Unity.SkeletonRootMotionBase#GetSkeletonSpaceRotationDelta","Spine.Unity.SkeletonRootMotionBase#SetEffectiveBoneOffsetsTo","Spine.Unity.SkeletonRootMotionBase#ClearEffectiveBoneOffsets","Spine.Unity.SkeletonRootMotionBase#ClearRigidbodyTempMovement","Spine.Unity.SkeletonPartsRenderer#NewPartsRendererGameObject","Spine.Unity.SkeletonPartsRenderer#MeshGenerator#get","Spine.Unity.SkeletonPartsRenderer#MeshRenderer#get","Spine.Unity.SkeletonPartsRenderer#MeshFilter#get","Spine.Unity.SkeletonPartsRenderer#init","Spine.Unity.SkeletonPartsRenderer#LazyIntialize","Spine.Unity.SkeletonPartsRenderer#OnDestroy","Spine.Unity.SkeletonPartsRenderer#ClearMesh","Spine.Unity.SkeletonPartsRenderer#RenderParts","Spine.Unity.SkeletonPartsRenderer#SetPropertyBlock","Spine.Unity.SkeletonRenderer.SpriteMaskInteractionMaterials#AnyMaterialCreated#get","Spine.Unity.SkeletonRenderer.SpriteMaskInteractionMaterials#init","Spine.Unity.SkeletonRendererCustomMaterials#init","Spine.Unity.SkeletonRendererCustomMaterials#SetCustomSlotMaterials","Spine.Unity.SkeletonRendererCustomMaterials#RemoveCustomSlotMaterials","Spine.Unity.SkeletonRendererCustomMaterials#SetCustomMaterialOverrides","Spine.Unity.SkeletonRendererCustomMaterials#RemoveCustomMaterialOverrides","Spine.Unity.SkeletonRendererCustomMaterials#OnEnable","Spine.Unity.SkeletonRendererCustomMaterials#OnDisable","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#inherits","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#getDefaultValue","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#ctor","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#equalsT","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#getHashCode","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#$clone","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#inherits","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#getDefaultValue","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#ctor","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#equalsT","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#getHashCode","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#$clone","Spine.Unity.SkeletonRendererInstruction#GeometryNotEqual","Spine.Unity.SkeletonRendererInstruction#init","Spine.Unity.SkeletonRendererInstruction#Clear","Spine.Unity.SkeletonRendererInstruction#Dispose","Spine.Unity.SkeletonRendererInstruction#SetWithSubset","Spine.Unity.SkeletonRendererInstruction#Set","Spine.Unity.SkeletonRenderSeparator#init","Spine.Unity.SkeletonRenderSeparator#AddToSkeletonRenderer","Spine.Unity.SkeletonRenderSeparator#SkeletonRenderer#get","Spine.Unity.SkeletonRenderSeparator#SkeletonRenderer#set","Spine.Unity.SkeletonRenderSeparator#init","Spine.Unity.SkeletonRenderSeparator#AddPartsRenderer","Spine.Unity.SkeletonRenderSeparator#OnEnable","Spine.Unity.SkeletonRenderSeparator#Update","Spine.Unity.SkeletonRenderSeparator#OnDisable","Spine.Unity.SkeletonRenderSeparator#UpdateVisibility","Spine.Unity.SkeletonRenderSeparator#HandleRender","Spine.Unity.SkeletonRenderSeparator#ClearPartsRendererMeshes","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#getDefaultValue","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#init","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#ctor","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#getHashCode","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#equals","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#$clone","Spine.Unity.SkeletonSubmeshGraphic#SetMaterialDirty","Spine.Unity.SkeletonSubmeshGraphic#SetVerticesDirty","Spine.Unity.SkeletonSubmeshGraphic#OnPopulateMesh","Spine.Unity.SkeletonSubmeshGraphic#OnDisable","Spine.Unity.SkeletonSubmeshGraphic#OnEnable","Spine.Unity.SkeletonSubmeshGraphic#UpdateModifiedMaterial","Spine.Unity.SkeletonUtility#AddBoundingBoxGameObject","Spine.Unity.SkeletonUtility#AddBoundingBoxGameObject$1","Spine.Unity.SkeletonUtility#AddBoundingBoxAsComponent","Spine.Unity.SkeletonUtility#SetColliderPointsLocal","Spine.Unity.SkeletonUtility#GetBoundingBoxBounds","Spine.Unity.SkeletonUtility#AddBoneRigidbody2D","Spine.Unity.SkeletonUtility#SkeletonComponent#get","Spine.Unity.SkeletonUtility#Skeleton#get","Spine.Unity.SkeletonUtility#IsValid#get","Spine.Unity.SkeletonUtility#PositionScale#get","Spine.Unity.SkeletonUtility#PositionOffset#get","Spine.Unity.SkeletonUtility#init","Spine.Unity.SkeletonUtility#Update","Spine.Unity.SkeletonUtility#UpdateToMeshScaleAndOffset","Spine.Unity.SkeletonUtility#ResubscribeEvents","Spine.Unity.SkeletonUtility#ResubscribeIndependentEvents","Spine.Unity.SkeletonUtility#ResubscribeDependentEvents","Spine.Unity.SkeletonUtility#OnEnable","Spine.Unity.SkeletonUtility#Start","Spine.Unity.SkeletonUtility#OnDisable","Spine.Unity.SkeletonUtility#HandleRendererReset$1","Spine.Unity.SkeletonUtility#HandleRendererReset","Spine.Unity.SkeletonUtility#RegisterBone","Spine.Unity.SkeletonUtility#UnregisterBone","Spine.Unity.SkeletonUtility#RegisterConstraint","Spine.Unity.SkeletonUtility#UnregisterConstraint","Spine.Unity.SkeletonUtility#CollectBones","Spine.Unity.SkeletonUtility#UpdateLocal","Spine.Unity.SkeletonUtility#UpdateWorld","Spine.Unity.SkeletonUtility#UpdateComplete","Spine.Unity.SkeletonUtility#UpdateAllBones","Spine.Unity.SkeletonUtility#GetBoneRoot","Spine.Unity.SkeletonUtility#SpawnRoot","Spine.Unity.SkeletonUtility#SpawnHierarchy","Spine.Unity.SkeletonUtility#SpawnBoneRecursively","Spine.Unity.SkeletonUtility#SpawnBone","Spine.Unity.SkeletonUtilityBone#BoneTransformModeIncompatible","Spine.Unity.SkeletonUtilityBone#IncompatibleTransformMode#get","Spine.Unity.SkeletonUtilityBone#init","Spine.Unity.SkeletonUtilityBone#Reset","Spine.Unity.SkeletonUtilityBone#OnEnable","Spine.Unity.SkeletonUtilityBone#HandleOnReset","Spine.Unity.SkeletonUtilityBone#OnDisable","Spine.Unity.SkeletonUtilityBone#DoUpdate","Spine.Unity.SkeletonUtilityBone#AddBoundingBox","Spine.Unity.SkeletonUtilityConstraint#OnEnable","Spine.Unity.SkeletonUtilityConstraint#OnDisable","Spine.Unity.SpineAttributeBase#init","Spine.Unity.SpineAtlasRegion#ctor","Spine.Unity.SpineAttachment.Hierarchy#getDefaultValue","Spine.Unity.SpineAttachment.Hierarchy#$ctor1","Spine.Unity.SpineAttachment.Hierarchy#ctor","Spine.Unity.SpineAttachment.Hierarchy#getHashCode","Spine.Unity.SpineAttachment.Hierarchy#equals","Spine.Unity.SpineAttachment.Hierarchy#$clone","Spine.Unity.SpineMesh#init","Spine.Unity.SpineMesh#NewSkeletonMesh","Spine.Unity.SubmeshInstruction#getDefaultValue","Spine.Unity.SubmeshInstruction#SlotCount#get","Spine.Unity.SubmeshInstruction#ctor","Spine.Unity.SubmeshInstruction#toString","Spine.Unity.SubmeshInstruction#getHashCode","Spine.Unity.SubmeshInstruction#equals","Spine.Unity.SubmeshInstruction#$clone","Spine.Unity.WaitForSpineAnimation#System$Collections$IEnumerator$Current#get","Spine.Unity.WaitForSpineAnimation#init","Spine.Unity.WaitForSpineAnimation#ctor","Spine.Unity.WaitForSpineAnimation#NowWaitFor","Spine.Unity.WaitForSpineAnimation#System$Collections$IEnumerator$moveNext","Spine.Unity.WaitForSpineAnimation#System$Collections$IEnumerator$reset","Spine.Unity.WaitForSpineAnimation#SafeSubscribe","Spine.Unity.WaitForSpineAnimation#HandleComplete","Spine.Unity.WaitForSpineEvent#WillUnsubscribeAfterFiring#get","Spine.Unity.WaitForSpineEvent#WillUnsubscribeAfterFiring#set","Spine.Unity.WaitForSpineEvent#System$Collections$IEnumerator$Current#get","Spine.Unity.WaitForSpineEvent#init","Spine.Unity.WaitForSpineEvent#ctor","Spine.Unity.WaitForSpineEvent#$ctor2","Spine.Unity.WaitForSpineEvent#$ctor1","Spine.Unity.WaitForSpineEvent#$ctor3","Spine.Unity.WaitForSpineEvent#Subscribe","Spine.Unity.WaitForSpineEvent#SubscribeByName","Spine.Unity.WaitForSpineEvent#HandleAnimationStateEventByName","Spine.Unity.WaitForSpineEvent#HandleAnimationStateEvent","Spine.Unity.WaitForSpineEvent#NowWaitFor","Spine.Unity.WaitForSpineEvent#NowWaitFor$1","Spine.Unity.WaitForSpineEvent#Clear","Spine.Unity.WaitForSpineEvent#System$Collections$IEnumerator$moveNext","Spine.Unity.WaitForSpineEvent#System$Collections$IEnumerator$reset","Spine.Unity.WaitForSpineTrackEntryEnd#System$Collections$IEnumerator$Current#get","Spine.Unity.WaitForSpineTrackEntryEnd#init","Spine.Unity.WaitForSpineTrackEntryEnd#ctor","Spine.Unity.WaitForSpineTrackEntryEnd#HandleEnd","Spine.Unity.WaitForSpineTrackEntryEnd#SafeSubscribe","Spine.Unity.WaitForSpineTrackEntryEnd#NowWaitFor","Spine.Unity.WaitForSpineTrackEntryEnd#System$Collections$IEnumerator$moveNext","Spine.Unity.WaitForSpineTrackEntryEnd#System$Collections$IEnumerator$reset","Sub#getDefaultValue","Sub#ctor","Sub#getHashCode","Sub#equals","Sub#$clone","Spine.CurveTimeline#init","Spine.CurveTimeline#ctor","Spine.CurveTimeline#SetLinear","Spine.CurveTimeline#SetStepped","Spine.CurveTimeline#GetCurveType","Spine.CurveTimeline#Shrink","Spine.CurveTimeline#SetBezier","Spine.CurveTimeline#GetBezierValue","Spine.AnimationStateData.AnimationPairComparer#init","Spine.AnimationStateData.AnimationPairComparer#System$Collections$Generic$IEqualityComparer$1$Spine$AnimationStateData$AnimationPair$equals2","Spine.AnimationStateData.AnimationPairComparer#System$Collections$Generic$IEqualityComparer$1$Spine$AnimationStateData$AnimationPair$getHashCode2","Spine.AtlasRegion#packedWidth#get","Spine.AtlasRegion#packedWidth#set","Spine.AtlasRegion#packedHeight#get","Spine.AtlasRegion#packedHeight#set","Spine.AtlasRegion#OriginalWidth#get","Spine.AtlasRegion#OriginalHeight#get","Spine.AtlasRegion#Clone","Spine.AtlasAttachmentLoader#ctor","Spine.AtlasAttachmentLoader#LoadSequence","Spine.AtlasAttachmentLoader#NewRegionAttachment","Spine.AtlasAttachmentLoader#NewMeshAttachment","Spine.AtlasAttachmentLoader#NewBoundingBoxAttachment","Spine.AtlasAttachmentLoader#NewPathAttachment","Spine.AtlasAttachmentLoader#NewPointAttachment","Spine.AtlasAttachmentLoader#NewClippingAttachment","Spine.AtlasAttachmentLoader#FindRegion","Spine.AttachmentTimeline#SlotIndex#get","Spine.AttachmentTimeline#AttachmentNames#get","Spine.AttachmentTimeline#ctor","Spine.AttachmentTimeline#SetFrame","Spine.AttachmentTimeline#Apply","Spine.AttachmentTimeline#SetAttachment","Spine.Bone#Data#get","Spine.Bone#Skeleton#get","Spine.Bone#Parent#get","Spine.Bone#Children#get","Spine.Bone#Active#get","Spine.Bone#X#get","Spine.Bone#X#set","Spine.Bone#Y#get","Spine.Bone#Y#set","Spine.Bone#Rotation#get","Spine.Bone#Rotation#set","Spine.Bone#ScaleX#get","Spine.Bone#ScaleX#set","Spine.Bone#ScaleY#get","Spine.Bone#ScaleY#set","Spine.Bone#ShearX#get","Spine.Bone#ShearX#set","Spine.Bone#ShearY#get","Spine.Bone#ShearY#set","Spine.Bone#Inherit#get","Spine.Bone#Inherit#set","Spine.Bone#AppliedRotation#get","Spine.Bone#AppliedRotation#set","Spine.Bone#AX#get","Spine.Bone#AX#set","Spine.Bone#AY#get","Spine.Bone#AY#set","Spine.Bone#AScaleX#get","Spine.Bone#AScaleX#set","Spine.Bone#AScaleY#get","Spine.Bone#AScaleY#set","Spine.Bone#AShearX#get","Spine.Bone#AShearX#set","Spine.Bone#AShearY#get","Spine.Bone#AShearY#set","Spine.Bone#A#get","Spine.Bone#A#set","Spine.Bone#B#get","Spine.Bone#B#set","Spine.Bone#C#get","Spine.Bone#C#set","Spine.Bone#D#get","Spine.Bone#D#set","Spine.Bone#WorldX#get","Spine.Bone#WorldX#set","Spine.Bone#WorldY#get","Spine.Bone#WorldY#set","Spine.Bone#WorldRotationX#get","Spine.Bone#WorldRotationY#get","Spine.Bone#WorldScaleX#get","Spine.Bone#WorldScaleY#get","Spine.Bone#init","Spine.Bone#$ctor1","Spine.Bone#ctor","Spine.Bone#Update","Spine.Bone#UpdateWorldTransform","Spine.Bone#UpdateWorldTransform$1","Spine.Bone#SetToSetupPose","Spine.Bone#UpdateAppliedTransform","Spine.Bone#WorldToLocal","Spine.Bone#LocalToWorld","Spine.Bone#WorldToParent","Spine.Bone#ParentToWorld","Spine.Bone#WorldToLocalRotation","Spine.Bone#LocalToWorldRotation","Spine.Bone#RotateWorld","Spine.Bone#toString","Spine.VertexAttachment#init","Spine.VertexAttachment#Id#get","Spine.VertexAttachment#Bones#get","Spine.VertexAttachment#Bones#set","Spine.VertexAttachment#Vertices#get","Spine.VertexAttachment#Vertices#set","Spine.VertexAttachment#WorldVerticesLength#get","Spine.VertexAttachment#WorldVerticesLength#set","Spine.VertexAttachment#TimelineAttachment#get","Spine.VertexAttachment#TimelineAttachment#set","Spine.VertexAttachment#$ctor1","Spine.VertexAttachment#ctor","Spine.VertexAttachment#ComputeWorldVertices$1","Spine.VertexAttachment#ComputeWorldVertices","Spine.DrawOrderTimeline#init","Spine.DrawOrderTimeline#DrawOrders#get","Spine.DrawOrderTimeline#ctor","Spine.DrawOrderTimeline#SetFrame","Spine.DrawOrderTimeline#Apply","Spine.EventTimeline#init","Spine.EventTimeline#Events#get","Spine.EventTimeline#ctor","Spine.EventTimeline#SetFrame","Spine.EventTimeline#Apply","Spine.IkConstraint#Apply$1","Spine.IkConstraint#Apply","Spine.IkConstraint#Bones#get","Spine.IkConstraint#Target#get","Spine.IkConstraint#Target#set","Spine.IkConstraint#Mix#get","Spine.IkConstraint#Mix#set","Spine.IkConstraint#Softness#get","Spine.IkConstraint#Softness#set","Spine.IkConstraint#BendDirection#get","Spine.IkConstraint#BendDirection#set","Spine.IkConstraint#Compress#get","Spine.IkConstraint#Compress#set","Spine.IkConstraint#Stretch#get","Spine.IkConstraint#Stretch#set","Spine.IkConstraint#Active#get","Spine.IkConstraint#Data#get","Spine.IkConstraint#init","Spine.IkConstraint#$ctor1","Spine.IkConstraint#ctor","Spine.IkConstraint#SetToSetupPose","Spine.IkConstraint#Update","Spine.IkConstraint#toString","Spine.IkConstraintData#Bones#get","Spine.IkConstraintData#Target#get","Spine.IkConstraintData#Target#set","Spine.IkConstraintData#Mix#get","Spine.IkConstraintData#Mix#set","Spine.IkConstraintData#Softness#get","Spine.IkConstraintData#Softness#set","Spine.IkConstraintData#BendDirection#get","Spine.IkConstraintData#BendDirection#set","Spine.IkConstraintData#Compress#get","Spine.IkConstraintData#Compress#set","Spine.IkConstraintData#Stretch#get","Spine.IkConstraintData#Stretch#set","Spine.IkConstraintData#Uniform#get","Spine.IkConstraintData#Uniform#set","Spine.IkConstraintData#init","Spine.IkConstraintData#ctor","Spine.InheritTimeline#init","Spine.InheritTimeline#BoneIndex#get","Spine.InheritTimeline#FrameEntries#get","Spine.InheritTimeline#ctor","Spine.InheritTimeline#SetFrame","Spine.InheritTimeline#Apply","Spine.PathConstraint#init","Spine.PathConstraint#ArraysFill","Spine.PathConstraint#AddBeforePosition","Spine.PathConstraint#AddAfterPosition","Spine.PathConstraint#AddCurvePosition","Spine.PathConstraint#Position#get","Spine.PathConstraint#Position#set","Spine.PathConstraint#Spacing#get","Spine.PathConstraint#Spacing#set","Spine.PathConstraint#MixRotate#get","Spine.PathConstraint#MixRotate#set","Spine.PathConstraint#MixX#get","Spine.PathConstraint#MixX#set","Spine.PathConstraint#MixY#get","Spine.PathConstraint#MixY#set","Spine.PathConstraint#Bones#get","Spine.PathConstraint#Target#get","Spine.PathConstraint#Target#set","Spine.PathConstraint#Active#get","Spine.PathConstraint#Data#get","Spine.PathConstraint#init","Spine.PathConstraint#$ctor1","Spine.PathConstraint#ctor","Spine.PathConstraint#SetToSetupPose","Spine.PathConstraint#Update","Spine.PathConstraint#ComputeWorldPositions","Spine.PathConstraint#toString","Spine.PathConstraintData#Bones#get","Spine.PathConstraintData#Target#get","Spine.PathConstraintData#Target#set","Spine.PathConstraintData#PositionMode#get","Spine.PathConstraintData#PositionMode#set","Spine.PathConstraintData#SpacingMode#get","Spine.PathConstraintData#SpacingMode#set","Spine.PathConstraintData#RotateMode#get","Spine.PathConstraintData#RotateMode#set","Spine.PathConstraintData#OffsetRotation#get","Spine.PathConstraintData#OffsetRotation#set","Spine.PathConstraintData#Position#get","Spine.PathConstraintData#Position#set","Spine.PathConstraintData#Spacing#get","Spine.PathConstraintData#Spacing#set","Spine.PathConstraintData#RotateMix#get","Spine.PathConstraintData#RotateMix#set","Spine.PathConstraintData#MixX#get","Spine.PathConstraintData#MixX#set","Spine.PathConstraintData#MixY#get","Spine.PathConstraintData#MixY#set","Spine.PathConstraintData#init","Spine.PathConstraintData#ctor","Spine.PhysicsConstraint#Bone#get","Spine.PhysicsConstraint#Bone#set","Spine.PhysicsConstraint#Inertia#get","Spine.PhysicsConstraint#Inertia#set","Spine.PhysicsConstraint#Strength#get","Spine.PhysicsConstraint#Strength#set","Spine.PhysicsConstraint#Damping#get","Spine.PhysicsConstraint#Damping#set","Spine.PhysicsConstraint#MassInverse#get","Spine.PhysicsConstraint#MassInverse#set","Spine.PhysicsConstraint#Wind#get","Spine.PhysicsConstraint#Wind#set","Spine.PhysicsConstraint#Gravity#get","Spine.PhysicsConstraint#Gravity#set","Spine.PhysicsConstraint#Mix#get","Spine.PhysicsConstraint#Mix#set","Spine.PhysicsConstraint#Active#get","Spine.PhysicsConstraint#Data#get","Spine.PhysicsConstraint#init","Spine.PhysicsConstraint#$ctor1","Spine.PhysicsConstraint#ctor","Spine.PhysicsConstraint#Reset","Spine.PhysicsConstraint#SetToSetupPose","Spine.PhysicsConstraint#Translate","Spine.PhysicsConstraint#Rotate","Spine.PhysicsConstraint#Update","Spine.PhysicsConstraint#getData","Spine.PhysicsConstraint#toString","Spine.PhysicsConstraintData#Bone#get","Spine.PhysicsConstraintData#Step#get","Spine.PhysicsConstraintData#Step#set","Spine.PhysicsConstraintData#X#get","Spine.PhysicsConstraintData#X#set","Spine.PhysicsConstraintData#Y#get","Spine.PhysicsConstraintData#Y#set","Spine.PhysicsConstraintData#Rotate#get","Spine.PhysicsConstraintData#Rotate#set","Spine.PhysicsConstraintData#ScaleX#get","Spine.PhysicsConstraintData#ScaleX#set","Spine.PhysicsConstraintData#ShearX#get","Spine.PhysicsConstraintData#ShearX#set","Spine.PhysicsConstraintData#Limit#get","Spine.PhysicsConstraintData#Limit#set","Spine.PhysicsConstraintData#Inertia#get","Spine.PhysicsConstraintData#Inertia#set","Spine.PhysicsConstraintData#Strength#get","Spine.PhysicsConstraintData#Strength#set","Spine.PhysicsConstraintData#Damping#get","Spine.PhysicsConstraintData#Damping#set","Spine.PhysicsConstraintData#MassInverse#get","Spine.PhysicsConstraintData#MassInverse#set","Spine.PhysicsConstraintData#Wind#get","Spine.PhysicsConstraintData#Wind#set","Spine.PhysicsConstraintData#Gravity#get","Spine.PhysicsConstraintData#Gravity#set","Spine.PhysicsConstraintData#Mix#get","Spine.PhysicsConstraintData#Mix#set","Spine.PhysicsConstraintData#InertiaGlobal#get","Spine.PhysicsConstraintData#InertiaGlobal#set","Spine.PhysicsConstraintData#StrengthGlobal#get","Spine.PhysicsConstraintData#StrengthGlobal#set","Spine.PhysicsConstraintData#DampingGlobal#get","Spine.PhysicsConstraintData#DampingGlobal#set","Spine.PhysicsConstraintData#MassGlobal#get","Spine.PhysicsConstraintData#MassGlobal#set","Spine.PhysicsConstraintData#WindGlobal#get","Spine.PhysicsConstraintData#WindGlobal#set","Spine.PhysicsConstraintData#GravityGlobal#get","Spine.PhysicsConstraintData#GravityGlobal#set","Spine.PhysicsConstraintData#MixGlobal#get","Spine.PhysicsConstraintData#MixGlobal#set","Spine.PhysicsConstraintData#ctor","Spine.PhysicsConstraintResetTimeline#init","Spine.PhysicsConstraintResetTimeline#PhysicsConstraintIndex#get","Spine.PhysicsConstraintResetTimeline#FrameCount#get","Spine.PhysicsConstraintResetTimeline#ctor","Spine.PhysicsConstraintResetTimeline#SetFrame","Spine.PhysicsConstraintResetTimeline#Apply","Spine.PointAttachment#X#get","Spine.PointAttachment#X#set","Spine.PointAttachment#Y#get","Spine.PointAttachment#Y#set","Spine.PointAttachment#Rotation#get","Spine.PointAttachment#Rotation#set","Spine.PointAttachment#$ctor1","Spine.PointAttachment#ctor","Spine.PointAttachment#ComputeWorldPosition","Spine.PointAttachment#ComputeWorldRotation","Spine.PointAttachment#Copy","Spine.Pow#ctor","Spine.Pow#Apply$1","Spine.RegionAttachment#init","Spine.RegionAttachment#X#get","Spine.RegionAttachment#X#set","Spine.RegionAttachment#Y#get","Spine.RegionAttachment#Y#set","Spine.RegionAttachment#Rotation#get","Spine.RegionAttachment#Rotation#set","Spine.RegionAttachment#ScaleX#get","Spine.RegionAttachment#ScaleX#set","Spine.RegionAttachment#ScaleY#get","Spine.RegionAttachment#ScaleY#set","Spine.RegionAttachment#Width#get","Spine.RegionAttachment#Width#set","Spine.RegionAttachment#Height#get","Spine.RegionAttachment#Height#set","Spine.RegionAttachment#R#get","Spine.RegionAttachment#R#set","Spine.RegionAttachment#G#get","Spine.RegionAttachment#G#set","Spine.RegionAttachment#B#get","Spine.RegionAttachment#B#set","Spine.RegionAttachment#A#get","Spine.RegionAttachment#A#set","Spine.RegionAttachment#Region#get","Spine.RegionAttachment#Region#set","Spine.RegionAttachment#Offset#get","Spine.RegionAttachment#UVs#get","Spine.RegionAttachment#Sequence#get","Spine.RegionAttachment#Sequence#set","Spine.RegionAttachment#init","Spine.RegionAttachment#$ctor1","Spine.RegionAttachment#ctor","Spine.RegionAttachment#UpdateRegion","Spine.RegionAttachment#ComputeWorldVertices","Spine.RegionAttachment#Copy","Spine.SequenceTimeline#init","Spine.SequenceTimeline#FrameEntries#get","Spine.SequenceTimeline#SlotIndex#get","Spine.SequenceTimeline#Attachment#get","Spine.SequenceTimeline#ctor","Spine.SequenceTimeline#SetFrame","Spine.SequenceTimeline#Apply","Spine.SkeletonBinary#init","Spine.SkeletonBinary#GetVersionString","Spine.SkeletonBinary#init","Spine.SkeletonBinary#$ctor1","Spine.SkeletonBinary#ctor","Spine.SkeletonBinary#ReadSkeletonData","Spine.SkeletonBinary#ReadSkeletonData$1","Spine.SkeletonBinary#ReadSkin","Spine.SkeletonBinary#ReadAttachment","Spine.SkeletonBinary#ReadSequence","Spine.SkeletonBinary#ReadVertices","Spine.SkeletonBinary#ReadFloatArray","Spine.SkeletonBinary#ReadShortArray","Spine.SkeletonBinary#ReadAnimation","Spine.SkeletonBinary#ReadTimeline","Spine.SkeletonBinary#ReadTimeline$1","Spine.SkeletonBinary#SetBezier","Spine.SkeletonJson#ReadSequence","Spine.SkeletonJson#ReadTimeline","Spine.SkeletonJson#ReadTimeline$1","Spine.SkeletonJson#ReadCurve","Spine.SkeletonJson#SetBezier","Spine.SkeletonJson#GetFloatArray","Spine.SkeletonJson#GetIntArray","Spine.SkeletonJson#GetFloat","Spine.SkeletonJson#GetInt$1","Spine.SkeletonJson#GetInt","Spine.SkeletonJson#GetBoolean","Spine.SkeletonJson#GetString","Spine.SkeletonJson#ToColor","Spine.SkeletonJson#init","Spine.SkeletonJson#$ctor1","Spine.SkeletonJson#ctor","Spine.SkeletonJson#ReadSkeletonData","Spine.SkeletonJson#ReadSkeletonData$1","Spine.SkeletonJson#ReadAttachment","Spine.SkeletonJson#ReadVertices","Spine.SkeletonJson#FindSlotIndex","Spine.SkeletonJson#ReadAnimation","Spine.Skin.SkinKeyComparer#init","Spine.Skin.SkinKeyComparer#System$Collections$Generic$IEqualityComparer$1$Spine$Skin$SkinKey$equals2","Spine.Skin.SkinKeyComparer#System$Collections$Generic$IEqualityComparer$1$Spine$Skin$SkinKey$getHashCode2","Spine.TrackEntry#inherits","Spine.TrackEntry#TrackIndex#get","Spine.TrackEntry#Animation#get","Spine.TrackEntry#Loop#get","Spine.TrackEntry#Loop#set","Spine.TrackEntry#Delay#get","Spine.TrackEntry#Delay#set","Spine.TrackEntry#TrackTime#get","Spine.TrackEntry#TrackTime#set","Spine.TrackEntry#TrackEnd#get","Spine.TrackEntry#TrackEnd#set","Spine.TrackEntry#TrackComplete#get","Spine.TrackEntry#AnimationStart#get","Spine.TrackEntry#AnimationStart#set","Spine.TrackEntry#AnimationEnd#get","Spine.TrackEntry#AnimationEnd#set","Spine.TrackEntry#AnimationLast#get","Spine.TrackEntry#AnimationLast#set","Spine.TrackEntry#AnimationTime#get","Spine.TrackEntry#TimeScale#get","Spine.TrackEntry#TimeScale#set","Spine.TrackEntry#Alpha#get","Spine.TrackEntry#Alpha#set","Spine.TrackEntry#InterruptAlpha#get","Spine.TrackEntry#EventThreshold#get","Spine.TrackEntry#EventThreshold#set","Spine.TrackEntry#AlphaAttachmentThreshold#get","Spine.TrackEntry#AlphaAttachmentThreshold#set","Spine.TrackEntry#MixAttachmentThreshold#get","Spine.TrackEntry#MixAttachmentThreshold#set","Spine.TrackEntry#MixDrawOrderThreshold#get","Spine.TrackEntry#MixDrawOrderThreshold#set","Spine.TrackEntry#Next#get","Spine.TrackEntry#Previous#get","Spine.TrackEntry#WasApplied#get","Spine.TrackEntry#IsNextReady#get","Spine.TrackEntry#IsComplete#get","Spine.TrackEntry#MixTime#get","Spine.TrackEntry#MixTime#set","Spine.TrackEntry#MixDuration#get","Spine.TrackEntry#MixDuration#set","Spine.TrackEntry#MixBlend#get","Spine.TrackEntry#MixBlend#set","Spine.TrackEntry#MixingFrom#get","Spine.TrackEntry#MixingTo#get","Spine.TrackEntry#HoldPrevious#get","Spine.TrackEntry#HoldPrevious#set","Spine.TrackEntry#Reverse#get","Spine.TrackEntry#Reverse#set","Spine.TrackEntry#ShortestRotation#get","Spine.TrackEntry#ShortestRotation#set","Spine.TrackEntry#IsEmptyAnimation#get","Spine.TrackEntry#init","Spine.TrackEntry#OnStart","Spine.TrackEntry#OnInterrupt","Spine.TrackEntry#OnEnd","Spine.TrackEntry#OnDispose","Spine.TrackEntry#OnComplete","Spine.TrackEntry#OnEvent","Spine.TrackEntry#Reset","Spine.TrackEntry#SetMixDuration","Spine.TrackEntry#ResetRotationDirections","Spine.TrackEntry#toString","Spine.TrackEntry#AllowImmediateQueue","Spine.TransformConstraint#Bones#get","Spine.TransformConstraint#Target#get","Spine.TransformConstraint#Target#set","Spine.TransformConstraint#MixRotate#get","Spine.TransformConstraint#MixRotate#set","Spine.TransformConstraint#MixX#get","Spine.TransformConstraint#MixX#set","Spine.TransformConstraint#MixY#get","Spine.TransformConstraint#MixY#set","Spine.TransformConstraint#MixScaleX#get","Spine.TransformConstraint#MixScaleX#set","Spine.TransformConstraint#MixScaleY#get","Spine.TransformConstraint#MixScaleY#set","Spine.TransformConstraint#MixShearY#get","Spine.TransformConstraint#MixShearY#set","Spine.TransformConstraint#Active#get","Spine.TransformConstraint#Data#get","Spine.TransformConstraint#$ctor1","Spine.TransformConstraint#ctor","Spine.TransformConstraint#SetToSetupPose","Spine.TransformConstraint#Update","Spine.TransformConstraint#ApplyAbsoluteWorld","Spine.TransformConstraint#ApplyRelativeWorld","Spine.TransformConstraint#ApplyAbsoluteLocal","Spine.TransformConstraint#ApplyRelativeLocal","Spine.TransformConstraint#toString","Spine.TransformConstraintData#Bones#get","Spine.TransformConstraintData#Target#get","Spine.TransformConstraintData#Target#set","Spine.TransformConstraintData#MixRotate#get","Spine.TransformConstraintData#MixRotate#set","Spine.TransformConstraintData#MixX#get","Spine.TransformConstraintData#MixX#set","Spine.TransformConstraintData#MixY#get","Spine.TransformConstraintData#MixY#set","Spine.TransformConstraintData#MixScaleX#get","Spine.TransformConstraintData#MixScaleX#set","Spine.TransformConstraintData#MixScaleY#get","Spine.TransformConstraintData#MixScaleY#set","Spine.TransformConstraintData#MixShearY#get","Spine.TransformConstraintData#MixShearY#set","Spine.TransformConstraintData#OffsetRotation#get","Spine.TransformConstraintData#OffsetRotation#set","Spine.TransformConstraintData#OffsetX#get","Spine.TransformConstraintData#OffsetX#set","Spine.TransformConstraintData#OffsetY#get","Spine.TransformConstraintData#OffsetY#set","Spine.TransformConstraintData#OffsetScaleX#get","Spine.TransformConstraintData#OffsetScaleX#set","Spine.TransformConstraintData#OffsetScaleY#get","Spine.TransformConstraintData#OffsetScaleY#set","Spine.TransformConstraintData#OffsetShearY#get","Spine.TransformConstraintData#OffsetShearY#set","Spine.TransformConstraintData#Relative#get","Spine.TransformConstraintData#Relative#set","Spine.TransformConstraintData#Local#get","Spine.TransformConstraintData#Local#set","Spine.TransformConstraintData#init","Spine.TransformConstraintData#ctor","Spine.Unity.BlendModeMaterialsAsset#ApplyMaterials","Spine.Unity.BlendModeMaterialsAsset#init","Spine.Unity.BlendModeMaterialsAsset#Apply","Spine.Unity.MaterialsTextureLoader#ctor","Spine.Unity.MaterialsTextureLoader#Load","Spine.Unity.MaterialsTextureLoader#Unload","Spine.Unity.NoOpTextureLoader#Load","Spine.Unity.NoOpTextureLoader#Unload","Spine.Unity.RegionlessAttachmentLoader#EmptyRegion#get","Spine.Unity.RegionlessAttachmentLoader#NewRegionAttachment","Spine.Unity.RegionlessAttachmentLoader#NewMeshAttachment","Spine.Unity.RegionlessAttachmentLoader#NewBoundingBoxAttachment","Spine.Unity.RegionlessAttachmentLoader#NewPathAttachment","Spine.Unity.RegionlessAttachmentLoader#NewPointAttachment","Spine.Unity.RegionlessAttachmentLoader#NewClippingAttachment","Spine.Unity.SkeletonMecanimRootMotion#init","Spine.Unity.SkeletonMecanimRootMotion#SkeletonMecanim#get","Spine.Unity.SkeletonMecanimRootMotion#init","Spine.Unity.SkeletonMecanimRootMotion#GetRemainingRootMotion","Spine.Unity.SkeletonMecanimRootMotion#GetRootMotionInfo","Spine.Unity.SkeletonMecanimRootMotion#Reset","Spine.Unity.SkeletonMecanimRootMotion#Initialize","Spine.Unity.SkeletonMecanimRootMotion#OnClipApplied","Spine.Unity.SkeletonMecanimRootMotion#CalculateAnimationsMovementDelta","Spine.Unity.SkeletonMecanimRootMotion#CalculateAnimationsRotationDelta","Spine.Unity.SkeletonRootMotion#init","Spine.Unity.SkeletonRootMotion#AdditionalScale#get","Spine.Unity.SkeletonRootMotion#init","Spine.Unity.SkeletonRootMotion#GetRemainingRootMotion","Spine.Unity.SkeletonRootMotion#GetRootMotionInfo","Spine.Unity.SkeletonRootMotion#Reset","Spine.Unity.SkeletonRootMotion#Initialize","Spine.Unity.SkeletonRootMotion#CalculateAnimationsMovementDelta","Spine.Unity.SkeletonRootMotion#CalculateAnimationsRotationDelta","Spine.Unity.SkeletonRootMotion#ApplyMixAlphaToDelta$1","Spine.Unity.SkeletonRootMotion#ApplyMixAlphaToDelta","Spine.Unity.SkeletonRootMotion#GetMixAlpha","Spine.Unity.SpineAnimation#ctor","Spine.Unity.SpineAtlasAsset#CreateRuntimeInstance","Spine.Unity.SpineAtlasAsset#CreateRuntimeInstance$1","Spine.Unity.SpineAtlasAsset#CreateRuntimeInstance$2","Spine.Unity.SpineAtlasAsset#IsLoaded#get","Spine.Unity.SpineAtlasAsset#Materials#get","Spine.Unity.SpineAtlasAsset#MaterialCount#get","Spine.Unity.SpineAtlasAsset#PrimaryMaterial#get","Spine.Unity.SpineAtlasAsset#Reset","Spine.Unity.SpineAtlasAsset#Clear","Spine.Unity.SpineAtlasAsset#GetAtlas","Spine.Unity.SpineAtlasAsset#GenerateMesh","Spine.Unity.SpineAttachment#getHierarchy","Spine.Unity.SpineAttachment#getAttachment","Spine.Unity.SpineAttachment#getAttachment$1","Spine.Unity.SpineAttachment#init","Spine.Unity.SpineAttachment#ctor","Spine.Unity.SpineBone#getBone","Spine.Unity.SpineBone#getBoneData","Spine.Unity.SpineBone#ctor","Spine.Unity.SpineEvent#init","Spine.Unity.SpineEvent#ctor","Spine.Unity.SpineIkConstraint#ctor","Spine.Unity.SpinePathConstraint#ctor","Spine.Unity.SpineSkin#init","Spine.Unity.SpineSkin#ctor","Spine.Unity.SpineSlot#init","Spine.Unity.SpineSlot#ctor","Spine.Unity.SpineSpriteAtlasAsset#CreateRuntimeInstance","Spine.Unity.SpineSpriteAtlasAsset#AccessPackedTexture","Spine.Unity.SpineSpriteAtlasAsset#AccessPackedSprites","Spine.Unity.SpineSpriteAtlasAsset#IsLoaded#get","Spine.Unity.SpineSpriteAtlasAsset#Materials#get","Spine.Unity.SpineSpriteAtlasAsset#MaterialCount#get","Spine.Unity.SpineSpriteAtlasAsset#PrimaryMaterial#get","Spine.Unity.SpineSpriteAtlasAsset#Reset","Spine.Unity.SpineSpriteAtlasAsset#Clear","Spine.Unity.SpineSpriteAtlasAsset#GetAtlas","Spine.Unity.SpineSpriteAtlasAsset#AssignRegionsFromSavedRegions","Spine.Unity.SpineSpriteAtlasAsset#LoadAtlas","Spine.Unity.SpineTransformConstraint#ctor","Spine.Unity.WaitForSpineAnimationComplete#ctor","Spine.Unity.WaitForSpineAnimationComplete#NowWaitFor$1","Spine.Unity.WaitForSpineAnimationEnd#ctor","Spine.Unity.WaitForSpineAnimationEnd#NowWaitFor$1","Spine.CurveTimeline1#init","Spine.CurveTimeline1#FrameEntries#get","Spine.CurveTimeline1#ctor","Spine.CurveTimeline1#SetFrame","Spine.CurveTimeline1#GetCurveValue","Spine.CurveTimeline1#GetRelativeValue","Spine.CurveTimeline1#GetAbsoluteValue","Spine.CurveTimeline1#GetAbsoluteValue$1","Spine.CurveTimeline1#GetScaleValue","Spine.Atlas#ReadEntry","Spine.Atlas#Regions#get","Spine.Atlas#Pages#get","Spine.Atlas#init","Spine.Atlas#ctor","Spine.Atlas#$ctor1","Spine.Atlas#GetEnumerator","Spine.Atlas#System$Collections$IEnumerable$GetEnumerator","Spine.Atlas#FlipV","Spine.Atlas#FindRegion","Spine.Atlas#Dispose","Spine.BoundingBoxAttachment#$ctor1","Spine.BoundingBoxAttachment#ctor","Spine.BoundingBoxAttachment#Copy","Spine.ClippingAttachment#EndSlot#get","Spine.ClippingAttachment#EndSlot#set","Spine.ClippingAttachment#$ctor1","Spine.ClippingAttachment#ctor","Spine.ClippingAttachment#Copy","Spine.CurveTimeline2#init","Spine.CurveTimeline2#FrameEntries#get","Spine.CurveTimeline2#ctor","Spine.CurveTimeline2#SetFrame","Spine.DeformTimeline#SlotIndex#get","Spine.DeformTimeline#Attachment#get","Spine.DeformTimeline#Vertices#get","Spine.DeformTimeline#ctor","Spine.DeformTimeline#SetFrame","Spine.DeformTimeline#setBezier","Spine.DeformTimeline#GetCurvePercent","Spine.DeformTimeline#Apply","Spine.IkConstraintTimeline#init","Spine.IkConstraintTimeline#FrameEntries#get","Spine.IkConstraintTimeline#IkConstraintIndex#get","Spine.IkConstraintTimeline#ctor","Spine.IkConstraintTimeline#SetFrame","Spine.IkConstraintTimeline#Apply","Spine.MeshAttachment#Region#get","Spine.MeshAttachment#Region#set","Spine.MeshAttachment#HullLength#get","Spine.MeshAttachment#HullLength#set","Spine.MeshAttachment#RegionUVs#get","Spine.MeshAttachment#RegionUVs#set","Spine.MeshAttachment#UVs#get","Spine.MeshAttachment#UVs#set","Spine.MeshAttachment#Triangles#get","Spine.MeshAttachment#Triangles#set","Spine.MeshAttachment#R#get","Spine.MeshAttachment#R#set","Spine.MeshAttachment#G#get","Spine.MeshAttachment#G#set","Spine.MeshAttachment#B#get","Spine.MeshAttachment#B#set","Spine.MeshAttachment#A#get","Spine.MeshAttachment#A#set","Spine.MeshAttachment#Path#get","Spine.MeshAttachment#Path#set","Spine.MeshAttachment#Sequence#get","Spine.MeshAttachment#Sequence#set","Spine.MeshAttachment#ParentMesh#get","Spine.MeshAttachment#ParentMesh#set","Spine.MeshAttachment#init","Spine.MeshAttachment#$ctor1","Spine.MeshAttachment#ctor","Spine.MeshAttachment#UpdateRegion","Spine.MeshAttachment#ComputeWorldVertices","Spine.MeshAttachment#NewLinkedMesh","Spine.MeshAttachment#Copy","Spine.PathAttachment#Lengths#get","Spine.PathAttachment#Lengths#set","Spine.PathAttachment#Closed#get","Spine.PathAttachment#Closed#set","Spine.PathAttachment#ConstantSpeed#get","Spine.PathAttachment#ConstantSpeed#set","Spine.PathAttachment#$ctor1","Spine.PathAttachment#ctor","Spine.PathAttachment#Copy","Spine.PathConstraintMixTimeline#init","Spine.PathConstraintMixTimeline#FrameEntries#get","Spine.PathConstraintMixTimeline#PathConstraintIndex#get","Spine.PathConstraintMixTimeline#ctor","Spine.PathConstraintMixTimeline#SetFrame","Spine.PathConstraintMixTimeline#Apply","Spine.PowOut#ctor","Spine.PowOut#Apply$1","Spine.RGB2Timeline#init","Spine.RGB2Timeline#FrameEntries#get","Spine.RGB2Timeline#SlotIndex#get","Spine.RGB2Timeline#ctor","Spine.RGB2Timeline#SetFrame","Spine.RGB2Timeline#Apply","Spine.RGBA2Timeline#init","Spine.RGBA2Timeline#FrameEntries#get","Spine.RGBA2Timeline#SlotIndex#get","Spine.RGBA2Timeline#ctor","Spine.RGBA2Timeline#SetFrame","Spine.RGBA2Timeline#Apply","Spine.RGBATimeline#init","Spine.RGBATimeline#FrameEntries#get","Spine.RGBATimeline#SlotIndex#get","Spine.RGBATimeline#ctor","Spine.RGBATimeline#SetFrame","Spine.RGBATimeline#Apply","Spine.RGBTimeline#init","Spine.RGBTimeline#FrameEntries#get","Spine.RGBTimeline#SlotIndex#get","Spine.RGBTimeline#ctor","Spine.RGBTimeline#SetFrame","Spine.RGBTimeline#Apply","Spine.TransformConstraintTimeline#init","Spine.TransformConstraintTimeline#FrameEntries#get","Spine.TransformConstraintTimeline#TransformConstraintIndex#get","Spine.TransformConstraintTimeline#ctor","Spine.TransformConstraintTimeline#SetFrame","Spine.TransformConstraintTimeline#Apply","Spine.TransformConstraintTimeline#GetCurveValue","Spine.Unity.AnimationReferenceAsset#init","Spine.Unity.AnimationReferenceAsset#op_Implicit","Spine.Unity.AnimationReferenceAsset#SkeletonDataAsset#get","Spine.Unity.AnimationReferenceAsset#Animation#get","Spine.Unity.AnimationReferenceAsset#Clear","Spine.Unity.AnimationReferenceAsset#Initialize","Spine.Unity.PointFollower#SkeletonRenderer#get","Spine.Unity.PointFollower#SkeletonComponent#get","Spine.Unity.PointFollower#IsValid#get","Spine.Unity.PointFollower#init","Spine.Unity.PointFollower#Initialize","Spine.Unity.PointFollower#HandleRebuildRenderer","Spine.Unity.PointFollower#UpdateReferences","Spine.Unity.PointFollower#OnDestroy","Spine.Unity.PointFollower#LateUpdate","Spine.Unity.SkeletonRenderer#init","Spine.Unity.SkeletonRenderer#NewSpineGameObject","Spine.Unity.SkeletonRenderer#AddSpineComponent","Spine.Unity.SkeletonRenderer#UpdateMode#get","Spine.Unity.SkeletonRenderer#UpdateMode#set","Spine.Unity.SkeletonRenderer#CustomMaterialOverride#get","Spine.Unity.SkeletonRenderer#CustomSlotMaterials#get","Spine.Unity.SkeletonRenderer#SkeletonClipping#get","Spine.Unity.SkeletonRenderer#Skeleton#get","Spine.Unity.SkeletonRenderer#PhysicsPositionInheritanceFactor#get","Spine.Unity.SkeletonRenderer#PhysicsPositionInheritanceFactor#set","Spine.Unity.SkeletonRenderer#PhysicsRotationInheritanceFactor#get","Spine.Unity.SkeletonRenderer#PhysicsRotationInheritanceFactor#set","Spine.Unity.SkeletonRenderer#PhysicsMovementRelativeTo#get","Spine.Unity.SkeletonRenderer#PhysicsMovementRelativeTo#set","Spine.Unity.SkeletonRenderer#SkeletonDataAsset#get","Spine.Unity.SkeletonRenderer#init","Spine.Unity.SkeletonRenderer#addGenerateMeshOverride","Spine.Unity.SkeletonRenderer#removeGenerateMeshOverride","Spine.Unity.SkeletonRenderer#ResetLastPosition","Spine.Unity.SkeletonRenderer#ResetLastRotation","Spine.Unity.SkeletonRenderer#ResetLastPositionAndRotation","Spine.Unity.SkeletonRenderer#SetMeshSettings","Spine.Unity.SkeletonRenderer#Awake","Spine.Unity.SkeletonRenderer#OnDisable","Spine.Unity.SkeletonRenderer#OnDestroy","Spine.Unity.SkeletonRenderer#ClearState","Spine.Unity.SkeletonRenderer#EnsureMeshGeneratorCapacity","Spine.Unity.SkeletonRenderer#Initialize","Spine.Unity.SkeletonRenderer#ApplyTransformMovementToPhysics","Spine.Unity.SkeletonRenderer#GetPhysicsTransformPosition","Spine.Unity.SkeletonRenderer#GetPhysicsTransformRotation","Spine.Unity.SkeletonRenderer#UpdateWorldTransform","Spine.Unity.SkeletonRenderer#LateUpdate","Spine.Unity.SkeletonRenderer#LateUpdateMesh","Spine.Unity.SkeletonRenderer#OnBecameVisible","Spine.Unity.SkeletonRenderer#OnBecameInvisible","Spine.Unity.SkeletonRenderer#FindAndApplySeparatorSlots$1","Spine.Unity.SkeletonRenderer#FindAndApplySeparatorSlots","Spine.Unity.SkeletonRenderer#ReapplySeparatorSlotNames","Spine.Unity.SkeletonRenderer#AssignSpriteMaskMaterials","Spine.Unity.SkeletonRenderer#InitSpriteMaskMaterialsInsideMask","Spine.Unity.SkeletonRenderer#InitSpriteMaskMaterialsOutsideMask","Spine.Unity.SkeletonRenderer#InitSpriteMaskMaterialsForMaskType","Spine.Unity.SkeletonRenderer#HandleOnDemandLoading","Spine.Unity.SkeletonRenderer#SetMaterialSettingsToFixDrawOrder","Spine.Unity.SkeletonGraphic#init","Spine.Unity.SkeletonGraphic#NewSkeletonGraphicGameObject","Spine.Unity.SkeletonGraphic#AddSkeletonGraphicComponent","Spine.Unity.SkeletonGraphic#SetRectTransformSize$1","Spine.Unity.SkeletonGraphic#SetRectTransformSize","Spine.Unity.SkeletonGraphic#SkeletonDataAsset#get","Spine.Unity.SkeletonGraphic#color#get","Spine.Unity.SkeletonGraphic#color#set","Spine.Unity.SkeletonGraphic#MeshScale#get","Spine.Unity.SkeletonGraphic#MeshOffset#get","Spine.Unity.SkeletonGraphic#UpdateMode#get","Spine.Unity.SkeletonGraphic#UpdateMode#set","Spine.Unity.SkeletonGraphic#SeparatorParts#get","Spine.Unity.SkeletonGraphic#CustomTextureOverride#get","Spine.Unity.SkeletonGraphic#CustomMaterialOverride#get","Spine.Unity.SkeletonGraphic#OverrideTexture#get","Spine.Unity.SkeletonGraphic#OverrideTexture#set","Spine.Unity.SkeletonGraphic#mainTexture#get","Spine.Unity.SkeletonGraphic#Skeleton#get","Spine.Unity.SkeletonGraphic#Skeleton#set","Spine.Unity.SkeletonGraphic#SkeletonData#get","Spine.Unity.SkeletonGraphic#IsValid#get","Spine.Unity.SkeletonGraphic#AnimationState#get","Spine.Unity.SkeletonGraphic#PhysicsPositionInheritanceFactor#get","Spine.Unity.SkeletonGraphic#PhysicsPositionInheritanceFactor#set","Spine.Unity.SkeletonGraphic#PhysicsRotationInheritanceFactor#get","Spine.Unity.SkeletonGraphic#PhysicsRotationInheritanceFactor#set","Spine.Unity.SkeletonGraphic#PhysicsMovementRelativeTo#get","Spine.Unity.SkeletonGraphic#PhysicsMovementRelativeTo#set","Spine.Unity.SkeletonGraphic#MeshGenerator#get","Spine.Unity.SkeletonGraphic#SkeletonClipping#get","Spine.Unity.SkeletonGraphic#MeshesMultipleCanvasRenderers#get","Spine.Unity.SkeletonGraphic#MaterialsMultipleCanvasRenderers#get","Spine.Unity.SkeletonGraphic#TexturesMultipleCanvasRenderers#get","Spine.Unity.SkeletonGraphic#UpdateTiming#get","Spine.Unity.SkeletonGraphic#UpdateTiming#set","Spine.Unity.SkeletonGraphic#UnscaledTime#get","Spine.Unity.SkeletonGraphic#UnscaledTime#set","Spine.Unity.SkeletonGraphic#init","Spine.Unity.SkeletonGraphic#addAssignMeshOverrideSingleRenderer","Spine.Unity.SkeletonGraphic#removeAssignMeshOverrideSingleRenderer","Spine.Unity.SkeletonGraphic#addAssignMeshOverrideMultipleRenderers","Spine.Unity.SkeletonGraphic#removeAssignMeshOverrideMultipleRenderers","Spine.Unity.SkeletonGraphic#Awake","Spine.Unity.SkeletonGraphic#OnDestroy","Spine.Unity.SkeletonGraphic#Rebuild","Spine.Unity.SkeletonGraphic#OnDisable","Spine.Unity.SkeletonGraphic#Update","Spine.Unity.SkeletonGraphic#Update$1","Spine.Unity.SkeletonGraphic#FixedUpdate","Spine.Unity.SkeletonGraphic#SyncSubmeshGraphicsWithCanvasRenderers","Spine.Unity.SkeletonGraphic#UpdateAnimationStatus","Spine.Unity.SkeletonGraphic#ApplyTransformMovementToPhysics","Spine.Unity.SkeletonGraphic#GetPhysicsTransformPosition","Spine.Unity.SkeletonGraphic#GetPhysicsTransformRotation","Spine.Unity.SkeletonGraphic#ApplyAnimation","Spine.Unity.SkeletonGraphic#AfterAnimationApplied","Spine.Unity.SkeletonGraphic#UpdateWorldTransform","Spine.Unity.SkeletonGraphic#LateUpdate","Spine.Unity.SkeletonGraphic#OnCullStateChanged","Spine.Unity.SkeletonGraphic#OnBecameVisible","Spine.Unity.SkeletonGraphic#OnBecameInvisible","Spine.Unity.SkeletonGraphic#ReapplySeparatorSlotNames","Spine.Unity.SkeletonGraphic#ResetLastPosition","Spine.Unity.SkeletonGraphic#ResetLastRotation","Spine.Unity.SkeletonGraphic#ResetLastPositionAndRotation","Spine.Unity.SkeletonGraphic#GetLastMesh","Spine.Unity.SkeletonGraphic#MatchRectTransformWithBounds","Spine.Unity.SkeletonGraphic#MatchRectTransformSingleRenderer","Spine.Unity.SkeletonGraphic#MatchRectTransformMultipleRenderers","Spine.Unity.SkeletonGraphic#SetRectTransformBounds","Spine.Unity.SkeletonGraphic#Clear","Spine.Unity.SkeletonGraphic#TrimRenderers","Spine.Unity.SkeletonGraphic#Initialize","Spine.Unity.SkeletonGraphic#PrepareInstructionsAndRenderers","Spine.Unity.SkeletonGraphic#UpdateMesh","Spine.Unity.SkeletonGraphic#UpdateMeshToInstructions","Spine.Unity.SkeletonGraphic#HasMultipleSubmeshInstructions","Spine.Unity.SkeletonGraphic#InitMeshBuffers","Spine.Unity.SkeletonGraphic#DisposeMeshBuffers","Spine.Unity.SkeletonGraphic#UpdateMeshSingleCanvasRenderer","Spine.Unity.SkeletonGraphic#UpdateMaterialsMultipleCanvasRenderers","Spine.Unity.SkeletonGraphic#UpdateMeshMultipleCanvasRenderers","Spine.Unity.SkeletonGraphic#HandleOnDemandLoading","Spine.Unity.SkeletonGraphic#EnsureCanvasRendererCount","Spine.Unity.SkeletonGraphic#PrepareRendererGameObjects","Spine.Unity.SkeletonGraphic#DisableUnusedCanvasRenderers","Spine.Unity.SkeletonGraphic#EnsureMeshesCount","Spine.Unity.SkeletonGraphic#EnsureUsedTexturesAndMaterialsCount","Spine.Unity.SkeletonGraphic#DestroyMeshes","Spine.Unity.SkeletonGraphic#EnsureSeparatorPartCount","Spine.Unity.SkeletonGraphic#UpdateSeparatorPartParents","Spine.Unity.SkeletonGraphic#SetScaledPivotOffset","Spine.Unity.SkeletonGraphic#GetLayoutScale","Spine.Unity.SkeletonGraphic#GetEffectiveLayoutMode","Spine.Unity.SkeletonGraphic#GetCurrentRectSize","Spine.AlphaTimeline#SlotIndex#get","Spine.AlphaTimeline#ctor","Spine.AlphaTimeline#Apply","Spine.PathConstraintPositionTimeline#PathConstraintIndex#get","Spine.PathConstraintPositionTimeline#ctor","Spine.PathConstraintPositionTimeline#Apply","Spine.PathConstraintSpacingTimeline#PathConstraintIndex#get","Spine.PathConstraintSpacingTimeline#ctor","Spine.PathConstraintSpacingTimeline#Apply","Spine.PhysicsConstraintTimeline#PhysicsConstraintIndex#get","Spine.PhysicsConstraintTimeline#ctor","Spine.PhysicsConstraintTimeline#Apply","Spine.RotateTimeline#BoneIndex#get","Spine.RotateTimeline#ctor","Spine.RotateTimeline#Apply","Spine.ScaleTimeline#BoneIndex#get","Spine.ScaleTimeline#ctor","Spine.ScaleTimeline#Apply","Spine.ScaleXTimeline#BoneIndex#get","Spine.ScaleXTimeline#ctor","Spine.ScaleXTimeline#Apply","Spine.ScaleYTimeline#BoneIndex#get","Spine.ScaleYTimeline#ctor","Spine.ScaleYTimeline#Apply","Spine.ShearTimeline#BoneIndex#get","Spine.ShearTimeline#ctor","Spine.ShearTimeline#Apply","Spine.ShearXTimeline#BoneIndex#get","Spine.ShearXTimeline#ctor","Spine.ShearXTimeline#Apply","Spine.ShearYTimeline#BoneIndex#get","Spine.ShearYTimeline#ctor","Spine.ShearYTimeline#Apply","Spine.TranslateTimeline#BoneIndex#get","Spine.TranslateTimeline#ctor","Spine.TranslateTimeline#Apply","Spine.TranslateTimeline#GetCurveValue","Spine.TranslateXTimeline#BoneIndex#get","Spine.TranslateXTimeline#ctor","Spine.TranslateXTimeline#Apply","Spine.TranslateYTimeline#BoneIndex#get","Spine.TranslateYTimeline#ctor","Spine.TranslateYTimeline#Apply","Spine.Unity.SkeletonAnimation#AddToGameObject","Spine.Unity.SkeletonAnimation#NewSkeletonAnimationGameObject","Spine.Unity.SkeletonAnimation#AnimationState#get","Spine.Unity.SkeletonAnimation#UpdateTiming#get","Spine.Unity.SkeletonAnimation#UpdateTiming#set","Spine.Unity.SkeletonAnimation#UnscaledTime#get","Spine.Unity.SkeletonAnimation#UnscaledTime#set","Spine.Unity.SkeletonAnimation#AnimationName#get","Spine.Unity.SkeletonAnimation#AnimationName#set","Spine.Unity.SkeletonAnimation#init","Spine.Unity.SkeletonAnimation#addOnAnimationRebuild","Spine.Unity.SkeletonAnimation#removeOnAnimationRebuild","Spine.Unity.SkeletonAnimation#addBeforeApply","Spine.Unity.SkeletonAnimation#removeBeforeApply","Spine.Unity.SkeletonAnimation#addUpdateLocal","Spine.Unity.SkeletonAnimation#removeUpdateLocal","Spine.Unity.SkeletonAnimation#addUpdateWorld","Spine.Unity.SkeletonAnimation#removeUpdateWorld","Spine.Unity.SkeletonAnimation#addUpdateComplete","Spine.Unity.SkeletonAnimation#removeUpdateComplete","Spine.Unity.SkeletonAnimation#ClearState","Spine.Unity.SkeletonAnimation#Initialize","Spine.Unity.SkeletonAnimation#Update$1","Spine.Unity.SkeletonAnimation#Update","Spine.Unity.SkeletonAnimation#FixedUpdate","Spine.Unity.SkeletonAnimation#UpdateAnimationStatus","Spine.Unity.SkeletonAnimation#ApplyAnimation","Spine.Unity.SkeletonAnimation#AfterAnimationApplied","Spine.Unity.SkeletonAnimation#LateUpdate","Spine.Unity.SkeletonAnimation#OnBecameVisible","Spine.Unity.SkeletonAnimation#OnAnimationDisposed","Spine.Unity.SkeletonMecanim#Translator#get","Spine.Unity.SkeletonMecanim#UpdateTiming#get","Spine.Unity.SkeletonMecanim#UpdateTiming#set","Spine.Unity.SkeletonMecanim#init","Spine.Unity.SkeletonMecanim#addOnAnimationRebuild","Spine.Unity.SkeletonMecanim#removeOnAnimationRebuild","Spine.Unity.SkeletonMecanim#addBeforeApply","Spine.Unity.SkeletonMecanim#removeBeforeApply","Spine.Unity.SkeletonMecanim#addUpdateLocal","Spine.Unity.SkeletonMecanim#removeUpdateLocal","Spine.Unity.SkeletonMecanim#addUpdateWorld","Spine.Unity.SkeletonMecanim#removeUpdateWorld","Spine.Unity.SkeletonMecanim#addUpdateComplete","Spine.Unity.SkeletonMecanim#removeUpdateComplete","Spine.Unity.SkeletonMecanim#Initialize","Spine.Unity.SkeletonMecanim#Update","Spine.Unity.SkeletonMecanim#Update$1","Spine.Unity.SkeletonMecanim#FixedUpdate","Spine.Unity.SkeletonMecanim#UpdateAnimation","Spine.Unity.SkeletonMecanim#ApplyAnimation","Spine.Unity.SkeletonMecanim#AfterAnimationApplied","Spine.Unity.SkeletonMecanim#LateUpdate","Spine.Unity.SkeletonMecanim#OnBecameVisible","Spine.PhysicsConstraintDampingTimeline#ctor","Spine.PhysicsConstraintDampingTimeline#Setup","Spine.PhysicsConstraintDampingTimeline#Get","Spine.PhysicsConstraintDampingTimeline#Set","Spine.PhysicsConstraintDampingTimeline#Global","Spine.PhysicsConstraintGravityTimeline#ctor","Spine.PhysicsConstraintGravityTimeline#Setup","Spine.PhysicsConstraintGravityTimeline#Get","Spine.PhysicsConstraintGravityTimeline#Set","Spine.PhysicsConstraintGravityTimeline#Global","Spine.PhysicsConstraintInertiaTimeline#ctor","Spine.PhysicsConstraintInertiaTimeline#Setup","Spine.PhysicsConstraintInertiaTimeline#Get","Spine.PhysicsConstraintInertiaTimeline#Set","Spine.PhysicsConstraintInertiaTimeline#Global","Spine.PhysicsConstraintMassTimeline#ctor","Spine.PhysicsConstraintMassTimeline#Setup","Spine.PhysicsConstraintMassTimeline#Get","Spine.PhysicsConstraintMassTimeline#Set","Spine.PhysicsConstraintMassTimeline#Global","Spine.PhysicsConstraintMixTimeline#ctor","Spine.PhysicsConstraintMixTimeline#Setup","Spine.PhysicsConstraintMixTimeline#Get","Spine.PhysicsConstraintMixTimeline#Set","Spine.PhysicsConstraintMixTimeline#Global","Spine.PhysicsConstraintStrengthTimeline#ctor","Spine.PhysicsConstraintStrengthTimeline#Setup","Spine.PhysicsConstraintStrengthTimeline#Get","Spine.PhysicsConstraintStrengthTimeline#Set","Spine.PhysicsConstraintStrengthTimeline#Global","Spine.PhysicsConstraintWindTimeline#ctor","Spine.PhysicsConstraintWindTimeline#Setup","Spine.PhysicsConstraintWindTimeline#Get","Spine.PhysicsConstraintWindTimeline#Set","Spine.PhysicsConstraintWindTimeline#Global"]' ) ); }
+if ( TRACE ) { TRACE( JSON.parse( '["ActiveObject#getDefaultValue","ActiveObject#IsSkip#get","ActiveObject#ctor","ActiveObject#getHashCode","ActiveObject#equals","ActiveObject#$clone","Anim#getDefaultValue","Anim#ctor","Anim#getHashCode","Anim#equals","Anim#$clone","AnimationController#Awake","AnimationController#Start","AnimationController#InitActionMap","AnimationController#StartAction","AnimationController#PlayAnimation","AnimationController#PlaySFX","AnimationController#WaitToAct","AudioController#CreateIns","AudioController#Awake","AudioController#InitPool","AudioController#PlayMusic","AudioController#StopMusic","AudioController#GetFreeSource","AudioController#PlaySFX","AudioController#CreatNewSource","LevelGameBase#SetAlpha","LevelGameBase#init","LevelGameBase#Awake","LevelGameBase#OnDestroy","LevelGameBase#RaiseStepDone","LevelGameBase#RaiseGameEnd","LevelGameBase#ShowEndFrame","LevelGameBase#PrepareComic","LevelGameBase#PlayComic","LevelGameBase#PopChat","CrushItem#Available#get","CrushItem#init","DG.Tweening.DOTweenAnimation#Dispatch_OnReset","DG.Tweening.DOTweenAnimation#TypeToDOTargetType","DG.Tweening.DOTweenAnimation#init","DG.Tweening.DOTweenAnimation#Awake","DG.Tweening.DOTweenAnimation#Start","DG.Tweening.DOTweenAnimation#Reset","DG.Tweening.DOTweenAnimation#OnDestroy","DG.Tweening.DOTweenAnimation#RewindThenRecreateTween","DG.Tweening.DOTweenAnimation#RewindThenRecreateTweenAndPlay","DG.Tweening.DOTweenAnimation#RecreateTween","DG.Tweening.DOTweenAnimation#RecreateTweenAndPlay","DG.Tweening.DOTweenAnimation#CreateTween","DG.Tweening.DOTweenAnimation#GetTweens","DG.Tweening.DOTweenAnimation#SetAnimationTarget","DG.Tweening.DOTweenAnimation#DOPlay","DG.Tweening.DOTweenAnimation#DOPlayBackwards","DG.Tweening.DOTweenAnimation#DOPlayForward","DG.Tweening.DOTweenAnimation#DOPause","DG.Tweening.DOTweenAnimation#DOTogglePause","DG.Tweening.DOTweenAnimation#DORewind","DG.Tweening.DOTweenAnimation#DORestart","DG.Tweening.DOTweenAnimation#DORestart$1","DG.Tweening.DOTweenAnimation#DOComplete","DG.Tweening.DOTweenAnimation#DOKill","DG.Tweening.DOTweenAnimation#DOPlayById","DG.Tweening.DOTweenAnimation#DOPlayAllById","DG.Tweening.DOTweenAnimation#DOPauseAllById","DG.Tweening.DOTweenAnimation#DOPlayBackwardsById","DG.Tweening.DOTweenAnimation#DOPlayBackwardsAllById","DG.Tweening.DOTweenAnimation#DOPlayForwardById","DG.Tweening.DOTweenAnimation#DOPlayForwardAllById","DG.Tweening.DOTweenAnimation#DOPlayNext","DG.Tweening.DOTweenAnimation#DORewindAndPlayNext","DG.Tweening.DOTweenAnimation#DORewindAllById","DG.Tweening.DOTweenAnimation#DORestartById","DG.Tweening.DOTweenAnimation#DORestartAllById","DG.Tweening.DOTweenAnimation#DOKillById","DG.Tweening.DOTweenAnimation#DOKillAllById","DG.Tweening.DOTweenAnimation#CreateEditorPreview","DG.Tweening.DOTweenAnimation#GetTweenGO","DG.Tweening.DOTweenAnimation#GetTweenTarget","DG.Tweening.DOTweenAnimation#ReEvaluateRelativeTween","DG.Tweening.DOTweenAnimationExtensions#IsSameOrSubclassOf","DG.Tweening.DOTweenCYInstruction.WaitForCompletion#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForCompletion#ctor","DG.Tweening.DOTweenCYInstruction.WaitForElapsedLoops#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForElapsedLoops#ctor","DG.Tweening.DOTweenCYInstruction.WaitForKill#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForKill#ctor","DG.Tweening.DOTweenCYInstruction.WaitForPosition#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForPosition#ctor","DG.Tweening.DOTweenCYInstruction.WaitForRewind#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForRewind#ctor","DG.Tweening.DOTweenCYInstruction.WaitForStart#keepWaiting#get","DG.Tweening.DOTweenCYInstruction.WaitForStart#ctor","DG.Tweening.DOTweenModuleSprite#DOColor","DG.Tweening.DOTweenModuleSprite#DOFade","DG.Tweening.DOTweenModuleSprite#DOGradientColor","DG.Tweening.DOTweenModuleSprite#DOBlendableColor","DG.Tweening.DOTweenModuleUI#DOFade","DG.Tweening.DOTweenModuleUI#DOFade$1","DG.Tweening.DOTweenModuleUI#DOFade$2","DG.Tweening.DOTweenModuleUI#DOFade$3","DG.Tweening.DOTweenModuleUI#DOFade$4","DG.Tweening.DOTweenModuleUI#DOColor","DG.Tweening.DOTweenModuleUI#DOColor$1","DG.Tweening.DOTweenModuleUI#DOColor$2","DG.Tweening.DOTweenModuleUI#DOColor$3","DG.Tweening.DOTweenModuleUI#DOFillAmount","DG.Tweening.DOTweenModuleUI#DOGradientColor","DG.Tweening.DOTweenModuleUI#DOFlexibleSize","DG.Tweening.DOTweenModuleUI#DOMinSize","DG.Tweening.DOTweenModuleUI#DOPreferredSize","DG.Tweening.DOTweenModuleUI#DOScale","DG.Tweening.DOTweenModuleUI#DOAnchorPos","DG.Tweening.DOTweenModuleUI#DOAnchorPosX","DG.Tweening.DOTweenModuleUI#DOAnchorPosY","DG.Tweening.DOTweenModuleUI#DOAnchorPos3D","DG.Tweening.DOTweenModuleUI#DOAnchorPos3DX","DG.Tweening.DOTweenModuleUI#DOAnchorPos3DY","DG.Tweening.DOTweenModuleUI#DOAnchorPos3DZ","DG.Tweening.DOTweenModuleUI#DOAnchorMax","DG.Tweening.DOTweenModuleUI#DOAnchorMin","DG.Tweening.DOTweenModuleUI#DOPivot","DG.Tweening.DOTweenModuleUI#DOPivotX","DG.Tweening.DOTweenModuleUI#DOPivotY","DG.Tweening.DOTweenModuleUI#DOSizeDelta","DG.Tweening.DOTweenModuleUI#DOPunchAnchorPos","DG.Tweening.DOTweenModuleUI#DOShakeAnchorPos","DG.Tweening.DOTweenModuleUI#DOShakeAnchorPos$1","DG.Tweening.DOTweenModuleUI#DOJumpAnchorPos","DG.Tweening.DOTweenModuleUI#DONormalizedPos","DG.Tweening.DOTweenModuleUI#DOHorizontalNormalizedPos","DG.Tweening.DOTweenModuleUI#DOVerticalNormalizedPos","DG.Tweening.DOTweenModuleUI#DOValue","DG.Tweening.DOTweenModuleUI#DOCounter","DG.Tweening.DOTweenModuleUI#DOText","DG.Tweening.DOTweenModuleUI#DOBlendableColor","DG.Tweening.DOTweenModuleUI#DOBlendableColor$1","DG.Tweening.DOTweenModuleUI#DOBlendableColor$2","DG.Tweening.DOTweenModuleUI#DOShapeCircle","DG.Tweening.DOTweenModuleUI.Utils#SwitchToRectTransform","DG.Tweening.DOTweenModuleUnityVersion#DOGradientColor","DG.Tweening.DOTweenModuleUnityVersion#DOGradientColor$1","DG.Tweening.DOTweenModuleUnityVersion#WaitForCompletion","DG.Tweening.DOTweenModuleUnityVersion#WaitForRewind","DG.Tweening.DOTweenModuleUnityVersion#WaitForKill","DG.Tweening.DOTweenModuleUnityVersion#WaitForElapsedLoops","DG.Tweening.DOTweenModuleUnityVersion#WaitForPosition","DG.Tweening.DOTweenModuleUnityVersion#WaitForStart","DG.Tweening.DOTweenModuleUnityVersion#DOOffset","DG.Tweening.DOTweenModuleUnityVersion#DOTiling","DG.Tweening.DOTweenModuleUtils#Init","DG.Tweening.DOTweenModuleUtils#Preserver","DG.Tweening.DOTweenModuleUtils.Physics#SetOrientationOnPath","DG.Tweening.DOTweenModuleUtils.Physics#HasRigidbody2D","DG.Tweening.DOTweenModuleUtils.Physics#HasRigidbody","DG.Tweening.DOTweenModuleUtils.Physics#CreateDOTweenPathTween","DG.Tweening.DOTweenProShortcuts#ctor","DG.Tweening.DOTweenProShortcuts#DOSpiral","FocusStep#Available#get","FocusStep#init","GameController#CreateIns","GameController#InitSubMap","GameController#Awake","GameController#InitSkeletonMap","GameController#PlayAnimation","GameController#UpdateStep","GameController#LockPlay","GameController#Complete","GameController#Win","GameController#ShowWin","GameController#ShowFail","GameController#Fail","GameController#Start","GameController#ShowSub","GameController#ActiveSub","GameController#EndAfterTime","InputButton#getDefaultValue","InputButton#ctor","InputButton#getHashCode","InputButton#equals","InputButton#$clone","InteractController#init","InteractController#Awake","InteractController#Start","InteractController#InitDragMap","InteractController#SetLockPlay","InteractController#Update","InteractController#MoveTarget","InteractController#SetTarget","InteractController#RemoveTarget","InteractController#ClickItem","InteractController#DropItem","InteractController#CheckInputDown","InteractController#CheckInputUp","ItemAction#getDefaultValue","ItemAction#IsEmpty#get","ItemAction#ctor","ItemAction#getHashCode","ItemAction#equals","ItemAction#$clone","ItemDrag#getDefaultValue","ItemDrag#IsEmpty#get","ItemDrag#ctor","ItemDrag#ClearItem","ItemDrag#getHashCode","ItemDrag#equals","ItemDrag#$clone","LayoutController#Start","LayoutController#Update","LayoutController#Fit","LevelGameBase.ComicBlock#init","LockController#init","LockController#Start","LockController#ShowLock","LockController#HideLock","LockController#PlayAnimation","LockController#InputNumber","LockController#ShowInput","LockController#CheckPassword","LockController#Reset","LockController#Correct","LockController#NotCorrect","LunaController#init","LunaController#UpdateCount","LunaController#Awake","LunaController#Start","LunaController#EndGame","LunaController#OnGameEnd","LunaController#ShowEndCard","LunaController#ClickCTA","SharpJson.JsonDecoder#DecodeText","SharpJson.JsonDecoder#ctor","SharpJson.JsonDecoder#Decode","SharpJson.JsonDecoder#ParseObject","SharpJson.JsonDecoder#ParseArray","SharpJson.JsonDecoder#ParseValue","SharpJson.JsonDecoder#TriggerError","SharpJson.JsonDecoder#EvalLexer","SharpJson.Lexer#NextToken","SharpJson.Lexer#hasError#get","SharpJson.Lexer#init","SharpJson.Lexer#ctor","SharpJson.Lexer#Reset","SharpJson.Lexer#ParseString","SharpJson.Lexer#GetNumberString","SharpJson.Lexer#ParseFloatNumber","SharpJson.Lexer#ParseDoubleNumber","SharpJson.Lexer#GetLastIndexOfNumber","SharpJson.Lexer#SkipWhiteSpaces","SharpJson.Lexer#LookAhead","SharpJson.Lexer#NextToken","SkeletonMap#getDefaultValue","SkeletonMap#ctor","SkeletonMap#getHashCode","SkeletonMap#equals","SkeletonMap#$clone","Sound#getDefaultValue","Sound#ctor","Sound#getHashCode","Sound#equals","Sound#$clone","Spine.Timeline#Search","Spine.Timeline#Search$1","Spine.Timeline#PropertyIds#get","Spine.Timeline#Frames#get","Spine.Timeline#FrameEntries#get","Spine.Timeline#FrameCount#get","Spine.Timeline#Duration#get","Spine.Timeline#ctor","Spine.Animation#Timelines#get","Spine.Animation#Timelines#set","Spine.Animation#Duration#get","Spine.Animation#Duration#set","Spine.Animation#Name#get","Spine.Animation#ctor","Spine.Animation#SetTimelines","Spine.Animation#HasTimeline","Spine.Animation#Apply","Spine.Animation#toString","Spine.AnimationState#init","Spine.AnimationState#ApplyRotateTimeline","Spine.AnimationState#TimeScale#get","Spine.AnimationState#TimeScale#set","Spine.AnimationState#Data#get","Spine.AnimationState#Data#set","Spine.AnimationState#Tracks#get","Spine.AnimationState#init","Spine.AnimationState#ctor","Spine.AnimationState#OnStart","Spine.AnimationState#OnInterrupt","Spine.AnimationState#OnEnd","Spine.AnimationState#OnDispose","Spine.AnimationState#OnComplete","Spine.AnimationState#OnEvent","Spine.AnimationState#AssignEventSubscribersFrom","Spine.AnimationState#AddEventSubscribersFrom","Spine.AnimationState#Update","Spine.AnimationState#UpdateMixingFrom","Spine.AnimationState#Apply","Spine.AnimationState#ApplyEventTimelinesOnly","Spine.AnimationState#ApplyMixingFrom","Spine.AnimationState#ApplyMixingFromEventTimelinesOnly","Spine.AnimationState#ApplyAttachmentTimeline","Spine.AnimationState#SetAttachment","Spine.AnimationState#QueueEvents","Spine.AnimationState#ClearTracks","Spine.AnimationState#ClearTrack","Spine.AnimationState#SetCurrent","Spine.AnimationState#SetAnimation$1","Spine.AnimationState#SetAnimation","Spine.AnimationState#AddAnimation$1","Spine.AnimationState#AddAnimation","Spine.AnimationState#SetEmptyAnimation","Spine.AnimationState#AddEmptyAnimation","Spine.AnimationState#SetEmptyAnimations","Spine.AnimationState#ExpandToIndex","Spine.AnimationState#NewTrackEntry","Spine.AnimationState#ClearNext","Spine.AnimationState#AnimationsChanged","Spine.AnimationState#ComputeHold","Spine.AnimationState#GetCurrent","Spine.AnimationState#ClearListenerNotifications","Spine.AnimationState#toString","Spine.AnimationStateData#SkeletonData#get","Spine.AnimationStateData#DefaultMix#get","Spine.AnimationStateData#DefaultMix#set","Spine.AnimationStateData#init","Spine.AnimationStateData#ctor","Spine.AnimationStateData#SetMix$1","Spine.AnimationStateData#SetMix","Spine.AnimationStateData#GetMix","Spine.AnimationStateData.AnimationPair#getDefaultValue","Spine.AnimationStateData.AnimationPair#$ctor1","Spine.AnimationStateData.AnimationPair#ctor","Spine.AnimationStateData.AnimationPair#toString","Spine.AnimationStateData.AnimationPair#getHashCode","Spine.AnimationStateData.AnimationPair#equals","Spine.AnimationStateData.AnimationPair#$clone","Spine.TextureRegion#OriginalWidth#get","Spine.TextureRegion#OriginalHeight#get","Spine.AtlasPage#init","Spine.AtlasPage#Clone","Spine.Attachment#$ctor1","Spine.Attachment#ctor","Spine.Attachment#toString","Spine.BoneData#Index#get","Spine.BoneData#Name#get","Spine.BoneData#Parent#get","Spine.BoneData#Length#get","Spine.BoneData#Length#set","Spine.BoneData#X#get","Spine.BoneData#X#set","Spine.BoneData#Y#get","Spine.BoneData#Y#set","Spine.BoneData#Rotation#get","Spine.BoneData#Rotation#set","Spine.BoneData#ScaleX#get","Spine.BoneData#ScaleX#set","Spine.BoneData#ScaleY#get","Spine.BoneData#ScaleY#set","Spine.BoneData#ShearX#get","Spine.BoneData#ShearX#set","Spine.BoneData#ShearY#get","Spine.BoneData#ShearY#set","Spine.BoneData#Inherit#get","Spine.BoneData#Inherit#set","Spine.BoneData#SkinRequired#get","Spine.BoneData#SkinRequired#set","Spine.BoneData#init","Spine.BoneData#ctor","Spine.BoneData#toString","Spine.BoneMatrix#CalculateSetupWorld","Spine.BoneMatrix#GetInheritedInternal","Spine.BoneMatrix#getDefaultValue","Spine.BoneMatrix#$ctor2","Spine.BoneMatrix#$ctor1","Spine.BoneMatrix#ctor","Spine.BoneMatrix#TransformMatrix","Spine.BoneMatrix#getHashCode","Spine.BoneMatrix#equals","Spine.BoneMatrix#$clone","Spine.ConstraintData#Name#get","Spine.ConstraintData#Order#get","Spine.ConstraintData#Order#set","Spine.ConstraintData#SkinRequired#get","Spine.ConstraintData#SkinRequired#set","Spine.ConstraintData#ctor","Spine.ConstraintData#toString","Spine.Event#Data#get","Spine.Event#Time#get","Spine.Event#Int#get","Spine.Event#Int#set","Spine.Event#Float#get","Spine.Event#Float#set","Spine.Event#String#get","Spine.Event#String#set","Spine.Event#Volume#get","Spine.Event#Volume#set","Spine.Event#Balance#get","Spine.Event#Balance#set","Spine.Event#ctor","Spine.Event#toString","Spine.EventData#Name#get","Spine.EventData#ctor","Spine.EventData#toString","Spine.EventQueue#init","Spine.EventQueue#ctor","Spine.EventQueue#Start","Spine.EventQueue#Interrupt","Spine.EventQueue#End","Spine.EventQueue#Dispose","Spine.EventQueue#Complete","Spine.EventQueue#Event","Spine.EventQueue#Drain","Spine.EventQueue#Clear","Spine.EventQueue.EventQueueEntry#getDefaultValue","Spine.EventQueue.EventQueueEntry#$ctor1","Spine.EventQueue.EventQueueEntry#ctor","Spine.EventQueue.EventQueueEntry#getHashCode","Spine.EventQueue.EventQueueEntry#equals","Spine.EventQueue.EventQueueEntry#$clone","Spine.ExposedList$1#init","Spine.ExposedList$1#CheckMatch","Spine.ExposedList$1#Capacity#get","Spine.ExposedList$1#Capacity#set","Spine.ExposedList$1#ctor","Spine.ExposedList$1#$ctor2","Spine.ExposedList$1#$ctor3","Spine.ExposedList$1#$ctor1","Spine.ExposedList$1#Add","Spine.ExposedList$1#GrowIfNeeded","Spine.ExposedList$1#Resize","Spine.ExposedList$1#EnsureCapacity","Spine.ExposedList$1#CheckRange","Spine.ExposedList$1#AddCollection","Spine.ExposedList$1#AddEnumerable","Spine.ExposedList$1#AddRange","Spine.ExposedList$1#AddRange$1","Spine.ExposedList$1#BinarySearch","Spine.ExposedList$1#BinarySearch$1","Spine.ExposedList$1#BinarySearch$2","Spine.ExposedList$1#Clear","Spine.ExposedList$1#Contains","Spine.ExposedList$1#ConvertAll","Spine.ExposedList$1#CopyTo","Spine.ExposedList$1#CopyTo$1","Spine.ExposedList$1#CopyTo$2","Spine.ExposedList$1#Exists","Spine.ExposedList$1#Find","Spine.ExposedList$1#FindAll","Spine.ExposedList$1#FindAllList","Spine.ExposedList$1#FindIndex$2","Spine.ExposedList$1#FindIndex$1","Spine.ExposedList$1#FindIndex","Spine.ExposedList$1#GetIndex","Spine.ExposedList$1#FindLast","Spine.ExposedList$1#FindLastIndex$2","Spine.ExposedList$1#FindLastIndex$1","Spine.ExposedList$1#FindLastIndex","Spine.ExposedList$1#GetLastIndex","Spine.ExposedList$1#ForEach","Spine.ExposedList$1#GetEnumerator","Spine.ExposedList$1#System$Collections$Generic$IEnumerable$1$GetEnumerator","Spine.ExposedList$1#System$Collections$IEnumerable$GetEnumerator","Spine.ExposedList$1#GetRange","Spine.ExposedList$1#IndexOf","Spine.ExposedList$1#IndexOf$1","Spine.ExposedList$1#IndexOf$2","Spine.ExposedList$1#Shift","Spine.ExposedList$1#CheckIndex","Spine.ExposedList$1#Insert","Spine.ExposedList$1#CheckCollection","Spine.ExposedList$1#InsertRange","Spine.ExposedList$1#InsertCollection","Spine.ExposedList$1#InsertEnumeration","Spine.ExposedList$1#LastIndexOf","Spine.ExposedList$1#LastIndexOf$1","Spine.ExposedList$1#LastIndexOf$2","Spine.ExposedList$1#Remove","Spine.ExposedList$1#RemoveAll","Spine.ExposedList$1#RemoveAt","Spine.ExposedList$1#Pop","Spine.ExposedList$1#RemoveRange","Spine.ExposedList$1#Reverse","Spine.ExposedList$1#Reverse$1","Spine.ExposedList$1#Sort","Spine.ExposedList$1#Sort$1","Spine.ExposedList$1#Sort$2","Spine.ExposedList$1#Sort$3","Spine.ExposedList$1#ToArray","Spine.ExposedList$1#TrimExcess","Spine.ExposedList$1#TrueForAll","Spine.ExposedList$1.Enumerator#getDefaultValue","Spine.ExposedList$1.Enumerator#Current#get","Spine.ExposedList$1.Enumerator#System$Collections$IEnumerator$Current#get","Spine.ExposedList$1.Enumerator#init","Spine.ExposedList$1.Enumerator#$ctor1","Spine.ExposedList$1.Enumerator#ctor","Spine.ExposedList$1.Enumerator#Dispose","Spine.ExposedList$1.Enumerator#VerifyState","Spine.ExposedList$1.Enumerator#moveNext","Spine.ExposedList$1.Enumerator#System$Collections$IEnumerator$reset","Spine.ExposedList$1.Enumerator#getHashCode","Spine.ExposedList$1.Enumerator#equals","Spine.ExposedList$1.Enumerator#$clone","Spine.HashSetExtensions#AddAll","Spine.IInterpolation#init","Spine.IInterpolation#Apply","Spine.InheritEnum#init","Spine.Json#Deserialize","Spine.MathUtils#init","Spine.MathUtils#Sin","Spine.MathUtils#Cos","Spine.MathUtils#SinDeg","Spine.MathUtils#CosDeg","Spine.MathUtils#Atan2Deg","Spine.MathUtils#Atan2","Spine.MathUtils#Clamp","Spine.MathUtils#RandomTriangle","Spine.MathUtils#RandomTriangle$1","Spine.Polygon#ctor","Spine.Pool$1#Count#get","Spine.Pool$1#ctor","Spine.Pool$1#Obtain","Spine.Pool$1#Free","Spine.Pool$1#Clear","Spine.Pool$1#Reset","Spine.Sequence#init","Spine.Sequence#Start#get","Spine.Sequence#Start#set","Spine.Sequence#Digits#get","Spine.Sequence#Digits#set","Spine.Sequence#SetupIndex#get","Spine.Sequence#SetupIndex#set","Spine.Sequence#Regions#get","Spine.Sequence#Id#get","Spine.Sequence#$ctor1","Spine.Sequence#ctor","Spine.Sequence#Apply","Spine.Sequence#GetPath","Spine.Skeleton#init","Spine.Skeleton#SortReset","Spine.Skeleton#Data#get","Spine.Skeleton#Bones#get","Spine.Skeleton#UpdateCacheList#get","Spine.Skeleton#Slots#get","Spine.Skeleton#DrawOrder#get","Spine.Skeleton#IkConstraints#get","Spine.Skeleton#PathConstraints#get","Spine.Skeleton#PhysicsConstraints#get","Spine.Skeleton#TransformConstraints#get","Spine.Skeleton#Skin#get","Spine.Skeleton#Skin#set","Spine.Skeleton#R#get","Spine.Skeleton#R#set","Spine.Skeleton#G#get","Spine.Skeleton#G#set","Spine.Skeleton#B#get","Spine.Skeleton#B#set","Spine.Skeleton#A#get","Spine.Skeleton#A#set","Spine.Skeleton#X#get","Spine.Skeleton#X#set","Spine.Skeleton#Y#get","Spine.Skeleton#Y#set","Spine.Skeleton#ScaleX#get","Spine.Skeleton#ScaleX#set","Spine.Skeleton#ScaleY#get","Spine.Skeleton#ScaleY#set","Spine.Skeleton#FlipX#get","Spine.Skeleton#FlipX#set","Spine.Skeleton#FlipY#get","Spine.Skeleton#FlipY#set","Spine.Skeleton#Time#get","Spine.Skeleton#Time#set","Spine.Skeleton#RootBone#get","Spine.Skeleton#init","Spine.Skeleton#$ctor1","Spine.Skeleton#ctor","Spine.Skeleton#UpdateCache","Spine.Skeleton#SortIkConstraint","Spine.Skeleton#SortTransformConstraint","Spine.Skeleton#SortPathConstraint","Spine.Skeleton#SortPathConstraintAttachment$1","Spine.Skeleton#SortPathConstraintAttachment","Spine.Skeleton#SortPhysicsConstraint","Spine.Skeleton#SortBone","Spine.Skeleton#UpdateWorldTransform","Spine.Skeleton#UpdateWorldTransform$1","Spine.Skeleton#PhysicsTranslate","Spine.Skeleton#PhysicsRotate","Spine.Skeleton#Update","Spine.Skeleton#SetToSetupPose","Spine.Skeleton#SetBonesToSetupPose","Spine.Skeleton#SetSlotsToSetupPose","Spine.Skeleton#FindBone","Spine.Skeleton#FindSlot","Spine.Skeleton#SetSkin$1","Spine.Skeleton#SetSkin","Spine.Skeleton#GetAttachment$1","Spine.Skeleton#GetAttachment","Spine.Skeleton#SetAttachment","Spine.Skeleton#FindIkConstraint","Spine.Skeleton#FindTransformConstraint","Spine.Skeleton#FindPathConstraint","Spine.Skeleton#FindPhysicsConstraint","Spine.Skeleton#GetBounds","Spine.Skeleton#toString","Spine.SkeletonLoader#Scale#get","Spine.SkeletonLoader#Scale#set","Spine.SkeletonLoader#init","Spine.SkeletonLoader#ctor","Spine.SkeletonLoader#$ctor1","Spine.SkeletonBinary.LinkedMesh#ctor","Spine.SkeletonBinary.SkeletonInput#init","Spine.SkeletonBinary.SkeletonInput#ctor","Spine.SkeletonBinary.SkeletonInput#Read","Spine.SkeletonBinary.SkeletonInput#ReadUByte","Spine.SkeletonBinary.SkeletonInput#ReadSByte","Spine.SkeletonBinary.SkeletonInput#ReadBoolean","Spine.SkeletonBinary.SkeletonInput#ReadFloat","Spine.SkeletonBinary.SkeletonInput#ReadInt","Spine.SkeletonBinary.SkeletonInput#ReadInt$1","Spine.SkeletonBinary.SkeletonInput#ReadLong","Spine.SkeletonBinary.SkeletonInput#ReadString","Spine.SkeletonBinary.SkeletonInput#ReadStringRef","Spine.SkeletonBinary.SkeletonInput#ReadFully","Spine.SkeletonBinary.SkeletonInput#GetVersionString","Spine.SkeletonBinary.SkeletonInput#GetVersionStringOld3X","Spine.SkeletonBounds#MinX#get","Spine.SkeletonBounds#MinX#set","Spine.SkeletonBounds#MinY#get","Spine.SkeletonBounds#MinY#set","Spine.SkeletonBounds#MaxX#get","Spine.SkeletonBounds#MaxX#set","Spine.SkeletonBounds#MaxY#get","Spine.SkeletonBounds#MaxY#set","Spine.SkeletonBounds#Width#get","Spine.SkeletonBounds#Height#get","Spine.SkeletonBounds#init","Spine.SkeletonBounds#ctor","Spine.SkeletonBounds#Update","Spine.SkeletonBounds#AabbCompute","Spine.SkeletonBounds#AabbContainsPoint","Spine.SkeletonBounds#AabbIntersectsSegment","Spine.SkeletonBounds#AabbIntersectsSkeleton","Spine.SkeletonBounds#ContainsPoint$1","Spine.SkeletonBounds#ContainsPoint","Spine.SkeletonBounds#IntersectsSegment","Spine.SkeletonBounds#IntersectsSegment$1","Spine.SkeletonBounds#GetPolygon","Spine.SkeletonClipping#MakeClockwise","Spine.SkeletonClipping#ClippedVertices#get","Spine.SkeletonClipping#ClippedTriangles#get","Spine.SkeletonClipping#ClippedUVs#get","Spine.SkeletonClipping#IsClipping#get","Spine.SkeletonClipping#init","Spine.SkeletonClipping#ClipStart","Spine.SkeletonClipping#ClipEnd$1","Spine.SkeletonClipping#ClipEnd","Spine.SkeletonClipping#ClipTriangles","Spine.SkeletonClipping#ClipTriangles$1","Spine.SkeletonClipping#Clip","Spine.SkeletonData#Name#get","Spine.SkeletonData#Name#set","Spine.SkeletonData#Bones#get","Spine.SkeletonData#Slots#get","Spine.SkeletonData#Skins#get","Spine.SkeletonData#Skins#set","Spine.SkeletonData#DefaultSkin#get","Spine.SkeletonData#DefaultSkin#set","Spine.SkeletonData#Events#get","Spine.SkeletonData#Events#set","Spine.SkeletonData#Animations#get","Spine.SkeletonData#Animations#set","Spine.SkeletonData#IkConstraints#get","Spine.SkeletonData#IkConstraints#set","Spine.SkeletonData#TransformConstraints#get","Spine.SkeletonData#TransformConstraints#set","Spine.SkeletonData#PathConstraints#get","Spine.SkeletonData#PathConstraints#set","Spine.SkeletonData#PhysicsConstraints#get","Spine.SkeletonData#PhysicsConstraints#set","Spine.SkeletonData#X#get","Spine.SkeletonData#X#set","Spine.SkeletonData#Y#get","Spine.SkeletonData#Y#set","Spine.SkeletonData#Width#get","Spine.SkeletonData#Width#set","Spine.SkeletonData#Height#get","Spine.SkeletonData#Height#set","Spine.SkeletonData#ReferenceScale#get","Spine.SkeletonData#ReferenceScale#set","Spine.SkeletonData#Version#get","Spine.SkeletonData#Version#set","Spine.SkeletonData#Hash#get","Spine.SkeletonData#Hash#set","Spine.SkeletonData#ImagesPath#get","Spine.SkeletonData#ImagesPath#set","Spine.SkeletonData#AudioPath#get","Spine.SkeletonData#AudioPath#set","Spine.SkeletonData#Fps#get","Spine.SkeletonData#Fps#set","Spine.SkeletonData#init","Spine.SkeletonData#FindBone","Spine.SkeletonData#FindSlot","Spine.SkeletonData#FindSkin","Spine.SkeletonData#FindEvent","Spine.SkeletonData#FindAnimation","Spine.SkeletonData#FindIkConstraint","Spine.SkeletonData#FindTransformConstraint","Spine.SkeletonData#FindPathConstraint","Spine.SkeletonData#FindPhysicsConstraint","Spine.SkeletonData#toString","Spine.SkeletonJson.LinkedMesh#ctor","Spine.Skin#Name#get","Spine.Skin#Attachments#get","Spine.Skin#Bones#get","Spine.Skin#Constraints#get","Spine.Skin#init","Spine.Skin#ctor","Spine.Skin#SetAttachment","Spine.Skin#AddSkin","Spine.Skin#CopySkin","Spine.Skin#GetAttachment","Spine.Skin#RemoveAttachment","Spine.Skin#GetAttachments","Spine.Skin#Clear","Spine.Skin#toString","Spine.Skin#AttachAll","Spine.Skin.SkinEntry#getDefaultValue","Spine.Skin.SkinEntry#SlotIndex#get","Spine.Skin.SkinEntry#Name#get","Spine.Skin.SkinEntry#Attachment#get","Spine.Skin.SkinEntry#$ctor1","Spine.Skin.SkinEntry#ctor","Spine.Skin.SkinEntry#getHashCode","Spine.Skin.SkinEntry#equals","Spine.Skin.SkinEntry#$clone","Spine.Skin.SkinKey#getDefaultValue","Spine.Skin.SkinKey#$ctor1","Spine.Skin.SkinKey#ctor","Spine.Skin.SkinKey#getHashCode","Spine.Skin.SkinKey#equals","Spine.Skin.SkinKey#$clone","Spine.Slot#Data#get","Spine.Slot#Bone#get","Spine.Slot#Skeleton#get","Spine.Slot#R#get","Spine.Slot#R#set","Spine.Slot#G#get","Spine.Slot#G#set","Spine.Slot#B#get","Spine.Slot#B#set","Spine.Slot#A#get","Spine.Slot#A#set","Spine.Slot#R2#get","Spine.Slot#R2#set","Spine.Slot#G2#get","Spine.Slot#G2#set","Spine.Slot#B2#get","Spine.Slot#B2#set","Spine.Slot#HasSecondColor#get","Spine.Slot#HasSecondColor#set","Spine.Slot#Attachment#get","Spine.Slot#Attachment#set","Spine.Slot#SequenceIndex#get","Spine.Slot#SequenceIndex#set","Spine.Slot#Deform#get","Spine.Slot#Deform#set","Spine.Slot#init","Spine.Slot#$ctor1","Spine.Slot#ctor","Spine.Slot#ClampColor","Spine.Slot#ClampSecondColor","Spine.Slot#SetToSetupPose","Spine.Slot#toString","Spine.SlotData#Index#get","Spine.SlotData#Name#get","Spine.SlotData#BoneData#get","Spine.SlotData#R#get","Spine.SlotData#R#set","Spine.SlotData#G#get","Spine.SlotData#G#set","Spine.SlotData#B#get","Spine.SlotData#B#set","Spine.SlotData#A#get","Spine.SlotData#A#set","Spine.SlotData#R2#get","Spine.SlotData#R2#set","Spine.SlotData#G2#get","Spine.SlotData#G2#set","Spine.SlotData#B2#get","Spine.SlotData#B2#set","Spine.SlotData#HasSecondColor#get","Spine.SlotData#HasSecondColor#set","Spine.SlotData#AttachmentName#get","Spine.SlotData#AttachmentName#set","Spine.SlotData#BlendMode#get","Spine.SlotData#BlendMode#set","Spine.SlotData#init","Spine.SlotData#ctor","Spine.SlotData#toString","Spine.SpineSkeletonExtensions#IsWeighted","Spine.SpineSkeletonExtensions#InheritsRotation","Spine.SpineSkeletonExtensions#InheritsScale","Spine.Triangulator#IsConcave","Spine.Triangulator#PositiveArea","Spine.Triangulator#Winding","Spine.Triangulator#init","Spine.Triangulator#Triangulate","Spine.Triangulator#Decompose","Spine.Unity.ActivateBasedOnFlipDirection#init","Spine.Unity.ActivateBasedOnFlipDirection#Start","Spine.Unity.ActivateBasedOnFlipDirection#FixedUpdate","Spine.Unity.ActivateBasedOnFlipDirection#HandleFlip","Spine.Unity.ActivateBasedOnFlipDirection#ResetJointPositions","Spine.Unity.ActivateBasedOnFlipDirection#CompensateMovementAfterFlipX","Spine.Unity.AnimationTools.TimelineExtensions#Evaluate$1","Spine.Unity.AnimationTools.TimelineExtensions#Evaluate$2","Spine.Unity.AnimationTools.TimelineExtensions#Evaluate","Spine.Unity.AnimationTools.TimelineExtensions#EvaluateTranslateXYMix","Spine.Unity.AnimationTools.TimelineExtensions#EvaluateRotateMix","Spine.Unity.AnimationTools.TimelineExtensions#FindTranslateTimelineForBone","Spine.Unity.AnimationTools.TimelineExtensions#FindTimelineForBone","Spine.Unity.AnimationTools.TimelineExtensions#FindTransformConstraintTimeline","Spine.Unity.AtlasAssetBase#TextureLoadingMode#get","Spine.Unity.AtlasAssetBase#TextureLoadingMode#set","Spine.Unity.AtlasAssetBase#OnDemandTextureLoader#get","Spine.Unity.AtlasAssetBase#OnDemandTextureLoader#set","Spine.Unity.AtlasAssetBase#init","Spine.Unity.AtlasAssetBase#BeginCustomTextureLoading","Spine.Unity.AtlasAssetBase#EndCustomTextureLoading","Spine.Unity.AtlasAssetBase#RequireTexturesLoaded","Spine.Unity.AtlasAssetBase#RequireTextureLoaded","Spine.Unity.AttachmentTools.AtlasUtilities#init","Spine.Unity.AttachmentTools.AtlasUtilities#Init","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegion$2","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegion$3","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegion","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegion$1","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegion$4","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegionPMAClone$2","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegionPMAClone$3","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegionPMAClone","Spine.Unity.AttachmentTools.AtlasUtilities#ToAtlasRegionPMAClone$1","Spine.Unity.AttachmentTools.AtlasUtilities#ToSpineAtlasPage","Spine.Unity.AttachmentTools.AtlasUtilities#GetRepackedAttachments","Spine.Unity.AttachmentTools.AtlasUtilities#GetRepackedAttachments$1","Spine.Unity.AttachmentTools.AtlasUtilities#AddRegionTexturesToPack","Spine.Unity.AttachmentTools.AtlasUtilities#GetRepackedSkin","Spine.Unity.AttachmentTools.AtlasUtilities#GetRepackedSkin$1","Spine.Unity.AttachmentTools.AtlasUtilities#ToSprite","Spine.Unity.AttachmentTools.AtlasUtilities#ClearCache","Spine.Unity.AttachmentTools.AtlasUtilities#ToTexture","Spine.Unity.AttachmentTools.AtlasUtilities#ToTexture$1","Spine.Unity.AttachmentTools.AtlasUtilities#GetClone","Spine.Unity.AttachmentTools.AtlasUtilities#CopyTexture","Spine.Unity.AttachmentTools.AtlasUtilities#CopyTextureApplyPMA","Spine.Unity.AttachmentTools.AtlasUtilities#IsRenderable","Spine.Unity.AttachmentTools.AtlasUtilities#SpineUnityFlipRect","Spine.Unity.AttachmentTools.AtlasUtilities#GetUnityRect","Spine.Unity.AttachmentTools.AtlasUtilities#GetUnityRect$1","Spine.Unity.AttachmentTools.AtlasUtilities#GetSpineAtlasRect","Spine.Unity.AttachmentTools.AtlasUtilities#UVRectToTextureRect","Spine.Unity.AttachmentTools.AtlasUtilities#TextureRectToUVRect","Spine.Unity.AttachmentTools.AtlasUtilities#UVRectToAtlasRegion","Spine.Unity.AttachmentTools.AtlasUtilities#GetMainTexture","Spine.Unity.AttachmentTools.AtlasUtilities#GetTexture$1","Spine.Unity.AttachmentTools.AtlasUtilities#GetTexture","Spine.Unity.AttachmentTools.AtlasUtilities#CopyTextureAttributesFrom","Spine.Unity.AttachmentTools.AtlasUtilities#InverseLerp","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#getDefaultValue","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#$ctor1","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#ctor","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#getHashCode","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#equals","Spine.Unity.AttachmentTools.AtlasUtilities.IntAndAtlasRegionKey#$clone","Spine.Unity.AttachmentTools.AttachmentCloneExtensions#GetRemappedClone$1","Spine.Unity.AttachmentTools.AttachmentCloneExtensions#GetRemappedClone","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#ToRegionAttachment$2","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#ToRegionAttachment$1","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#ToRegionAttachment","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#ToRegionAttachmentPMAClone$1","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#ToRegionAttachmentPMAClone","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#SetScale$1","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#SetScale","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#SetPositionOffset$1","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#SetPositionOffset","Spine.Unity.AttachmentTools.AttachmentRegionExtensions#SetRotation","Spine.Unity.BlendModeMaterials#init","Spine.Unity.BlendModeMaterials#CreateAndAssignMaterials","Spine.Unity.BlendModeMaterials#CreateAndAssignMaterials$1","Spine.Unity.BlendModeMaterials#CreateForRegion","Spine.Unity.BlendModeMaterials#CreateReplacementMaterial","Spine.Unity.BlendModeMaterials#RequiresBlendModeMaterials#get","Spine.Unity.BlendModeMaterials#RequiresBlendModeMaterials#set","Spine.Unity.BlendModeMaterials#init","Spine.Unity.BlendModeMaterials#BlendModeForMaterial","Spine.Unity.BlendModeMaterials#UpdateBlendmodeMaterialsRequiredState","Spine.Unity.BlendModeMaterials#ApplyMaterials","Spine.Unity.BlendModeMaterials#CloneAtlasRegionWithMaterial","Spine.Unity.BlendModeMaterialsAsset.AtlasMaterialCache#init","Spine.Unity.BlendModeMaterialsAsset.AtlasMaterialCache#CloneAtlasRegionWithMaterial","Spine.Unity.BlendModeMaterialsAsset.AtlasMaterialCache#GetAtlasPageWithMaterial","Spine.Unity.BlendModeMaterialsAsset.AtlasMaterialCache#Dispose","Spine.Unity.BoneFollower#SkeletonRenderer#get","Spine.Unity.BoneFollower#SkeletonRenderer#set","Spine.Unity.BoneFollower#init","Spine.Unity.BoneFollower#SetBone","Spine.Unity.BoneFollower#Awake","Spine.Unity.BoneFollower#HandleRebuildRenderer","Spine.Unity.BoneFollower#Initialize","Spine.Unity.BoneFollower#OnDestroy","Spine.Unity.BoneFollower#LateUpdate","Spine.Unity.BoneFollower#GetAttachmentZPosition","Spine.Unity.BoneFollowerGraphic#SkeletonGraphic#get","Spine.Unity.BoneFollowerGraphic#SkeletonGraphic#set","Spine.Unity.BoneFollowerGraphic#init","Spine.Unity.BoneFollowerGraphic#SetBone","Spine.Unity.BoneFollowerGraphic#Awake","Spine.Unity.BoneFollowerGraphic#Initialize","Spine.Unity.BoneFollowerGraphic#LateUpdate","Spine.Unity.BoneFollowerGraphic#GetAttachmentZPosition","Spine.Unity.BoundingBoxFollower#init","Spine.Unity.BoundingBoxFollower#Slot#get","Spine.Unity.BoundingBoxFollower#CurrentAttachment#get","Spine.Unity.BoundingBoxFollower#CurrentAttachmentName#get","Spine.Unity.BoundingBoxFollower#CurrentCollider#get","Spine.Unity.BoundingBoxFollower#IsTrigger#get","Spine.Unity.BoundingBoxFollower#init","Spine.Unity.BoundingBoxFollower#Start","Spine.Unity.BoundingBoxFollower#OnEnable","Spine.Unity.BoundingBoxFollower#HandleRebuild","Spine.Unity.BoundingBoxFollower#Initialize","Spine.Unity.BoundingBoxFollower#AddCollidersForSkin","Spine.Unity.BoundingBoxFollower#OnDisable","Spine.Unity.BoundingBoxFollower#ClearState","Spine.Unity.BoundingBoxFollower#DisposeExcessCollidersAfter","Spine.Unity.BoundingBoxFollower#LateUpdate","Spine.Unity.BoundingBoxFollower#MatchAttachment","Spine.Unity.BoundingBoxFollowerGraphic#init","Spine.Unity.BoundingBoxFollowerGraphic#Slot#get","Spine.Unity.BoundingBoxFollowerGraphic#CurrentAttachment#get","Spine.Unity.BoundingBoxFollowerGraphic#CurrentAttachmentName#get","Spine.Unity.BoundingBoxFollowerGraphic#CurrentCollider#get","Spine.Unity.BoundingBoxFollowerGraphic#IsTrigger#get","Spine.Unity.BoundingBoxFollowerGraphic#init","Spine.Unity.BoundingBoxFollowerGraphic#Start","Spine.Unity.BoundingBoxFollowerGraphic#OnEnable","Spine.Unity.BoundingBoxFollowerGraphic#HandleRebuild","Spine.Unity.BoundingBoxFollowerGraphic#Initialize","Spine.Unity.BoundingBoxFollowerGraphic#AddCollidersForSkin","Spine.Unity.BoundingBoxFollowerGraphic#OnDisable","Spine.Unity.BoundingBoxFollowerGraphic#ClearState","Spine.Unity.BoundingBoxFollowerGraphic#DisposeExcessCollidersAfter","Spine.Unity.BoundingBoxFollowerGraphic#LateUpdate","Spine.Unity.BoundingBoxFollowerGraphic#MatchAttachment","Spine.Unity.DoubleBuffered$1#init","Spine.Unity.DoubleBuffered$1#GetCurrent","Spine.Unity.DoubleBuffered$1#GetNext","Spine.Unity.EventDataReferenceAsset#init","Spine.Unity.EventDataReferenceAsset#op_Implicit","Spine.Unity.EventDataReferenceAsset#EventData#get","Spine.Unity.EventDataReferenceAsset#Initialize","Spine.Unity.ISpineComponentExtensions#IsNullOrDestroyed","Spine.Unity.MeshGenerator#init","Spine.Unity.MeshGenerator#GenerateSingleSubmeshInstruction","Spine.Unity.MeshGenerator#RequiresMultipleSubmeshesByDrawOrder","Spine.Unity.MeshGenerator#GenerateSkeletonRendererInstruction","Spine.Unity.MeshGenerator#TryReplaceMaterials","Spine.Unity.MeshGenerator#SolveTangents2DEnsureSize","Spine.Unity.MeshGenerator#SolveTangents2DTriangles","Spine.Unity.MeshGenerator#SolveTangents2DBuffer","Spine.Unity.MeshGenerator#FillMeshLocal$1","Spine.Unity.MeshGenerator#FillMeshLocal","Spine.Unity.MeshGenerator#UV2#get","Spine.Unity.MeshGenerator#UV3#get","Spine.Unity.MeshGenerator#VertexCount#get","Spine.Unity.MeshGenerator#Buffers#get","Spine.Unity.MeshGenerator#SkeletonClipping#get","Spine.Unity.MeshGenerator#init","Spine.Unity.MeshGenerator#ctor","Spine.Unity.MeshGenerator#SubmeshIndexCount","Spine.Unity.MeshGenerator#Begin","Spine.Unity.MeshGenerator#AddSubmesh","Spine.Unity.MeshGenerator#BuildMesh","Spine.Unity.MeshGenerator#BuildMeshWithArrays","Spine.Unity.MeshGenerator#ScaleVertexData","Spine.Unity.MeshGenerator#ScaleAndOffsetVertexData","Spine.Unity.MeshGenerator#GetMeshBounds","Spine.Unity.MeshGenerator#AddAttachmentTintBlack","Spine.Unity.MeshGenerator#PrepareOptionalUVBuffer","Spine.Unity.MeshGenerator#ResizeOptionalUVBuffer","Spine.Unity.MeshGenerator#FillVertexData","Spine.Unity.MeshGenerator#FillLateVertexData","Spine.Unity.MeshGenerator#FillTriangles","Spine.Unity.MeshGenerator#EnsureVertexCapacity","Spine.Unity.MeshGenerator#TrimExcess","Spine.Unity.MeshGenerator.Settings#Default#get","Spine.Unity.MeshGenerator.Settings#getDefaultValue","Spine.Unity.MeshGenerator.Settings#ctor","Spine.Unity.MeshGenerator.Settings#getHashCode","Spine.Unity.MeshGenerator.Settings#equals","Spine.Unity.MeshGenerator.Settings#$clone","Spine.Unity.MeshGeneratorBuffers#getDefaultValue","Spine.Unity.MeshGeneratorBuffers#uv2Buffer#get","Spine.Unity.MeshGeneratorBuffers#uv3Buffer#get","Spine.Unity.MeshGeneratorBuffers#ctor","Spine.Unity.MeshGeneratorBuffers#getHashCode","Spine.Unity.MeshGeneratorBuffers#equals","Spine.Unity.MeshGeneratorBuffers#$clone","Spine.Unity.MeshRendererBuffers#init","Spine.Unity.MeshRendererBuffers#Initialize","Spine.Unity.MeshRendererBuffers#GetUpdatedSharedMaterialsArray","Spine.Unity.MeshRendererBuffers#MaterialsChangedInLastUpdate","Spine.Unity.MeshRendererBuffers#UpdateSharedMaterials","Spine.Unity.MeshRendererBuffers#GetNextMesh","Spine.Unity.MeshRendererBuffers#Clear","Spine.Unity.MeshRendererBuffers#Dispose","Spine.Unity.MeshRendererBuffers.SmartMesh#init","Spine.Unity.MeshRendererBuffers.SmartMesh#Clear","Spine.Unity.MeshRendererBuffers.SmartMesh#Dispose","Spine.Unity.OnDemandTextureLoader#addTextureRequested","Spine.Unity.OnDemandTextureLoader#removeTextureRequested","Spine.Unity.OnDemandTextureLoader#addTextureLoaded","Spine.Unity.OnDemandTextureLoader#removeTextureLoaded","Spine.Unity.OnDemandTextureLoader#addTextureLoadFailed","Spine.Unity.OnDemandTextureLoader#removeTextureLoadFailed","Spine.Unity.OnDemandTextureLoader#addTextureUnloaded","Spine.Unity.OnDemandTextureLoader#removeTextureUnloaded","Spine.Unity.OnDemandTextureLoader#HasNullMainTexturesAssigned","Spine.Unity.OnDemandTextureLoader#OnTextureRequested","Spine.Unity.OnDemandTextureLoader#OnTextureLoaded","Spine.Unity.OnDemandTextureLoader#OnTextureLoadFailed","Spine.Unity.OnDemandTextureLoader#OnTextureUnloaded","Spine.Unity.SkeletonDataAsset#CreateRuntimeInstance","Spine.Unity.SkeletonDataAsset#CreateRuntimeInstance$1","Spine.Unity.SkeletonDataAsset#ReadSkeletonData","Spine.Unity.SkeletonDataAsset#ReadSkeletonData$1","Spine.Unity.SkeletonDataAsset#ReadSkeletonData$2","Spine.Unity.SkeletonDataAsset#IsLoaded#get","Spine.Unity.SkeletonDataAsset#init","Spine.Unity.SkeletonDataAsset#Reset","Spine.Unity.SkeletonDataAsset#SetupRuntimeBlendModeMaterials","Spine.Unity.SkeletonDataAsset#Clear","Spine.Unity.SkeletonDataAsset#GetAnimationStateData","Spine.Unity.SkeletonDataAsset#GetSkeletonData","Spine.Unity.SkeletonDataAsset#InitializeWithData","Spine.Unity.SkeletonDataAsset#FillStateData","Spine.Unity.SkeletonDataAsset#GetAtlasArray","Spine.Unity.SkeletonDataCompatibility.CompatibilityProblemInfo#DescriptionString","Spine.Unity.SkeletonExtensions#init","Spine.Unity.SkeletonExtensions#GetColor$2","Spine.Unity.SkeletonExtensions#GetColor$1","Spine.Unity.SkeletonExtensions#GetColor","Spine.Unity.SkeletonExtensions#GetColor$3","Spine.Unity.SkeletonExtensions#GetColorTintBlack","Spine.Unity.SkeletonExtensions#SetColor$4","Spine.Unity.SkeletonExtensions#SetColor$5","Spine.Unity.SkeletonExtensions#SetColor$6","Spine.Unity.SkeletonExtensions#SetColor$7","Spine.Unity.SkeletonExtensions#SetColor$2","Spine.Unity.SkeletonExtensions#SetColor$3","Spine.Unity.SkeletonExtensions#SetColor","Spine.Unity.SkeletonExtensions#SetColor$1","Spine.Unity.SkeletonExtensions#SetLocalScale","Spine.Unity.SkeletonExtensions#GetMatrix4x4","Spine.Unity.SkeletonExtensions#SetLocalPosition","Spine.Unity.SkeletonExtensions#SetLocalPosition$1","Spine.Unity.SkeletonExtensions#GetLocalPosition","Spine.Unity.SkeletonExtensions#GetSkeletonSpacePosition","Spine.Unity.SkeletonExtensions#GetSkeletonSpacePosition$1","Spine.Unity.SkeletonExtensions#GetWorldPosition","Spine.Unity.SkeletonExtensions#GetWorldPosition$1","Spine.Unity.SkeletonExtensions#GetWorldPosition$2","Spine.Unity.SkeletonExtensions#GetWorldPosition$4","Spine.Unity.SkeletonExtensions#GetWorldPosition$3","Spine.Unity.SkeletonExtensions#GetQuaternion","Spine.Unity.SkeletonExtensions#GetLocalQuaternion","Spine.Unity.SkeletonExtensions#GetLocalScale","Spine.Unity.SkeletonExtensions#GetWorldToLocalMatrix","Spine.Unity.SkeletonExtensions#WorldToLocal","Spine.Unity.SkeletonExtensions#SetPositionSkeletonSpace","Spine.Unity.SkeletonExtensions#GetMaterial","Spine.Unity.SkeletonExtensions#GetLocalVertices","Spine.Unity.SkeletonExtensions#GetWorldVertices","Spine.Unity.SkeletonGraphicCustomMaterials#init","Spine.Unity.SkeletonGraphicCustomMaterials#SetCustomMaterialOverrides","Spine.Unity.SkeletonGraphicCustomMaterials#RemoveCustomMaterialOverrides","Spine.Unity.SkeletonGraphicCustomMaterials#SetCustomTextureOverrides","Spine.Unity.SkeletonGraphicCustomMaterials#RemoveCustomTextureOverrides","Spine.Unity.SkeletonGraphicCustomMaterials#OnEnable","Spine.Unity.SkeletonGraphicCustomMaterials#OnDisable","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#inherits","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#getDefaultValue","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#ctor","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#equalsT","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#getHashCode","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasMaterialOverride#$clone","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#inherits","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#getDefaultValue","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#ctor","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#equalsT","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#getHashCode","Spine.Unity.SkeletonGraphicCustomMaterials.AtlasTextureOverride#$clone","Spine.Unity.SkeletonMecanim.MecanimTranslator#init","Spine.Unity.SkeletonMecanim.MecanimTranslator#AnimationTime","Spine.Unity.SkeletonMecanim.MecanimTranslator#ToSpineAnimationTime","Spine.Unity.SkeletonMecanim.MecanimTranslator#Animator#get","Spine.Unity.SkeletonMecanim.MecanimTranslator#MecanimLayerCount#get","Spine.Unity.SkeletonMecanim.MecanimTranslator#MecanimLayerNames#get","Spine.Unity.SkeletonMecanim.MecanimTranslator#init","Spine.Unity.SkeletonMecanim.MecanimTranslator#addOnClipApplied","Spine.Unity.SkeletonMecanim.MecanimTranslator#removeOnClipApplied","Spine.Unity.SkeletonMecanim.MecanimTranslator#Initialize","Spine.Unity.SkeletonMecanim.MecanimTranslator#ApplyAnimation","Spine.Unity.SkeletonMecanim.MecanimTranslator#ApplyInterruptionAnimation","Spine.Unity.SkeletonMecanim.MecanimTranslator#OnClipAppliedCallback","Spine.Unity.SkeletonMecanim.MecanimTranslator#Apply","Spine.Unity.SkeletonMecanim.MecanimTranslator#MatchWeights","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetActiveAnimationAndTime","Spine.Unity.SkeletonMecanim.MecanimTranslator#InitClipInfosForLayers","Spine.Unity.SkeletonMecanim.MecanimTranslator#ClearClipInfosForLayers","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetMixMode","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetStateUpdatesFromAnimator","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetAnimatorClipInfos","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetAnimatorStateInfos","Spine.Unity.SkeletonMecanim.MecanimTranslator#GetAnimation","Spine.Unity.SkeletonMecanim.MecanimTranslator.AnimationClipEqualityComparer#init","Spine.Unity.SkeletonMecanim.MecanimTranslator.AnimationClipEqualityComparer#equals2","Spine.Unity.SkeletonMecanim.MecanimTranslator.AnimationClipEqualityComparer#getHashCode2","Spine.Unity.SkeletonMecanim.MecanimTranslator.ClipInfos#init","Spine.Unity.SkeletonMecanim.MecanimTranslator.IntEqualityComparer#init","Spine.Unity.SkeletonMecanim.MecanimTranslator.IntEqualityComparer#equals2","Spine.Unity.SkeletonMecanim.MecanimTranslator.IntEqualityComparer#getHashCode2","Spine.Unity.SkeletonRootMotionBase#RootMotionBone#get","Spine.Unity.SkeletonRootMotionBase#UsesRigidbody#get","Spine.Unity.SkeletonRootMotionBase#PreviousRigidbodyRootMotion2D#get","Spine.Unity.SkeletonRootMotionBase#PreviousRigidbodyRootMotion3D#get","Spine.Unity.SkeletonRootMotionBase#AdditionalRigidbody2DMovement#get","Spine.Unity.SkeletonRootMotionBase#AdditionalRigidbody2DMovement#set","Spine.Unity.SkeletonRootMotionBase#SkeletonAnimationUsesFixedUpdate#get","Spine.Unity.SkeletonRootMotionBase#AdditionalScale#get","Spine.Unity.SkeletonRootMotionBase#TargetSkeletonComponent#get","Spine.Unity.SkeletonRootMotionBase#TargetSkeletonAnimationComponent#get","Spine.Unity.SkeletonRootMotionBase#init","Spine.Unity.SkeletonRootMotionBase#Reset","Spine.Unity.SkeletonRootMotionBase#Start","Spine.Unity.SkeletonRootMotionBase#InitializeOnRebuild","Spine.Unity.SkeletonRootMotionBase#Initialize","Spine.Unity.SkeletonRootMotionBase#FixedUpdate","Spine.Unity.SkeletonRootMotionBase#PhysicsUpdate","Spine.Unity.SkeletonRootMotionBase#OnDisable","Spine.Unity.SkeletonRootMotionBase#FindRigidbodyComponent","Spine.Unity.SkeletonRootMotionBase#CalculateAnimationsRotationDelta","Spine.Unity.SkeletonRootMotionBase#SetRootMotionBone","Spine.Unity.SkeletonRootMotionBase#AdjustRootMotionToDistance","Spine.Unity.SkeletonRootMotionBase#GetAnimationRootMotion","Spine.Unity.SkeletonRootMotionBase#GetAnimationRootMotion$1","Spine.Unity.SkeletonRootMotionBase#GetAnimationRootMotionRotation","Spine.Unity.SkeletonRootMotionBase#GetAnimationRootMotionRotation$1","Spine.Unity.SkeletonRootMotionBase#ApplyConstraintToPos","Spine.Unity.SkeletonRootMotionBase#ApplyConstraintToRotation","Spine.Unity.SkeletonRootMotionBase#UpdateLastConstraintPos","Spine.Unity.SkeletonRootMotionBase#UpdateLastConstraintRotation","Spine.Unity.SkeletonRootMotionBase#GetAnimationRootMotionInfo","Spine.Unity.SkeletonRootMotionBase#GetConstraintLastPosIndex","Spine.Unity.SkeletonRootMotionBase#FindTransformConstraintsAffectingBone","Spine.Unity.SkeletonRootMotionBase#GetTimelineMovementDelta","Spine.Unity.SkeletonRootMotionBase#GatherTopLevelBones","Spine.Unity.SkeletonRootMotionBase#HandleUpdateLocal","Spine.Unity.SkeletonRootMotionBase#ApplyRootMotion","Spine.Unity.SkeletonRootMotionBase#ApplyTransformConstraints","Spine.Unity.SkeletonRootMotionBase#GetScaleAffectingRootMotion","Spine.Unity.SkeletonRootMotionBase#GetScaleAffectingRootMotion$1","Spine.Unity.SkeletonRootMotionBase#GetSkeletonSpaceMovementDelta","Spine.Unity.SkeletonRootMotionBase#GetSkeletonSpaceRotationDelta","Spine.Unity.SkeletonRootMotionBase#SetEffectiveBoneOffsetsTo","Spine.Unity.SkeletonRootMotionBase#ClearEffectiveBoneOffsets","Spine.Unity.SkeletonRootMotionBase#ClearRigidbodyTempMovement","Spine.Unity.SkeletonPartsRenderer#NewPartsRendererGameObject","Spine.Unity.SkeletonPartsRenderer#MeshGenerator#get","Spine.Unity.SkeletonPartsRenderer#MeshRenderer#get","Spine.Unity.SkeletonPartsRenderer#MeshFilter#get","Spine.Unity.SkeletonPartsRenderer#init","Spine.Unity.SkeletonPartsRenderer#LazyIntialize","Spine.Unity.SkeletonPartsRenderer#OnDestroy","Spine.Unity.SkeletonPartsRenderer#ClearMesh","Spine.Unity.SkeletonPartsRenderer#RenderParts","Spine.Unity.SkeletonPartsRenderer#SetPropertyBlock","Spine.Unity.SkeletonRenderer.SpriteMaskInteractionMaterials#AnyMaterialCreated#get","Spine.Unity.SkeletonRenderer.SpriteMaskInteractionMaterials#init","Spine.Unity.SkeletonRendererCustomMaterials#init","Spine.Unity.SkeletonRendererCustomMaterials#SetCustomSlotMaterials","Spine.Unity.SkeletonRendererCustomMaterials#RemoveCustomSlotMaterials","Spine.Unity.SkeletonRendererCustomMaterials#SetCustomMaterialOverrides","Spine.Unity.SkeletonRendererCustomMaterials#RemoveCustomMaterialOverrides","Spine.Unity.SkeletonRendererCustomMaterials#OnEnable","Spine.Unity.SkeletonRendererCustomMaterials#OnDisable","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#inherits","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#getDefaultValue","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#ctor","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#equalsT","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#getHashCode","Spine.Unity.SkeletonRendererCustomMaterials.AtlasMaterialOverride#$clone","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#inherits","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#getDefaultValue","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#ctor","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#equalsT","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#getHashCode","Spine.Unity.SkeletonRendererCustomMaterials.SlotMaterialOverride#$clone","Spine.Unity.SkeletonRendererInstruction#GeometryNotEqual","Spine.Unity.SkeletonRendererInstruction#init","Spine.Unity.SkeletonRendererInstruction#Clear","Spine.Unity.SkeletonRendererInstruction#Dispose","Spine.Unity.SkeletonRendererInstruction#SetWithSubset","Spine.Unity.SkeletonRendererInstruction#Set","Spine.Unity.SkeletonRenderSeparator#init","Spine.Unity.SkeletonRenderSeparator#AddToSkeletonRenderer","Spine.Unity.SkeletonRenderSeparator#SkeletonRenderer#get","Spine.Unity.SkeletonRenderSeparator#SkeletonRenderer#set","Spine.Unity.SkeletonRenderSeparator#init","Spine.Unity.SkeletonRenderSeparator#AddPartsRenderer","Spine.Unity.SkeletonRenderSeparator#OnEnable","Spine.Unity.SkeletonRenderSeparator#Update","Spine.Unity.SkeletonRenderSeparator#OnDisable","Spine.Unity.SkeletonRenderSeparator#UpdateVisibility","Spine.Unity.SkeletonRenderSeparator#HandleRender","Spine.Unity.SkeletonRenderSeparator#ClearPartsRendererMeshes","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#getDefaultValue","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#init","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#ctor","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#getHashCode","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#equals","Spine.Unity.SkeletonRootMotionBase.RootMotionInfo#$clone","Spine.Unity.SkeletonSubmeshGraphic#SetMaterialDirty","Spine.Unity.SkeletonSubmeshGraphic#SetVerticesDirty","Spine.Unity.SkeletonSubmeshGraphic#OnPopulateMesh","Spine.Unity.SkeletonSubmeshGraphic#OnDisable","Spine.Unity.SkeletonSubmeshGraphic#OnEnable","Spine.Unity.SkeletonSubmeshGraphic#UpdateModifiedMaterial","Spine.Unity.SkeletonUtility#AddBoundingBoxGameObject","Spine.Unity.SkeletonUtility#AddBoundingBoxGameObject$1","Spine.Unity.SkeletonUtility#AddBoundingBoxAsComponent","Spine.Unity.SkeletonUtility#SetColliderPointsLocal","Spine.Unity.SkeletonUtility#GetBoundingBoxBounds","Spine.Unity.SkeletonUtility#AddBoneRigidbody2D","Spine.Unity.SkeletonUtility#SkeletonComponent#get","Spine.Unity.SkeletonUtility#Skeleton#get","Spine.Unity.SkeletonUtility#IsValid#get","Spine.Unity.SkeletonUtility#PositionScale#get","Spine.Unity.SkeletonUtility#PositionOffset#get","Spine.Unity.SkeletonUtility#init","Spine.Unity.SkeletonUtility#Update","Spine.Unity.SkeletonUtility#UpdateToMeshScaleAndOffset","Spine.Unity.SkeletonUtility#ResubscribeEvents","Spine.Unity.SkeletonUtility#ResubscribeIndependentEvents","Spine.Unity.SkeletonUtility#ResubscribeDependentEvents","Spine.Unity.SkeletonUtility#OnEnable","Spine.Unity.SkeletonUtility#Start","Spine.Unity.SkeletonUtility#OnDisable","Spine.Unity.SkeletonUtility#HandleRendererReset$1","Spine.Unity.SkeletonUtility#HandleRendererReset","Spine.Unity.SkeletonUtility#RegisterBone","Spine.Unity.SkeletonUtility#UnregisterBone","Spine.Unity.SkeletonUtility#RegisterConstraint","Spine.Unity.SkeletonUtility#UnregisterConstraint","Spine.Unity.SkeletonUtility#CollectBones","Spine.Unity.SkeletonUtility#UpdateLocal","Spine.Unity.SkeletonUtility#UpdateWorld","Spine.Unity.SkeletonUtility#UpdateComplete","Spine.Unity.SkeletonUtility#UpdateAllBones","Spine.Unity.SkeletonUtility#GetBoneRoot","Spine.Unity.SkeletonUtility#SpawnRoot","Spine.Unity.SkeletonUtility#SpawnHierarchy","Spine.Unity.SkeletonUtility#SpawnBoneRecursively","Spine.Unity.SkeletonUtility#SpawnBone","Spine.Unity.SkeletonUtilityBone#BoneTransformModeIncompatible","Spine.Unity.SkeletonUtilityBone#IncompatibleTransformMode#get","Spine.Unity.SkeletonUtilityBone#init","Spine.Unity.SkeletonUtilityBone#Reset","Spine.Unity.SkeletonUtilityBone#OnEnable","Spine.Unity.SkeletonUtilityBone#HandleOnReset","Spine.Unity.SkeletonUtilityBone#OnDisable","Spine.Unity.SkeletonUtilityBone#DoUpdate","Spine.Unity.SkeletonUtilityBone#AddBoundingBox","Spine.Unity.SkeletonUtilityConstraint#OnEnable","Spine.Unity.SkeletonUtilityConstraint#OnDisable","Spine.Unity.SpineAttributeBase#init","Spine.Unity.SpineAtlasRegion#ctor","Spine.Unity.SpineAttachment.Hierarchy#getDefaultValue","Spine.Unity.SpineAttachment.Hierarchy#$ctor1","Spine.Unity.SpineAttachment.Hierarchy#ctor","Spine.Unity.SpineAttachment.Hierarchy#getHashCode","Spine.Unity.SpineAttachment.Hierarchy#equals","Spine.Unity.SpineAttachment.Hierarchy#$clone","Spine.Unity.SpineMesh#init","Spine.Unity.SpineMesh#NewSkeletonMesh","Spine.Unity.SubmeshInstruction#getDefaultValue","Spine.Unity.SubmeshInstruction#SlotCount#get","Spine.Unity.SubmeshInstruction#ctor","Spine.Unity.SubmeshInstruction#toString","Spine.Unity.SubmeshInstruction#getHashCode","Spine.Unity.SubmeshInstruction#equals","Spine.Unity.SubmeshInstruction#$clone","Spine.Unity.WaitForSpineAnimation#System$Collections$IEnumerator$Current#get","Spine.Unity.WaitForSpineAnimation#init","Spine.Unity.WaitForSpineAnimation#ctor","Spine.Unity.WaitForSpineAnimation#NowWaitFor","Spine.Unity.WaitForSpineAnimation#System$Collections$IEnumerator$moveNext","Spine.Unity.WaitForSpineAnimation#System$Collections$IEnumerator$reset","Spine.Unity.WaitForSpineAnimation#SafeSubscribe","Spine.Unity.WaitForSpineAnimation#HandleComplete","Spine.Unity.WaitForSpineEvent#WillUnsubscribeAfterFiring#get","Spine.Unity.WaitForSpineEvent#WillUnsubscribeAfterFiring#set","Spine.Unity.WaitForSpineEvent#System$Collections$IEnumerator$Current#get","Spine.Unity.WaitForSpineEvent#init","Spine.Unity.WaitForSpineEvent#ctor","Spine.Unity.WaitForSpineEvent#$ctor2","Spine.Unity.WaitForSpineEvent#$ctor1","Spine.Unity.WaitForSpineEvent#$ctor3","Spine.Unity.WaitForSpineEvent#Subscribe","Spine.Unity.WaitForSpineEvent#SubscribeByName","Spine.Unity.WaitForSpineEvent#HandleAnimationStateEventByName","Spine.Unity.WaitForSpineEvent#HandleAnimationStateEvent","Spine.Unity.WaitForSpineEvent#NowWaitFor","Spine.Unity.WaitForSpineEvent#NowWaitFor$1","Spine.Unity.WaitForSpineEvent#Clear","Spine.Unity.WaitForSpineEvent#System$Collections$IEnumerator$moveNext","Spine.Unity.WaitForSpineEvent#System$Collections$IEnumerator$reset","Spine.Unity.WaitForSpineTrackEntryEnd#System$Collections$IEnumerator$Current#get","Spine.Unity.WaitForSpineTrackEntryEnd#init","Spine.Unity.WaitForSpineTrackEntryEnd#ctor","Spine.Unity.WaitForSpineTrackEntryEnd#HandleEnd","Spine.Unity.WaitForSpineTrackEntryEnd#SafeSubscribe","Spine.Unity.WaitForSpineTrackEntryEnd#NowWaitFor","Spine.Unity.WaitForSpineTrackEntryEnd#System$Collections$IEnumerator$moveNext","Spine.Unity.WaitForSpineTrackEntryEnd#System$Collections$IEnumerator$reset","Sub#getDefaultValue","Sub#ctor","Sub#getHashCode","Sub#equals","Sub#$clone","CrushGameController#AnimDuration","CrushGameController#MaxStep#get","CrushGameController#init","CrushGameController#Awake","CrushGameController#Start","CrushGameController#OnDestroy","CrushGameController#Update","CrushGameController#PointerDown","CrushGameController#RaycastItem","CrushGameController#BeginDrag","CrushGameController#MoveDrag","CrushGameController#PointerUp","CrushGameController#ReturnItem","CrushGameController#CompleteItem","CrushGameController#UpdateProgressUI","CrushGameController#TimeUp","CrushGameController#EndRoutine","CrushGameController#ShowTutorial","CrushGameController#OnHintClick","CrushGameController#UpdateHintUI","CrushGameController#FirstAvailable","CrushGameController#PlayHandOn","CrushGameController#KillHand","CrushGameController#HideHand","CrushGameController#ClickCTA","CrushGameController#ExtendAnimEnd","CrushGameController#SetAnim","CrushGameController#PlayTimed","CrushGameController#TimedAnim","CrushGameController#StopAnimRoutine","CrushGameController#HideSlot","CrushGameController#ShowSlot","CrushGameController#ApplyHiddenSlot","CrushGameController#PlaySfx","CrushGameController#PlayDelayed","CrushGameController#PlayClip","FocusGameController#SetSkin","FocusGameController#MaxStep#get","FocusGameController#init","FocusGameController#Awake","FocusGameController#Start","FocusGameController#OnDestroy","FocusGameController#Update","FocusGameController#PointerDown","FocusGameController#RaycastStep","FocusGameController#BeginDrag","FocusGameController#MoveDrag","FocusGameController#PointerUp","FocusGameController#ReturnStep","FocusGameController#CompleteStep","FocusGameController#UpdateProgressUI","FocusGameController#TimeUp","FocusGameController#EndRoutine","FocusGameController#ShowTutorial","FocusGameController#OnHintClick","FocusGameController#UpdateHintUI","FocusGameController#FirstAvailable","FocusGameController#PlayHandOn","FocusGameController#KillHand","FocusGameController#HideHand","FocusGameController#PlayTimed","FocusGameController#TimedAnim","FocusGameController#StopAnimRoutine","FocusGameController#PlaySfx","FocusGameController#PlayDelayed","FocusGameController#PlayClip","Spine.CurveTimeline#init","Spine.CurveTimeline#ctor","Spine.CurveTimeline#SetLinear","Spine.CurveTimeline#SetStepped","Spine.CurveTimeline#GetCurveType","Spine.CurveTimeline#Shrink","Spine.CurveTimeline#SetBezier","Spine.CurveTimeline#GetBezierValue","Spine.AnimationStateData.AnimationPairComparer#init","Spine.AnimationStateData.AnimationPairComparer#System$Collections$Generic$IEqualityComparer$1$Spine$AnimationStateData$AnimationPair$equals2","Spine.AnimationStateData.AnimationPairComparer#System$Collections$Generic$IEqualityComparer$1$Spine$AnimationStateData$AnimationPair$getHashCode2","Spine.AtlasRegion#packedWidth#get","Spine.AtlasRegion#packedWidth#set","Spine.AtlasRegion#packedHeight#get","Spine.AtlasRegion#packedHeight#set","Spine.AtlasRegion#OriginalWidth#get","Spine.AtlasRegion#OriginalHeight#get","Spine.AtlasRegion#Clone","Spine.AtlasAttachmentLoader#ctor","Spine.AtlasAttachmentLoader#LoadSequence","Spine.AtlasAttachmentLoader#NewRegionAttachment","Spine.AtlasAttachmentLoader#NewMeshAttachment","Spine.AtlasAttachmentLoader#NewBoundingBoxAttachment","Spine.AtlasAttachmentLoader#NewPathAttachment","Spine.AtlasAttachmentLoader#NewPointAttachment","Spine.AtlasAttachmentLoader#NewClippingAttachment","Spine.AtlasAttachmentLoader#FindRegion","Spine.AttachmentTimeline#SlotIndex#get","Spine.AttachmentTimeline#AttachmentNames#get","Spine.AttachmentTimeline#ctor","Spine.AttachmentTimeline#SetFrame","Spine.AttachmentTimeline#Apply","Spine.AttachmentTimeline#SetAttachment","Spine.Bone#Data#get","Spine.Bone#Skeleton#get","Spine.Bone#Parent#get","Spine.Bone#Children#get","Spine.Bone#Active#get","Spine.Bone#X#get","Spine.Bone#X#set","Spine.Bone#Y#get","Spine.Bone#Y#set","Spine.Bone#Rotation#get","Spine.Bone#Rotation#set","Spine.Bone#ScaleX#get","Spine.Bone#ScaleX#set","Spine.Bone#ScaleY#get","Spine.Bone#ScaleY#set","Spine.Bone#ShearX#get","Spine.Bone#ShearX#set","Spine.Bone#ShearY#get","Spine.Bone#ShearY#set","Spine.Bone#Inherit#get","Spine.Bone#Inherit#set","Spine.Bone#AppliedRotation#get","Spine.Bone#AppliedRotation#set","Spine.Bone#AX#get","Spine.Bone#AX#set","Spine.Bone#AY#get","Spine.Bone#AY#set","Spine.Bone#AScaleX#get","Spine.Bone#AScaleX#set","Spine.Bone#AScaleY#get","Spine.Bone#AScaleY#set","Spine.Bone#AShearX#get","Spine.Bone#AShearX#set","Spine.Bone#AShearY#get","Spine.Bone#AShearY#set","Spine.Bone#A#get","Spine.Bone#A#set","Spine.Bone#B#get","Spine.Bone#B#set","Spine.Bone#C#get","Spine.Bone#C#set","Spine.Bone#D#get","Spine.Bone#D#set","Spine.Bone#WorldX#get","Spine.Bone#WorldX#set","Spine.Bone#WorldY#get","Spine.Bone#WorldY#set","Spine.Bone#WorldRotationX#get","Spine.Bone#WorldRotationY#get","Spine.Bone#WorldScaleX#get","Spine.Bone#WorldScaleY#get","Spine.Bone#init","Spine.Bone#$ctor1","Spine.Bone#ctor","Spine.Bone#Update","Spine.Bone#UpdateWorldTransform","Spine.Bone#UpdateWorldTransform$1","Spine.Bone#SetToSetupPose","Spine.Bone#UpdateAppliedTransform","Spine.Bone#WorldToLocal","Spine.Bone#LocalToWorld","Spine.Bone#WorldToParent","Spine.Bone#ParentToWorld","Spine.Bone#WorldToLocalRotation","Spine.Bone#LocalToWorldRotation","Spine.Bone#RotateWorld","Spine.Bone#toString","Spine.VertexAttachment#init","Spine.VertexAttachment#Id#get","Spine.VertexAttachment#Bones#get","Spine.VertexAttachment#Bones#set","Spine.VertexAttachment#Vertices#get","Spine.VertexAttachment#Vertices#set","Spine.VertexAttachment#WorldVerticesLength#get","Spine.VertexAttachment#WorldVerticesLength#set","Spine.VertexAttachment#TimelineAttachment#get","Spine.VertexAttachment#TimelineAttachment#set","Spine.VertexAttachment#$ctor1","Spine.VertexAttachment#ctor","Spine.VertexAttachment#ComputeWorldVertices$1","Spine.VertexAttachment#ComputeWorldVertices","Spine.DrawOrderTimeline#init","Spine.DrawOrderTimeline#DrawOrders#get","Spine.DrawOrderTimeline#ctor","Spine.DrawOrderTimeline#SetFrame","Spine.DrawOrderTimeline#Apply","Spine.EventTimeline#init","Spine.EventTimeline#Events#get","Spine.EventTimeline#ctor","Spine.EventTimeline#SetFrame","Spine.EventTimeline#Apply","Spine.IkConstraint#Apply$1","Spine.IkConstraint#Apply","Spine.IkConstraint#Bones#get","Spine.IkConstraint#Target#get","Spine.IkConstraint#Target#set","Spine.IkConstraint#Mix#get","Spine.IkConstraint#Mix#set","Spine.IkConstraint#Softness#get","Spine.IkConstraint#Softness#set","Spine.IkConstraint#BendDirection#get","Spine.IkConstraint#BendDirection#set","Spine.IkConstraint#Compress#get","Spine.IkConstraint#Compress#set","Spine.IkConstraint#Stretch#get","Spine.IkConstraint#Stretch#set","Spine.IkConstraint#Active#get","Spine.IkConstraint#Data#get","Spine.IkConstraint#init","Spine.IkConstraint#$ctor1","Spine.IkConstraint#ctor","Spine.IkConstraint#SetToSetupPose","Spine.IkConstraint#Update","Spine.IkConstraint#toString","Spine.IkConstraintData#Bones#get","Spine.IkConstraintData#Target#get","Spine.IkConstraintData#Target#set","Spine.IkConstraintData#Mix#get","Spine.IkConstraintData#Mix#set","Spine.IkConstraintData#Softness#get","Spine.IkConstraintData#Softness#set","Spine.IkConstraintData#BendDirection#get","Spine.IkConstraintData#BendDirection#set","Spine.IkConstraintData#Compress#get","Spine.IkConstraintData#Compress#set","Spine.IkConstraintData#Stretch#get","Spine.IkConstraintData#Stretch#set","Spine.IkConstraintData#Uniform#get","Spine.IkConstraintData#Uniform#set","Spine.IkConstraintData#init","Spine.IkConstraintData#ctor","Spine.InheritTimeline#init","Spine.InheritTimeline#BoneIndex#get","Spine.InheritTimeline#FrameEntries#get","Spine.InheritTimeline#ctor","Spine.InheritTimeline#SetFrame","Spine.InheritTimeline#Apply","Spine.PathConstraint#init","Spine.PathConstraint#ArraysFill","Spine.PathConstraint#AddBeforePosition","Spine.PathConstraint#AddAfterPosition","Spine.PathConstraint#AddCurvePosition","Spine.PathConstraint#Position#get","Spine.PathConstraint#Position#set","Spine.PathConstraint#Spacing#get","Spine.PathConstraint#Spacing#set","Spine.PathConstraint#MixRotate#get","Spine.PathConstraint#MixRotate#set","Spine.PathConstraint#MixX#get","Spine.PathConstraint#MixX#set","Spine.PathConstraint#MixY#get","Spine.PathConstraint#MixY#set","Spine.PathConstraint#Bones#get","Spine.PathConstraint#Target#get","Spine.PathConstraint#Target#set","Spine.PathConstraint#Active#get","Spine.PathConstraint#Data#get","Spine.PathConstraint#init","Spine.PathConstraint#$ctor1","Spine.PathConstraint#ctor","Spine.PathConstraint#SetToSetupPose","Spine.PathConstraint#Update","Spine.PathConstraint#ComputeWorldPositions","Spine.PathConstraint#toString","Spine.PathConstraintData#Bones#get","Spine.PathConstraintData#Target#get","Spine.PathConstraintData#Target#set","Spine.PathConstraintData#PositionMode#get","Spine.PathConstraintData#PositionMode#set","Spine.PathConstraintData#SpacingMode#get","Spine.PathConstraintData#SpacingMode#set","Spine.PathConstraintData#RotateMode#get","Spine.PathConstraintData#RotateMode#set","Spine.PathConstraintData#OffsetRotation#get","Spine.PathConstraintData#OffsetRotation#set","Spine.PathConstraintData#Position#get","Spine.PathConstraintData#Position#set","Spine.PathConstraintData#Spacing#get","Spine.PathConstraintData#Spacing#set","Spine.PathConstraintData#RotateMix#get","Spine.PathConstraintData#RotateMix#set","Spine.PathConstraintData#MixX#get","Spine.PathConstraintData#MixX#set","Spine.PathConstraintData#MixY#get","Spine.PathConstraintData#MixY#set","Spine.PathConstraintData#init","Spine.PathConstraintData#ctor","Spine.PhysicsConstraint#Bone#get","Spine.PhysicsConstraint#Bone#set","Spine.PhysicsConstraint#Inertia#get","Spine.PhysicsConstraint#Inertia#set","Spine.PhysicsConstraint#Strength#get","Spine.PhysicsConstraint#Strength#set","Spine.PhysicsConstraint#Damping#get","Spine.PhysicsConstraint#Damping#set","Spine.PhysicsConstraint#MassInverse#get","Spine.PhysicsConstraint#MassInverse#set","Spine.PhysicsConstraint#Wind#get","Spine.PhysicsConstraint#Wind#set","Spine.PhysicsConstraint#Gravity#get","Spine.PhysicsConstraint#Gravity#set","Spine.PhysicsConstraint#Mix#get","Spine.PhysicsConstraint#Mix#set","Spine.PhysicsConstraint#Active#get","Spine.PhysicsConstraint#Data#get","Spine.PhysicsConstraint#init","Spine.PhysicsConstraint#$ctor1","Spine.PhysicsConstraint#ctor","Spine.PhysicsConstraint#Reset","Spine.PhysicsConstraint#SetToSetupPose","Spine.PhysicsConstraint#Translate","Spine.PhysicsConstraint#Rotate","Spine.PhysicsConstraint#Update","Spine.PhysicsConstraint#getData","Spine.PhysicsConstraint#toString","Spine.PhysicsConstraintData#Bone#get","Spine.PhysicsConstraintData#Step#get","Spine.PhysicsConstraintData#Step#set","Spine.PhysicsConstraintData#X#get","Spine.PhysicsConstraintData#X#set","Spine.PhysicsConstraintData#Y#get","Spine.PhysicsConstraintData#Y#set","Spine.PhysicsConstraintData#Rotate#get","Spine.PhysicsConstraintData#Rotate#set","Spine.PhysicsConstraintData#ScaleX#get","Spine.PhysicsConstraintData#ScaleX#set","Spine.PhysicsConstraintData#ShearX#get","Spine.PhysicsConstraintData#ShearX#set","Spine.PhysicsConstraintData#Limit#get","Spine.PhysicsConstraintData#Limit#set","Spine.PhysicsConstraintData#Inertia#get","Spine.PhysicsConstraintData#Inertia#set","Spine.PhysicsConstraintData#Strength#get","Spine.PhysicsConstraintData#Strength#set","Spine.PhysicsConstraintData#Damping#get","Spine.PhysicsConstraintData#Damping#set","Spine.PhysicsConstraintData#MassInverse#get","Spine.PhysicsConstraintData#MassInverse#set","Spine.PhysicsConstraintData#Wind#get","Spine.PhysicsConstraintData#Wind#set","Spine.PhysicsConstraintData#Gravity#get","Spine.PhysicsConstraintData#Gravity#set","Spine.PhysicsConstraintData#Mix#get","Spine.PhysicsConstraintData#Mix#set","Spine.PhysicsConstraintData#InertiaGlobal#get","Spine.PhysicsConstraintData#InertiaGlobal#set","Spine.PhysicsConstraintData#StrengthGlobal#get","Spine.PhysicsConstraintData#StrengthGlobal#set","Spine.PhysicsConstraintData#DampingGlobal#get","Spine.PhysicsConstraintData#DampingGlobal#set","Spine.PhysicsConstraintData#MassGlobal#get","Spine.PhysicsConstraintData#MassGlobal#set","Spine.PhysicsConstraintData#WindGlobal#get","Spine.PhysicsConstraintData#WindGlobal#set","Spine.PhysicsConstraintData#GravityGlobal#get","Spine.PhysicsConstraintData#GravityGlobal#set","Spine.PhysicsConstraintData#MixGlobal#get","Spine.PhysicsConstraintData#MixGlobal#set","Spine.PhysicsConstraintData#ctor","Spine.PhysicsConstraintResetTimeline#init","Spine.PhysicsConstraintResetTimeline#PhysicsConstraintIndex#get","Spine.PhysicsConstraintResetTimeline#FrameCount#get","Spine.PhysicsConstraintResetTimeline#ctor","Spine.PhysicsConstraintResetTimeline#SetFrame","Spine.PhysicsConstraintResetTimeline#Apply","Spine.PointAttachment#X#get","Spine.PointAttachment#X#set","Spine.PointAttachment#Y#get","Spine.PointAttachment#Y#set","Spine.PointAttachment#Rotation#get","Spine.PointAttachment#Rotation#set","Spine.PointAttachment#$ctor1","Spine.PointAttachment#ctor","Spine.PointAttachment#ComputeWorldPosition","Spine.PointAttachment#ComputeWorldRotation","Spine.PointAttachment#Copy","Spine.Pow#ctor","Spine.Pow#Apply$1","Spine.RegionAttachment#init","Spine.RegionAttachment#X#get","Spine.RegionAttachment#X#set","Spine.RegionAttachment#Y#get","Spine.RegionAttachment#Y#set","Spine.RegionAttachment#Rotation#get","Spine.RegionAttachment#Rotation#set","Spine.RegionAttachment#ScaleX#get","Spine.RegionAttachment#ScaleX#set","Spine.RegionAttachment#ScaleY#get","Spine.RegionAttachment#ScaleY#set","Spine.RegionAttachment#Width#get","Spine.RegionAttachment#Width#set","Spine.RegionAttachment#Height#get","Spine.RegionAttachment#Height#set","Spine.RegionAttachment#R#get","Spine.RegionAttachment#R#set","Spine.RegionAttachment#G#get","Spine.RegionAttachment#G#set","Spine.RegionAttachment#B#get","Spine.RegionAttachment#B#set","Spine.RegionAttachment#A#get","Spine.RegionAttachment#A#set","Spine.RegionAttachment#Region#get","Spine.RegionAttachment#Region#set","Spine.RegionAttachment#Offset#get","Spine.RegionAttachment#UVs#get","Spine.RegionAttachment#Sequence#get","Spine.RegionAttachment#Sequence#set","Spine.RegionAttachment#init","Spine.RegionAttachment#$ctor1","Spine.RegionAttachment#ctor","Spine.RegionAttachment#UpdateRegion","Spine.RegionAttachment#ComputeWorldVertices","Spine.RegionAttachment#Copy","Spine.SequenceTimeline#init","Spine.SequenceTimeline#FrameEntries#get","Spine.SequenceTimeline#SlotIndex#get","Spine.SequenceTimeline#Attachment#get","Spine.SequenceTimeline#ctor","Spine.SequenceTimeline#SetFrame","Spine.SequenceTimeline#Apply","Spine.SkeletonBinary#init","Spine.SkeletonBinary#GetVersionString","Spine.SkeletonBinary#init","Spine.SkeletonBinary#$ctor1","Spine.SkeletonBinary#ctor","Spine.SkeletonBinary#ReadSkeletonData","Spine.SkeletonBinary#ReadSkeletonData$1","Spine.SkeletonBinary#ReadSkin","Spine.SkeletonBinary#ReadAttachment","Spine.SkeletonBinary#ReadSequence","Spine.SkeletonBinary#ReadVertices","Spine.SkeletonBinary#ReadFloatArray","Spine.SkeletonBinary#ReadShortArray","Spine.SkeletonBinary#ReadAnimation","Spine.SkeletonBinary#ReadTimeline","Spine.SkeletonBinary#ReadTimeline$1","Spine.SkeletonBinary#SetBezier","Spine.SkeletonJson#ReadSequence","Spine.SkeletonJson#ReadTimeline","Spine.SkeletonJson#ReadTimeline$1","Spine.SkeletonJson#ReadCurve","Spine.SkeletonJson#SetBezier","Spine.SkeletonJson#GetFloatArray","Spine.SkeletonJson#GetIntArray","Spine.SkeletonJson#GetFloat","Spine.SkeletonJson#GetInt$1","Spine.SkeletonJson#GetInt","Spine.SkeletonJson#GetBoolean","Spine.SkeletonJson#GetString","Spine.SkeletonJson#ToColor","Spine.SkeletonJson#init","Spine.SkeletonJson#$ctor1","Spine.SkeletonJson#ctor","Spine.SkeletonJson#ReadSkeletonData","Spine.SkeletonJson#ReadSkeletonData$1","Spine.SkeletonJson#ReadAttachment","Spine.SkeletonJson#ReadVertices","Spine.SkeletonJson#FindSlotIndex","Spine.SkeletonJson#ReadAnimation","Spine.Skin.SkinKeyComparer#init","Spine.Skin.SkinKeyComparer#System$Collections$Generic$IEqualityComparer$1$Spine$Skin$SkinKey$equals2","Spine.Skin.SkinKeyComparer#System$Collections$Generic$IEqualityComparer$1$Spine$Skin$SkinKey$getHashCode2","Spine.TrackEntry#inherits","Spine.TrackEntry#TrackIndex#get","Spine.TrackEntry#Animation#get","Spine.TrackEntry#Loop#get","Spine.TrackEntry#Loop#set","Spine.TrackEntry#Delay#get","Spine.TrackEntry#Delay#set","Spine.TrackEntry#TrackTime#get","Spine.TrackEntry#TrackTime#set","Spine.TrackEntry#TrackEnd#get","Spine.TrackEntry#TrackEnd#set","Spine.TrackEntry#TrackComplete#get","Spine.TrackEntry#AnimationStart#get","Spine.TrackEntry#AnimationStart#set","Spine.TrackEntry#AnimationEnd#get","Spine.TrackEntry#AnimationEnd#set","Spine.TrackEntry#AnimationLast#get","Spine.TrackEntry#AnimationLast#set","Spine.TrackEntry#AnimationTime#get","Spine.TrackEntry#TimeScale#get","Spine.TrackEntry#TimeScale#set","Spine.TrackEntry#Alpha#get","Spine.TrackEntry#Alpha#set","Spine.TrackEntry#InterruptAlpha#get","Spine.TrackEntry#EventThreshold#get","Spine.TrackEntry#EventThreshold#set","Spine.TrackEntry#AlphaAttachmentThreshold#get","Spine.TrackEntry#AlphaAttachmentThreshold#set","Spine.TrackEntry#MixAttachmentThreshold#get","Spine.TrackEntry#MixAttachmentThreshold#set","Spine.TrackEntry#MixDrawOrderThreshold#get","Spine.TrackEntry#MixDrawOrderThreshold#set","Spine.TrackEntry#Next#get","Spine.TrackEntry#Previous#get","Spine.TrackEntry#WasApplied#get","Spine.TrackEntry#IsNextReady#get","Spine.TrackEntry#IsComplete#get","Spine.TrackEntry#MixTime#get","Spine.TrackEntry#MixTime#set","Spine.TrackEntry#MixDuration#get","Spine.TrackEntry#MixDuration#set","Spine.TrackEntry#MixBlend#get","Spine.TrackEntry#MixBlend#set","Spine.TrackEntry#MixingFrom#get","Spine.TrackEntry#MixingTo#get","Spine.TrackEntry#HoldPrevious#get","Spine.TrackEntry#HoldPrevious#set","Spine.TrackEntry#Reverse#get","Spine.TrackEntry#Reverse#set","Spine.TrackEntry#ShortestRotation#get","Spine.TrackEntry#ShortestRotation#set","Spine.TrackEntry#IsEmptyAnimation#get","Spine.TrackEntry#init","Spine.TrackEntry#OnStart","Spine.TrackEntry#OnInterrupt","Spine.TrackEntry#OnEnd","Spine.TrackEntry#OnDispose","Spine.TrackEntry#OnComplete","Spine.TrackEntry#OnEvent","Spine.TrackEntry#Reset","Spine.TrackEntry#SetMixDuration","Spine.TrackEntry#ResetRotationDirections","Spine.TrackEntry#toString","Spine.TrackEntry#AllowImmediateQueue","Spine.TransformConstraint#Bones#get","Spine.TransformConstraint#Target#get","Spine.TransformConstraint#Target#set","Spine.TransformConstraint#MixRotate#get","Spine.TransformConstraint#MixRotate#set","Spine.TransformConstraint#MixX#get","Spine.TransformConstraint#MixX#set","Spine.TransformConstraint#MixY#get","Spine.TransformConstraint#MixY#set","Spine.TransformConstraint#MixScaleX#get","Spine.TransformConstraint#MixScaleX#set","Spine.TransformConstraint#MixScaleY#get","Spine.TransformConstraint#MixScaleY#set","Spine.TransformConstraint#MixShearY#get","Spine.TransformConstraint#MixShearY#set","Spine.TransformConstraint#Active#get","Spine.TransformConstraint#Data#get","Spine.TransformConstraint#$ctor1","Spine.TransformConstraint#ctor","Spine.TransformConstraint#SetToSetupPose","Spine.TransformConstraint#Update","Spine.TransformConstraint#ApplyAbsoluteWorld","Spine.TransformConstraint#ApplyRelativeWorld","Spine.TransformConstraint#ApplyAbsoluteLocal","Spine.TransformConstraint#ApplyRelativeLocal","Spine.TransformConstraint#toString","Spine.TransformConstraintData#Bones#get","Spine.TransformConstraintData#Target#get","Spine.TransformConstraintData#Target#set","Spine.TransformConstraintData#MixRotate#get","Spine.TransformConstraintData#MixRotate#set","Spine.TransformConstraintData#MixX#get","Spine.TransformConstraintData#MixX#set","Spine.TransformConstraintData#MixY#get","Spine.TransformConstraintData#MixY#set","Spine.TransformConstraintData#MixScaleX#get","Spine.TransformConstraintData#MixScaleX#set","Spine.TransformConstraintData#MixScaleY#get","Spine.TransformConstraintData#MixScaleY#set","Spine.TransformConstraintData#MixShearY#get","Spine.TransformConstraintData#MixShearY#set","Spine.TransformConstraintData#OffsetRotation#get","Spine.TransformConstraintData#OffsetRotation#set","Spine.TransformConstraintData#OffsetX#get","Spine.TransformConstraintData#OffsetX#set","Spine.TransformConstraintData#OffsetY#get","Spine.TransformConstraintData#OffsetY#set","Spine.TransformConstraintData#OffsetScaleX#get","Spine.TransformConstraintData#OffsetScaleX#set","Spine.TransformConstraintData#OffsetScaleY#get","Spine.TransformConstraintData#OffsetScaleY#set","Spine.TransformConstraintData#OffsetShearY#get","Spine.TransformConstraintData#OffsetShearY#set","Spine.TransformConstraintData#Relative#get","Spine.TransformConstraintData#Relative#set","Spine.TransformConstraintData#Local#get","Spine.TransformConstraintData#Local#set","Spine.TransformConstraintData#init","Spine.TransformConstraintData#ctor","Spine.Unity.BlendModeMaterialsAsset#ApplyMaterials","Spine.Unity.BlendModeMaterialsAsset#init","Spine.Unity.BlendModeMaterialsAsset#Apply","Spine.Unity.MaterialsTextureLoader#ctor","Spine.Unity.MaterialsTextureLoader#Load","Spine.Unity.MaterialsTextureLoader#Unload","Spine.Unity.NoOpTextureLoader#Load","Spine.Unity.NoOpTextureLoader#Unload","Spine.Unity.RegionlessAttachmentLoader#EmptyRegion#get","Spine.Unity.RegionlessAttachmentLoader#NewRegionAttachment","Spine.Unity.RegionlessAttachmentLoader#NewMeshAttachment","Spine.Unity.RegionlessAttachmentLoader#NewBoundingBoxAttachment","Spine.Unity.RegionlessAttachmentLoader#NewPathAttachment","Spine.Unity.RegionlessAttachmentLoader#NewPointAttachment","Spine.Unity.RegionlessAttachmentLoader#NewClippingAttachment","Spine.Unity.SkeletonMecanimRootMotion#init","Spine.Unity.SkeletonMecanimRootMotion#SkeletonMecanim#get","Spine.Unity.SkeletonMecanimRootMotion#init","Spine.Unity.SkeletonMecanimRootMotion#GetRemainingRootMotion","Spine.Unity.SkeletonMecanimRootMotion#GetRootMotionInfo","Spine.Unity.SkeletonMecanimRootMotion#Reset","Spine.Unity.SkeletonMecanimRootMotion#Initialize","Spine.Unity.SkeletonMecanimRootMotion#OnClipApplied","Spine.Unity.SkeletonMecanimRootMotion#CalculateAnimationsMovementDelta","Spine.Unity.SkeletonMecanimRootMotion#CalculateAnimationsRotationDelta","Spine.Unity.SkeletonRootMotion#init","Spine.Unity.SkeletonRootMotion#AdditionalScale#get","Spine.Unity.SkeletonRootMotion#init","Spine.Unity.SkeletonRootMotion#GetRemainingRootMotion","Spine.Unity.SkeletonRootMotion#GetRootMotionInfo","Spine.Unity.SkeletonRootMotion#Reset","Spine.Unity.SkeletonRootMotion#Initialize","Spine.Unity.SkeletonRootMotion#CalculateAnimationsMovementDelta","Spine.Unity.SkeletonRootMotion#CalculateAnimationsRotationDelta","Spine.Unity.SkeletonRootMotion#ApplyMixAlphaToDelta$1","Spine.Unity.SkeletonRootMotion#ApplyMixAlphaToDelta","Spine.Unity.SkeletonRootMotion#GetMixAlpha","Spine.Unity.SpineAnimation#ctor","Spine.Unity.SpineAtlasAsset#CreateRuntimeInstance","Spine.Unity.SpineAtlasAsset#CreateRuntimeInstance$1","Spine.Unity.SpineAtlasAsset#CreateRuntimeInstance$2","Spine.Unity.SpineAtlasAsset#IsLoaded#get","Spine.Unity.SpineAtlasAsset#Materials#get","Spine.Unity.SpineAtlasAsset#MaterialCount#get","Spine.Unity.SpineAtlasAsset#PrimaryMaterial#get","Spine.Unity.SpineAtlasAsset#Reset","Spine.Unity.SpineAtlasAsset#Clear","Spine.Unity.SpineAtlasAsset#GetAtlas","Spine.Unity.SpineAtlasAsset#GenerateMesh","Spine.Unity.SpineAttachment#getHierarchy","Spine.Unity.SpineAttachment#getAttachment","Spine.Unity.SpineAttachment#getAttachment$1","Spine.Unity.SpineAttachment#init","Spine.Unity.SpineAttachment#ctor","Spine.Unity.SpineBone#getBone","Spine.Unity.SpineBone#getBoneData","Spine.Unity.SpineBone#ctor","Spine.Unity.SpineEvent#init","Spine.Unity.SpineEvent#ctor","Spine.Unity.SpineIkConstraint#ctor","Spine.Unity.SpinePathConstraint#ctor","Spine.Unity.SpineSkin#init","Spine.Unity.SpineSkin#ctor","Spine.Unity.SpineSlot#init","Spine.Unity.SpineSlot#ctor","Spine.Unity.SpineSpriteAtlasAsset#CreateRuntimeInstance","Spine.Unity.SpineSpriteAtlasAsset#AccessPackedTexture","Spine.Unity.SpineSpriteAtlasAsset#AccessPackedSprites","Spine.Unity.SpineSpriteAtlasAsset#IsLoaded#get","Spine.Unity.SpineSpriteAtlasAsset#Materials#get","Spine.Unity.SpineSpriteAtlasAsset#MaterialCount#get","Spine.Unity.SpineSpriteAtlasAsset#PrimaryMaterial#get","Spine.Unity.SpineSpriteAtlasAsset#Reset","Spine.Unity.SpineSpriteAtlasAsset#Clear","Spine.Unity.SpineSpriteAtlasAsset#GetAtlas","Spine.Unity.SpineSpriteAtlasAsset#AssignRegionsFromSavedRegions","Spine.Unity.SpineSpriteAtlasAsset#LoadAtlas","Spine.Unity.SpineTransformConstraint#ctor","Spine.Unity.WaitForSpineAnimationComplete#ctor","Spine.Unity.WaitForSpineAnimationComplete#NowWaitFor$1","Spine.Unity.WaitForSpineAnimationEnd#ctor","Spine.Unity.WaitForSpineAnimationEnd#NowWaitFor$1","Spine.CurveTimeline1#init","Spine.CurveTimeline1#FrameEntries#get","Spine.CurveTimeline1#ctor","Spine.CurveTimeline1#SetFrame","Spine.CurveTimeline1#GetCurveValue","Spine.CurveTimeline1#GetRelativeValue","Spine.CurveTimeline1#GetAbsoluteValue","Spine.CurveTimeline1#GetAbsoluteValue$1","Spine.CurveTimeline1#GetScaleValue","Spine.Atlas#ReadEntry","Spine.Atlas#Regions#get","Spine.Atlas#Pages#get","Spine.Atlas#init","Spine.Atlas#ctor","Spine.Atlas#$ctor1","Spine.Atlas#GetEnumerator","Spine.Atlas#System$Collections$IEnumerable$GetEnumerator","Spine.Atlas#FlipV","Spine.Atlas#FindRegion","Spine.Atlas#Dispose","Spine.BoundingBoxAttachment#$ctor1","Spine.BoundingBoxAttachment#ctor","Spine.BoundingBoxAttachment#Copy","Spine.ClippingAttachment#EndSlot#get","Spine.ClippingAttachment#EndSlot#set","Spine.ClippingAttachment#$ctor1","Spine.ClippingAttachment#ctor","Spine.ClippingAttachment#Copy","Spine.CurveTimeline2#init","Spine.CurveTimeline2#FrameEntries#get","Spine.CurveTimeline2#ctor","Spine.CurveTimeline2#SetFrame","Spine.DeformTimeline#SlotIndex#get","Spine.DeformTimeline#Attachment#get","Spine.DeformTimeline#Vertices#get","Spine.DeformTimeline#ctor","Spine.DeformTimeline#SetFrame","Spine.DeformTimeline#setBezier","Spine.DeformTimeline#GetCurvePercent","Spine.DeformTimeline#Apply","Spine.IkConstraintTimeline#init","Spine.IkConstraintTimeline#FrameEntries#get","Spine.IkConstraintTimeline#IkConstraintIndex#get","Spine.IkConstraintTimeline#ctor","Spine.IkConstraintTimeline#SetFrame","Spine.IkConstraintTimeline#Apply","Spine.MeshAttachment#Region#get","Spine.MeshAttachment#Region#set","Spine.MeshAttachment#HullLength#get","Spine.MeshAttachment#HullLength#set","Spine.MeshAttachment#RegionUVs#get","Spine.MeshAttachment#RegionUVs#set","Spine.MeshAttachment#UVs#get","Spine.MeshAttachment#UVs#set","Spine.MeshAttachment#Triangles#get","Spine.MeshAttachment#Triangles#set","Spine.MeshAttachment#R#get","Spine.MeshAttachment#R#set","Spine.MeshAttachment#G#get","Spine.MeshAttachment#G#set","Spine.MeshAttachment#B#get","Spine.MeshAttachment#B#set","Spine.MeshAttachment#A#get","Spine.MeshAttachment#A#set","Spine.MeshAttachment#Path#get","Spine.MeshAttachment#Path#set","Spine.MeshAttachment#Sequence#get","Spine.MeshAttachment#Sequence#set","Spine.MeshAttachment#ParentMesh#get","Spine.MeshAttachment#ParentMesh#set","Spine.MeshAttachment#init","Spine.MeshAttachment#$ctor1","Spine.MeshAttachment#ctor","Spine.MeshAttachment#UpdateRegion","Spine.MeshAttachment#ComputeWorldVertices","Spine.MeshAttachment#NewLinkedMesh","Spine.MeshAttachment#Copy","Spine.PathAttachment#Lengths#get","Spine.PathAttachment#Lengths#set","Spine.PathAttachment#Closed#get","Spine.PathAttachment#Closed#set","Spine.PathAttachment#ConstantSpeed#get","Spine.PathAttachment#ConstantSpeed#set","Spine.PathAttachment#$ctor1","Spine.PathAttachment#ctor","Spine.PathAttachment#Copy","Spine.PathConstraintMixTimeline#init","Spine.PathConstraintMixTimeline#FrameEntries#get","Spine.PathConstraintMixTimeline#PathConstraintIndex#get","Spine.PathConstraintMixTimeline#ctor","Spine.PathConstraintMixTimeline#SetFrame","Spine.PathConstraintMixTimeline#Apply","Spine.PowOut#ctor","Spine.PowOut#Apply$1","Spine.RGB2Timeline#init","Spine.RGB2Timeline#FrameEntries#get","Spine.RGB2Timeline#SlotIndex#get","Spine.RGB2Timeline#ctor","Spine.RGB2Timeline#SetFrame","Spine.RGB2Timeline#Apply","Spine.RGBA2Timeline#init","Spine.RGBA2Timeline#FrameEntries#get","Spine.RGBA2Timeline#SlotIndex#get","Spine.RGBA2Timeline#ctor","Spine.RGBA2Timeline#SetFrame","Spine.RGBA2Timeline#Apply","Spine.RGBATimeline#init","Spine.RGBATimeline#FrameEntries#get","Spine.RGBATimeline#SlotIndex#get","Spine.RGBATimeline#ctor","Spine.RGBATimeline#SetFrame","Spine.RGBATimeline#Apply","Spine.RGBTimeline#init","Spine.RGBTimeline#FrameEntries#get","Spine.RGBTimeline#SlotIndex#get","Spine.RGBTimeline#ctor","Spine.RGBTimeline#SetFrame","Spine.RGBTimeline#Apply","Spine.TransformConstraintTimeline#init","Spine.TransformConstraintTimeline#FrameEntries#get","Spine.TransformConstraintTimeline#TransformConstraintIndex#get","Spine.TransformConstraintTimeline#ctor","Spine.TransformConstraintTimeline#SetFrame","Spine.TransformConstraintTimeline#Apply","Spine.TransformConstraintTimeline#GetCurveValue","Spine.Unity.AnimationReferenceAsset#init","Spine.Unity.AnimationReferenceAsset#op_Implicit","Spine.Unity.AnimationReferenceAsset#SkeletonDataAsset#get","Spine.Unity.AnimationReferenceAsset#Animation#get","Spine.Unity.AnimationReferenceAsset#Clear","Spine.Unity.AnimationReferenceAsset#Initialize","Spine.Unity.PointFollower#SkeletonRenderer#get","Spine.Unity.PointFollower#SkeletonComponent#get","Spine.Unity.PointFollower#IsValid#get","Spine.Unity.PointFollower#init","Spine.Unity.PointFollower#Initialize","Spine.Unity.PointFollower#HandleRebuildRenderer","Spine.Unity.PointFollower#UpdateReferences","Spine.Unity.PointFollower#OnDestroy","Spine.Unity.PointFollower#LateUpdate","Spine.Unity.SkeletonRenderer#init","Spine.Unity.SkeletonRenderer#NewSpineGameObject","Spine.Unity.SkeletonRenderer#AddSpineComponent","Spine.Unity.SkeletonRenderer#UpdateMode#get","Spine.Unity.SkeletonRenderer#UpdateMode#set","Spine.Unity.SkeletonRenderer#CustomMaterialOverride#get","Spine.Unity.SkeletonRenderer#CustomSlotMaterials#get","Spine.Unity.SkeletonRenderer#SkeletonClipping#get","Spine.Unity.SkeletonRenderer#Skeleton#get","Spine.Unity.SkeletonRenderer#PhysicsPositionInheritanceFactor#get","Spine.Unity.SkeletonRenderer#PhysicsPositionInheritanceFactor#set","Spine.Unity.SkeletonRenderer#PhysicsRotationInheritanceFactor#get","Spine.Unity.SkeletonRenderer#PhysicsRotationInheritanceFactor#set","Spine.Unity.SkeletonRenderer#PhysicsMovementRelativeTo#get","Spine.Unity.SkeletonRenderer#PhysicsMovementRelativeTo#set","Spine.Unity.SkeletonRenderer#SkeletonDataAsset#get","Spine.Unity.SkeletonRenderer#init","Spine.Unity.SkeletonRenderer#addGenerateMeshOverride","Spine.Unity.SkeletonRenderer#removeGenerateMeshOverride","Spine.Unity.SkeletonRenderer#ResetLastPosition","Spine.Unity.SkeletonRenderer#ResetLastRotation","Spine.Unity.SkeletonRenderer#ResetLastPositionAndRotation","Spine.Unity.SkeletonRenderer#SetMeshSettings","Spine.Unity.SkeletonRenderer#Awake","Spine.Unity.SkeletonRenderer#OnDisable","Spine.Unity.SkeletonRenderer#OnDestroy","Spine.Unity.SkeletonRenderer#ClearState","Spine.Unity.SkeletonRenderer#EnsureMeshGeneratorCapacity","Spine.Unity.SkeletonRenderer#Initialize","Spine.Unity.SkeletonRenderer#ApplyTransformMovementToPhysics","Spine.Unity.SkeletonRenderer#GetPhysicsTransformPosition","Spine.Unity.SkeletonRenderer#GetPhysicsTransformRotation","Spine.Unity.SkeletonRenderer#UpdateWorldTransform","Spine.Unity.SkeletonRenderer#LateUpdate","Spine.Unity.SkeletonRenderer#LateUpdateMesh","Spine.Unity.SkeletonRenderer#OnBecameVisible","Spine.Unity.SkeletonRenderer#OnBecameInvisible","Spine.Unity.SkeletonRenderer#FindAndApplySeparatorSlots$1","Spine.Unity.SkeletonRenderer#FindAndApplySeparatorSlots","Spine.Unity.SkeletonRenderer#ReapplySeparatorSlotNames","Spine.Unity.SkeletonRenderer#AssignSpriteMaskMaterials","Spine.Unity.SkeletonRenderer#InitSpriteMaskMaterialsInsideMask","Spine.Unity.SkeletonRenderer#InitSpriteMaskMaterialsOutsideMask","Spine.Unity.SkeletonRenderer#InitSpriteMaskMaterialsForMaskType","Spine.Unity.SkeletonRenderer#HandleOnDemandLoading","Spine.Unity.SkeletonRenderer#SetMaterialSettingsToFixDrawOrder","Spine.Unity.SkeletonGraphic#init","Spine.Unity.SkeletonGraphic#NewSkeletonGraphicGameObject","Spine.Unity.SkeletonGraphic#AddSkeletonGraphicComponent","Spine.Unity.SkeletonGraphic#SetRectTransformSize$1","Spine.Unity.SkeletonGraphic#SetRectTransformSize","Spine.Unity.SkeletonGraphic#SkeletonDataAsset#get","Spine.Unity.SkeletonGraphic#color#get","Spine.Unity.SkeletonGraphic#color#set","Spine.Unity.SkeletonGraphic#MeshScale#get","Spine.Unity.SkeletonGraphic#MeshOffset#get","Spine.Unity.SkeletonGraphic#UpdateMode#get","Spine.Unity.SkeletonGraphic#UpdateMode#set","Spine.Unity.SkeletonGraphic#SeparatorParts#get","Spine.Unity.SkeletonGraphic#CustomTextureOverride#get","Spine.Unity.SkeletonGraphic#CustomMaterialOverride#get","Spine.Unity.SkeletonGraphic#OverrideTexture#get","Spine.Unity.SkeletonGraphic#OverrideTexture#set","Spine.Unity.SkeletonGraphic#mainTexture#get","Spine.Unity.SkeletonGraphic#Skeleton#get","Spine.Unity.SkeletonGraphic#Skeleton#set","Spine.Unity.SkeletonGraphic#SkeletonData#get","Spine.Unity.SkeletonGraphic#IsValid#get","Spine.Unity.SkeletonGraphic#AnimationState#get","Spine.Unity.SkeletonGraphic#PhysicsPositionInheritanceFactor#get","Spine.Unity.SkeletonGraphic#PhysicsPositionInheritanceFactor#set","Spine.Unity.SkeletonGraphic#PhysicsRotationInheritanceFactor#get","Spine.Unity.SkeletonGraphic#PhysicsRotationInheritanceFactor#set","Spine.Unity.SkeletonGraphic#PhysicsMovementRelativeTo#get","Spine.Unity.SkeletonGraphic#PhysicsMovementRelativeTo#set","Spine.Unity.SkeletonGraphic#MeshGenerator#get","Spine.Unity.SkeletonGraphic#SkeletonClipping#get","Spine.Unity.SkeletonGraphic#MeshesMultipleCanvasRenderers#get","Spine.Unity.SkeletonGraphic#MaterialsMultipleCanvasRenderers#get","Spine.Unity.SkeletonGraphic#TexturesMultipleCanvasRenderers#get","Spine.Unity.SkeletonGraphic#UpdateTiming#get","Spine.Unity.SkeletonGraphic#UpdateTiming#set","Spine.Unity.SkeletonGraphic#UnscaledTime#get","Spine.Unity.SkeletonGraphic#UnscaledTime#set","Spine.Unity.SkeletonGraphic#init","Spine.Unity.SkeletonGraphic#addAssignMeshOverrideSingleRenderer","Spine.Unity.SkeletonGraphic#removeAssignMeshOverrideSingleRenderer","Spine.Unity.SkeletonGraphic#addAssignMeshOverrideMultipleRenderers","Spine.Unity.SkeletonGraphic#removeAssignMeshOverrideMultipleRenderers","Spine.Unity.SkeletonGraphic#Awake","Spine.Unity.SkeletonGraphic#OnDestroy","Spine.Unity.SkeletonGraphic#Rebuild","Spine.Unity.SkeletonGraphic#OnDisable","Spine.Unity.SkeletonGraphic#Update","Spine.Unity.SkeletonGraphic#Update$1","Spine.Unity.SkeletonGraphic#FixedUpdate","Spine.Unity.SkeletonGraphic#SyncSubmeshGraphicsWithCanvasRenderers","Spine.Unity.SkeletonGraphic#UpdateAnimationStatus","Spine.Unity.SkeletonGraphic#ApplyTransformMovementToPhysics","Spine.Unity.SkeletonGraphic#GetPhysicsTransformPosition","Spine.Unity.SkeletonGraphic#GetPhysicsTransformRotation","Spine.Unity.SkeletonGraphic#ApplyAnimation","Spine.Unity.SkeletonGraphic#AfterAnimationApplied","Spine.Unity.SkeletonGraphic#UpdateWorldTransform","Spine.Unity.SkeletonGraphic#LateUpdate","Spine.Unity.SkeletonGraphic#OnCullStateChanged","Spine.Unity.SkeletonGraphic#OnBecameVisible","Spine.Unity.SkeletonGraphic#OnBecameInvisible","Spine.Unity.SkeletonGraphic#ReapplySeparatorSlotNames","Spine.Unity.SkeletonGraphic#ResetLastPosition","Spine.Unity.SkeletonGraphic#ResetLastRotation","Spine.Unity.SkeletonGraphic#ResetLastPositionAndRotation","Spine.Unity.SkeletonGraphic#GetLastMesh","Spine.Unity.SkeletonGraphic#MatchRectTransformWithBounds","Spine.Unity.SkeletonGraphic#MatchRectTransformSingleRenderer","Spine.Unity.SkeletonGraphic#MatchRectTransformMultipleRenderers","Spine.Unity.SkeletonGraphic#SetRectTransformBounds","Spine.Unity.SkeletonGraphic#Clear","Spine.Unity.SkeletonGraphic#TrimRenderers","Spine.Unity.SkeletonGraphic#Initialize","Spine.Unity.SkeletonGraphic#PrepareInstructionsAndRenderers","Spine.Unity.SkeletonGraphic#UpdateMesh","Spine.Unity.SkeletonGraphic#UpdateMeshToInstructions","Spine.Unity.SkeletonGraphic#HasMultipleSubmeshInstructions","Spine.Unity.SkeletonGraphic#InitMeshBuffers","Spine.Unity.SkeletonGraphic#DisposeMeshBuffers","Spine.Unity.SkeletonGraphic#UpdateMeshSingleCanvasRenderer","Spine.Unity.SkeletonGraphic#UpdateMaterialsMultipleCanvasRenderers","Spine.Unity.SkeletonGraphic#UpdateMeshMultipleCanvasRenderers","Spine.Unity.SkeletonGraphic#HandleOnDemandLoading","Spine.Unity.SkeletonGraphic#EnsureCanvasRendererCount","Spine.Unity.SkeletonGraphic#PrepareRendererGameObjects","Spine.Unity.SkeletonGraphic#DisableUnusedCanvasRenderers","Spine.Unity.SkeletonGraphic#EnsureMeshesCount","Spine.Unity.SkeletonGraphic#EnsureUsedTexturesAndMaterialsCount","Spine.Unity.SkeletonGraphic#DestroyMeshes","Spine.Unity.SkeletonGraphic#EnsureSeparatorPartCount","Spine.Unity.SkeletonGraphic#UpdateSeparatorPartParents","Spine.Unity.SkeletonGraphic#SetScaledPivotOffset","Spine.Unity.SkeletonGraphic#GetLayoutScale","Spine.Unity.SkeletonGraphic#GetEffectiveLayoutMode","Spine.Unity.SkeletonGraphic#GetCurrentRectSize","Spine.AlphaTimeline#SlotIndex#get","Spine.AlphaTimeline#ctor","Spine.AlphaTimeline#Apply","Spine.PathConstraintPositionTimeline#PathConstraintIndex#get","Spine.PathConstraintPositionTimeline#ctor","Spine.PathConstraintPositionTimeline#Apply","Spine.PathConstraintSpacingTimeline#PathConstraintIndex#get","Spine.PathConstraintSpacingTimeline#ctor","Spine.PathConstraintSpacingTimeline#Apply","Spine.PhysicsConstraintTimeline#PhysicsConstraintIndex#get","Spine.PhysicsConstraintTimeline#ctor","Spine.PhysicsConstraintTimeline#Apply","Spine.RotateTimeline#BoneIndex#get","Spine.RotateTimeline#ctor","Spine.RotateTimeline#Apply","Spine.ScaleTimeline#BoneIndex#get","Spine.ScaleTimeline#ctor","Spine.ScaleTimeline#Apply","Spine.ScaleXTimeline#BoneIndex#get","Spine.ScaleXTimeline#ctor","Spine.ScaleXTimeline#Apply","Spine.ScaleYTimeline#BoneIndex#get","Spine.ScaleYTimeline#ctor","Spine.ScaleYTimeline#Apply","Spine.ShearTimeline#BoneIndex#get","Spine.ShearTimeline#ctor","Spine.ShearTimeline#Apply","Spine.ShearXTimeline#BoneIndex#get","Spine.ShearXTimeline#ctor","Spine.ShearXTimeline#Apply","Spine.ShearYTimeline#BoneIndex#get","Spine.ShearYTimeline#ctor","Spine.ShearYTimeline#Apply","Spine.TranslateTimeline#BoneIndex#get","Spine.TranslateTimeline#ctor","Spine.TranslateTimeline#Apply","Spine.TranslateTimeline#GetCurveValue","Spine.TranslateXTimeline#BoneIndex#get","Spine.TranslateXTimeline#ctor","Spine.TranslateXTimeline#Apply","Spine.TranslateYTimeline#BoneIndex#get","Spine.TranslateYTimeline#ctor","Spine.TranslateYTimeline#Apply","Spine.Unity.SkeletonAnimation#AddToGameObject","Spine.Unity.SkeletonAnimation#NewSkeletonAnimationGameObject","Spine.Unity.SkeletonAnimation#AnimationState#get","Spine.Unity.SkeletonAnimation#UpdateTiming#get","Spine.Unity.SkeletonAnimation#UpdateTiming#set","Spine.Unity.SkeletonAnimation#UnscaledTime#get","Spine.Unity.SkeletonAnimation#UnscaledTime#set","Spine.Unity.SkeletonAnimation#AnimationName#get","Spine.Unity.SkeletonAnimation#AnimationName#set","Spine.Unity.SkeletonAnimation#init","Spine.Unity.SkeletonAnimation#addOnAnimationRebuild","Spine.Unity.SkeletonAnimation#removeOnAnimationRebuild","Spine.Unity.SkeletonAnimation#addBeforeApply","Spine.Unity.SkeletonAnimation#removeBeforeApply","Spine.Unity.SkeletonAnimation#addUpdateLocal","Spine.Unity.SkeletonAnimation#removeUpdateLocal","Spine.Unity.SkeletonAnimation#addUpdateWorld","Spine.Unity.SkeletonAnimation#removeUpdateWorld","Spine.Unity.SkeletonAnimation#addUpdateComplete","Spine.Unity.SkeletonAnimation#removeUpdateComplete","Spine.Unity.SkeletonAnimation#ClearState","Spine.Unity.SkeletonAnimation#Initialize","Spine.Unity.SkeletonAnimation#Update$1","Spine.Unity.SkeletonAnimation#Update","Spine.Unity.SkeletonAnimation#FixedUpdate","Spine.Unity.SkeletonAnimation#UpdateAnimationStatus","Spine.Unity.SkeletonAnimation#ApplyAnimation","Spine.Unity.SkeletonAnimation#AfterAnimationApplied","Spine.Unity.SkeletonAnimation#LateUpdate","Spine.Unity.SkeletonAnimation#OnBecameVisible","Spine.Unity.SkeletonAnimation#OnAnimationDisposed","Spine.Unity.SkeletonMecanim#Translator#get","Spine.Unity.SkeletonMecanim#UpdateTiming#get","Spine.Unity.SkeletonMecanim#UpdateTiming#set","Spine.Unity.SkeletonMecanim#init","Spine.Unity.SkeletonMecanim#addOnAnimationRebuild","Spine.Unity.SkeletonMecanim#removeOnAnimationRebuild","Spine.Unity.SkeletonMecanim#addBeforeApply","Spine.Unity.SkeletonMecanim#removeBeforeApply","Spine.Unity.SkeletonMecanim#addUpdateLocal","Spine.Unity.SkeletonMecanim#removeUpdateLocal","Spine.Unity.SkeletonMecanim#addUpdateWorld","Spine.Unity.SkeletonMecanim#removeUpdateWorld","Spine.Unity.SkeletonMecanim#addUpdateComplete","Spine.Unity.SkeletonMecanim#removeUpdateComplete","Spine.Unity.SkeletonMecanim#Initialize","Spine.Unity.SkeletonMecanim#Update","Spine.Unity.SkeletonMecanim#Update$1","Spine.Unity.SkeletonMecanim#FixedUpdate","Spine.Unity.SkeletonMecanim#UpdateAnimation","Spine.Unity.SkeletonMecanim#ApplyAnimation","Spine.Unity.SkeletonMecanim#AfterAnimationApplied","Spine.Unity.SkeletonMecanim#LateUpdate","Spine.Unity.SkeletonMecanim#OnBecameVisible","Spine.PhysicsConstraintDampingTimeline#ctor","Spine.PhysicsConstraintDampingTimeline#Setup","Spine.PhysicsConstraintDampingTimeline#Get","Spine.PhysicsConstraintDampingTimeline#Set","Spine.PhysicsConstraintDampingTimeline#Global","Spine.PhysicsConstraintGravityTimeline#ctor","Spine.PhysicsConstraintGravityTimeline#Setup","Spine.PhysicsConstraintGravityTimeline#Get","Spine.PhysicsConstraintGravityTimeline#Set","Spine.PhysicsConstraintGravityTimeline#Global","Spine.PhysicsConstraintInertiaTimeline#ctor","Spine.PhysicsConstraintInertiaTimeline#Setup","Spine.PhysicsConstraintInertiaTimeline#Get","Spine.PhysicsConstraintInertiaTimeline#Set","Spine.PhysicsConstraintInertiaTimeline#Global","Spine.PhysicsConstraintMassTimeline#ctor","Spine.PhysicsConstraintMassTimeline#Setup","Spine.PhysicsConstraintMassTimeline#Get","Spine.PhysicsConstraintMassTimeline#Set","Spine.PhysicsConstraintMassTimeline#Global","Spine.PhysicsConstraintMixTimeline#ctor","Spine.PhysicsConstraintMixTimeline#Setup","Spine.PhysicsConstraintMixTimeline#Get","Spine.PhysicsConstraintMixTimeline#Set","Spine.PhysicsConstraintMixTimeline#Global","Spine.PhysicsConstraintStrengthTimeline#ctor","Spine.PhysicsConstraintStrengthTimeline#Setup","Spine.PhysicsConstraintStrengthTimeline#Get","Spine.PhysicsConstraintStrengthTimeline#Set","Spine.PhysicsConstraintStrengthTimeline#Global","Spine.PhysicsConstraintWindTimeline#ctor","Spine.PhysicsConstraintWindTimeline#Setup","Spine.PhysicsConstraintWindTimeline#Get","Spine.PhysicsConstraintWindTimeline#Set","Spine.PhysicsConstraintWindTimeline#Global"]' ) ); }
 /**
- * @version 1.0.9839.19792
+ * @version 1.0.9839.25328
  * @copyright anton
  * @compiler Bridge.NET 17.9.42-luna
  */
@@ -417,109 +417,42 @@ if ( TRACE ) { TRACE( "AudioController#CreatNewSource", this ); }
     });
     /*AudioController end.*/
 
-    /*CrushGameController start.*/
-    Bridge.define("CrushGameController", {
+    /*LevelGameBase start.*/
+    Bridge.define("LevelGameBase", {
         inherits: [UnityEngine.MonoBehaviour],
         statics: {
             fields: {
-                Ins: null
+                Current: null
             },
             methods: {
-                /*CrushGameController.SetAlpha:static start.*/
+                /*LevelGameBase.SetAlpha:static start.*/
                 SetAlpha: function (g, a) {
-if ( TRACE ) { TRACE( "CrushGameController#SetAlpha", this ); }
+if ( TRACE ) { TRACE( "LevelGameBase#SetAlpha", this ); }
 
                     var c = g.color.$clone();
                     c.a = a;
                     g.color = c.$clone();
                 },
-                /*CrushGameController.SetAlpha:static end.*/
-
-                /*CrushGameController.AnimDuration:static start.*/
-                AnimDuration: function (sg, anim) {
-if ( TRACE ) { TRACE( "CrushGameController#AnimDuration", this ); }
-
-                    if (UnityEngine.MonoBehaviour.op_Equality(sg, null) || sg.Skeleton == null) {
-                        return 0.0;
-                    }
-                    var a = sg.Skeleton.Data.FindAnimation(anim);
-                    return a != null ? a.Duration : 0.0;
-                },
-                /*CrushGameController.AnimDuration:static end.*/
+                /*LevelGameBase.SetAlpha:static end.*/
 
 
             }
         },
         fields: {
-            LevelRoot: null,
-            DragLayer: null,
-            Items: null,
-            ReactLockTime: 0,
-            ReturnTime: 0,
-            Minjun: null,
-            Lee: null,
-            SleepyBoy: null,
-            CurrentStepText: null,
-            MaxStepText: null,
-            Slider: null,
-            FillSliderByProgress: false,
-            WinFrame: null,
-            FailFrame: null,
-            FailDelay: 0,
-            HintButton: null,
-            HintCountText: null,
-            HintCount: 0,
-            Hand: null,
-            TutorialItemIndex: 0,
-            DefaultPickupSfx: null,
-            CurrentStep: 0,
-            Ended: false,
-            handMode: 0,
-            guideItem: null,
-            handSeq: null,
-            dragging: null,
-            dragOffset: null,
-            lockUntil: 0,
-            animRoutines: null,
-            hiddenSlots: null,
-            rayResults: null,
-            pointerData: null,
             ComicBlockTime: 0,
             ComicChatDelays: null,
             ComicBgFade: 0,
             ComicChatPop: 0,
-            ComicEndDelay: 0,
-            animEndTime: 0
+            ComicEndDelay: 0
         },
         events: {
             OnStepDone: null,
             OnGameEnd: null
         },
-        props: {
-            MaxStep: {
-                get: function () {
-if ( TRACE ) { TRACE( "CrushGameController#MaxStep#get", this ); }
-
-                    return this.Items.Count;
-                }
-            }
-        },
         ctors: {
             init: function () {
-if ( TRACE ) { TRACE( "CrushGameController#init", this ); }
+if ( TRACE ) { TRACE( "LevelGameBase#init", this ); }
 
-                this.dragOffset = new UnityEngine.Vector3();
-                this.Items = new (System.Collections.Generic.List$1(CrushItem)).ctor();
-                this.ReactLockTime = 0.8;
-                this.ReturnTime = 0.25;
-                this.FillSliderByProgress = true;
-                this.FailDelay = 1.0;
-                this.HintCount = 1;
-                this.TutorialItemIndex = 0;
-                this.handMode = CrushGameController.HandMode.None;
-                this.animRoutines = new (System.Collections.Generic.Dictionary$2(Spine.Unity.SkeletonGraphic,UnityEngine.Coroutine)).ctor();
-                this.hiddenSlots = new (System.Collections.Generic.Dictionary$2(Spine.Unity.SkeletonGraphic,System.String)).ctor();
-                this.rayResults = new (System.Collections.Generic.List$1(UnityEngine.EventSystems.RaycastResult)).ctor();
                 this.ComicBlockTime = 1.0;
                 this.ComicChatDelays = System.Array.init([0.25, 0.55], System.Single);
                 this.ComicBgFade = 0.25;
@@ -528,348 +461,51 @@ if ( TRACE ) { TRACE( "CrushGameController#init", this ); }
             }
         },
         methods: {
-            /*CrushGameController.Awake start.*/
+            /*LevelGameBase.Awake start.*/
             Awake: function () {
-if ( TRACE ) { TRACE( "CrushGameController#Awake", this ); }
+if ( TRACE ) { TRACE( "LevelGameBase#Awake", this ); }
 
-                var $t;
-                CrushGameController.Ins = this;
-                $t = Bridge.getEnumerator(this.Items);
-                try {
-                    while ($t.moveNext()) {
-                        var item = $t.Current;
-                        if (UnityEngine.Object.op_Implicit(item.DragImage)) {
-                            item.DragImage.SetActive(false);
-                        }
-                    }
-                } finally {
-                    if (Bridge.is($t, System.IDisposable)) {
-                        $t.System$IDisposable$Dispose();
-                    }
-                }
-                if (UnityEngine.Object.op_Implicit(this.HintButton)) {
-                    this.HintButton.onClick.AddListener(Bridge.fn.cacheBind(this, this.OnHintClick));
-                }
-                if (UnityEngine.Object.op_Implicit(this.WinFrame)) {
-                    this.WinFrame.SetActive(false);
-                }
-                if (UnityEngine.Object.op_Implicit(this.FailFrame)) {
-                    this.FailFrame.SetActive(false);
-                }
-                if (UnityEngine.Object.op_Implicit(this.Hand)) {
-                    this.Hand.gameObject.SetActive(false);
-                }
-                this.UpdateProgressUI();
-                this.UpdateHintUI();
+                LevelGameBase.Current = this;
             },
-            /*CrushGameController.Awake end.*/
+            /*LevelGameBase.Awake end.*/
 
-            /*CrushGameController.Start start.*/
-            Start: function () {
-if ( TRACE ) { TRACE( "CrushGameController#Start", this ); }
-
-                if (UnityEngine.Object.op_Implicit(AudioController.Ins)) {
-                    AudioController.Ins.PlayMusic();
-                }
-                this.ShowTutorial();
-            },
-            /*CrushGameController.Start end.*/
-
-            /*CrushGameController.OnDestroy start.*/
+            /*LevelGameBase.OnDestroy start.*/
             OnDestroy: function () {
-if ( TRACE ) { TRACE( "CrushGameController#OnDestroy", this ); }
+if ( TRACE ) { TRACE( "LevelGameBase#OnDestroy", this ); }
 
-                if (this.handSeq != null) {
-                    DG.Tweening.TweenExtensions.Kill(this.handSeq);
-                }
-                if (UnityEngine.MonoBehaviour.op_Equality(CrushGameController.Ins, this)) {
-                    CrushGameController.Ins = null;
+                if (UnityEngine.MonoBehaviour.op_Equality(LevelGameBase.Current, this)) {
+                    LevelGameBase.Current = null;
                 }
             },
-            /*CrushGameController.OnDestroy end.*/
+            /*LevelGameBase.OnDestroy end.*/
 
-            /*CrushGameController.Update start.*/
-            Update: function () {
-if ( TRACE ) { TRACE( "CrushGameController#Update", this ); }
+            /*LevelGameBase.RaiseStepDone start.*/
+            RaiseStepDone: function () {
+if ( TRACE ) { TRACE( "LevelGameBase#RaiseStepDone", this ); }
 
-                if (this.Ended) {
-                    return;
-                }
-
-                if (UnityEngine.Input.GetMouseButtonDown(0)) {
-                    this.PointerDown();
-                }
-                if (this.dragging != null) {
-                    this.MoveDrag();
-                    if (UnityEngine.Input.GetMouseButtonUp(0)) {
-                        this.PointerUp();
-                    }
-                }
-            },
-            /*CrushGameController.Update end.*/
-
-            /*CrushGameController.PointerDown start.*/
-            PointerDown: function () {
-if ( TRACE ) { TRACE( "CrushGameController#PointerDown", this ); }
-
-                if (this.handMode === CrushGameController.HandMode.Tutorial) {
-                    this.HideHand();
-                }
-                if (UnityEngine.Time.time < this.lockUntil) {
-                    return;
-                }
-
-                var item = this.RaycastItem(UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition));
-                if (item == null) {
-                    return;
-                }
-                if (item.IsTap) {
-                    this.CompleteItem(item);
-                    return;
-                }
-                this.BeginDrag(item);
-            },
-            /*CrushGameController.PointerDown end.*/
-
-            /*CrushGameController.RaycastItem start.*/
-            RaycastItem: function (screenPos) {
-if ( TRACE ) { TRACE( "CrushGameController#RaycastItem", this ); }
-
-                if (UnityEngine.MonoBehaviour.op_Equality(UnityEngine.EventSystems.EventSystem.current, null)) {
-                    return null;
-                }
-                if (this.pointerData == null) {
-                    this.pointerData = new UnityEngine.EventSystems.PointerEventData(UnityEngine.EventSystems.EventSystem.current);
-                }
-                this.pointerData.position = screenPos.$clone();
-                this.rayResults.clear();
-                UnityEngine.EventSystems.EventSystem.current.RaycastAll(this.pointerData, this.rayResults);
-                for (var r = 0; r < this.rayResults.Count; r = (r + 1) | 0) {
-                    var hit = this.rayResults.getItem(r).$clone().gameObject;
-                    for (var i = 0; i < this.Items.Count; i = (i + 1) | 0) {
-                        var item = this.Items.getItem(i);
-                        if (item.Available && UnityEngine.GameObject.op_Equality(item.Drag.gameObject, hit)) {
-                            return item;
-                        }
-                    }
-                }
-                return null;
-            },
-            /*CrushGameController.RaycastItem end.*/
-
-            /*CrushGameController.BeginDrag start.*/
-            BeginDrag: function (item) {
-if ( TRACE ) { TRACE( "CrushGameController#BeginDrag", this ); }
-
-                this.dragging = item;
-                DG.Tweening.ShortcutExtensions.DOKill(item.Drag);
-                item.StartParent = item.Drag.parent;
-                item.StartSibling = item.Drag.GetSiblingIndex();
-                item.StartPos = item.Drag.position.$clone();
-                item.Drag.SetParent(this.DragLayer, true);
-                item.Drag.SetAsLastSibling();
-                this.dragOffset = item.Drag.position.$clone().sub( UnityEngine.Vector3.FromVector2(UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition)) );
-
-                if (UnityEngine.Object.op_Implicit(item.DragImage)) {
-                    item.DragImage.SetActive(true);
-                }
-                if (UnityEngine.Object.op_Implicit(item.HideWhileDrag)) {
-                    item.HideWhileDrag.SetActive(false);
-                }
-                if (UnityEngine.Object.op_Implicit(item.PickupSkeleton) && !System.String.isNullOrEmpty(item.PickupAnim)) {
-                    this.SetAnim(item.PickupSkeleton, item.PickupAnim, true);
-                }
-                if (UnityEngine.Object.op_Implicit(item.SlotSkeleton) && !System.String.isNullOrEmpty(item.SlotName)) {
-                    this.HideSlot(item.SlotSkeleton, item.SlotName);
-                }
-
-                if (item.PickupSfx.Count > 0) {
-                    this.PlaySfx(item.PickupSfx);
-                } else {
-                    if (UnityEngine.Object.op_Implicit(this.DefaultPickupSfx)) {
-                        this.PlayClip(this.DefaultPickupSfx);
-                    }
-                }
-
-                if (this.handMode === CrushGameController.HandMode.Guide && UnityEngine.Object.op_Implicit(this.Hand)) {
-                    this.Hand.gameObject.SetActive(false);
-                }
-            },
-            /*CrushGameController.BeginDrag end.*/
-
-            /*CrushGameController.MoveDrag start.*/
-            MoveDrag: function () {
-if ( TRACE ) { TRACE( "CrushGameController#MoveDrag", this ); }
-
-                var world = UnityEngine.Vector3.FromVector2(UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition)).add( this.dragOffset );
-                if (UnityEngine.Object.op_Implicit(this.LevelRoot)) {
-                    var local = this.LevelRoot.InverseTransformPoint(world);
-                    var rect = this.LevelRoot.rect.$clone();
-                    local.x = Math.max(rect.xMin, Math.min(local.x, rect.xMax));
-                    local.y = Math.max(rect.yMin, Math.min(local.y, rect.yMax));
-                    world = this.LevelRoot.TransformPoint$1(local);
-                }
-                this.dragging.Drag.position = world.$clone();
-            },
-            /*CrushGameController.MoveDrag end.*/
-
-            /*CrushGameController.PointerUp start.*/
-            PointerUp: function () {
-if ( TRACE ) { TRACE( "CrushGameController#PointerUp", this ); }
-
-                var item = this.dragging;
-                this.dragging = null;
-
-                var screen = UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition.$clone());
-                var hit = UnityEngine.Object.op_Implicit(item.Target) && item.Target.gameObject.activeInHierarchy && UnityEngine.RectTransformUtility.RectangleContainsScreenPoint$1(item.Target, screen, null);
-                if (hit) {
-                    item.Drag.gameObject.SetActive(false);
-                    this.CompleteItem(item);
-                } else {
-                    this.ReturnItem(item);
-                }
-                if (this.handMode === CrushGameController.HandMode.Guide && this.guideItem != null && !this.guideItem.Done && UnityEngine.Object.op_Implicit(this.Hand)) {
-                    this.Hand.gameObject.SetActive(true);
-                }
-            },
-            /*CrushGameController.PointerUp end.*/
-
-            /*CrushGameController.ReturnItem start.*/
-            ReturnItem: function (item) {
-if ( TRACE ) { TRACE( "CrushGameController#ReturnItem", this ); }
-
-                DG.Tweening.TweenSettingsExtensions.OnComplete(DG.Tweening.Core.TweenerCore$3(UnityEngine.Vector3,UnityEngine.Vector3,DG.Tweening.Plugins.Options.VectorOptions), DG.Tweening.ShortcutExtensions.DOMove(item.Drag, item.StartPos.$clone(), this.ReturnTime), Bridge.fn.bind(this, function () {
-                    item.Drag.SetParent(item.StartParent, true);
-                    item.Drag.SetSiblingIndex(item.StartSibling);
-                    if (UnityEngine.Object.op_Implicit(item.DragImage)) {
-                        item.DragImage.SetActive(false);
-                    }
-                    if (UnityEngine.Object.op_Implicit(item.HideWhileDrag)) {
-                        item.HideWhileDrag.SetActive(true);
-                    }
-                    if (UnityEngine.Object.op_Implicit(item.PickupSkeleton) && !System.String.isNullOrEmpty(item.RestoreAnim)) {
-                        this.SetAnim(item.PickupSkeleton, item.RestoreAnim, true);
-                    }
-                    if (UnityEngine.Object.op_Implicit(item.SlotSkeleton) && !System.String.isNullOrEmpty(item.SlotName)) {
-                        this.ShowSlot(item.SlotSkeleton);
-                    }
-                }));
-            },
-            /*CrushGameController.ReturnItem end.*/
-
-            /*CrushGameController.CompleteItem start.*/
-            CompleteItem: function (item) {
-if ( TRACE ) { TRACE( "CrushGameController#CompleteItem", this ); }
-
-                var $t, $t1;
-                if (item.Done) {
-                    return;
-                }
-                item.Done = true;
-                this.lockUntil = UnityEngine.Time.time + this.ReactLockTime;
-                if (item.IsTap && UnityEngine.Object.op_Implicit(item.Drag)) {
-                    item.Drag.gameObject.SetActive(false);
-                }
-
-                $t = Bridge.getEnumerator(item.DisableOnDone);
-                try {
-                    while ($t.moveNext()) {
-                        var go = $t.Current;
-                        if (UnityEngine.Object.op_Implicit(go)) {
-                            go.SetActive(false);
-                        }
-                    }
-                } finally {
-                    if (Bridge.is($t, System.IDisposable)) {
-                        $t.System$IDisposable$Dispose();
-                    }
-                }
-                $t1 = Bridge.getEnumerator(item.EnableOnDone);
-                try {
-                    while ($t1.moveNext()) {
-                        var go1 = $t1.Current;
-                        if (UnityEngine.Object.op_Implicit(go1)) {
-                            go1.SetActive(true);
-                        }
-                    }
-                } finally {
-                    if (Bridge.is($t1, System.IDisposable)) {
-                        $t1.System$IDisposable$Dispose();
-                    }
-                }
-                this.PlaySfx(item.DoneSfx);
-
-                var now = UnityEngine.Time.time;
-                if (UnityEngine.Object.op_Implicit(this.Minjun) && !System.String.isNullOrEmpty(item.MinjunAnim)) {
-                    this.PlayTimed(this.Minjun, 0.0, item.MinjunAnim, item.MinjunAnimTime, "idle");
-                    this.ExtendAnimEnd(now + item.MinjunAnimTime);
-                }
-                if (UnityEngine.Object.op_Implicit(this.Lee) && item.LeeLaugh) {
-                    this.PlayTimed(this.Lee, 0.4, "action1", 1.6, "idle");
-                    this.ExtendAnimEnd(now + 2.0);
-                }
-                if (UnityEngine.Object.op_Implicit(this.Lee) && !System.String.isNullOrEmpty(item.LeeFinalAnim)) {
-                    this.PlayTimed(this.Lee, 0.0, item.LeeFinalAnim, 0.0, null);
-                    this.ExtendAnimEnd(now + CrushGameController.AnimDuration(this.Lee, item.LeeFinalAnim));
-                }
-                if (UnityEngine.Object.op_Implicit(this.SleepyBoy) && item.BoyWake) {
-                    this.StopAnimRoutine(this.SleepyBoy);
-                    this.SleepyBoy.AnimationState.SetAnimation$1(0, "action", false);
-                    this.SleepyBoy.AnimationState.AddAnimation$1(0, "win", false, 0.0);
-                    this.SleepyBoy.AnimationState.AddAnimation$1(0, "idle", true, 0.0);
-                    this.ExtendAnimEnd(now + CrushGameController.AnimDuration(this.SleepyBoy, "action") + CrushGameController.AnimDuration(this.SleepyBoy, "win"));
-                }
-
-                if (Bridge.referenceEquals(this.guideItem, item)) {
-                    this.HideHand();
-                }
-
-                this.CurrentStep = (this.CurrentStep + 1) | 0;
-                this.UpdateProgressUI();
                 if (!Bridge.staticEquals(this.OnStepDone, null)) {
                     this.OnStepDone();
                 }
-                if (this.CurrentStep >= this.MaxStep) {
-                    this.StartCoroutine$1(this.EndRoutine(true));
+            },
+            /*LevelGameBase.RaiseStepDone end.*/
+
+            /*LevelGameBase.RaiseGameEnd start.*/
+            RaiseGameEnd: function () {
+if ( TRACE ) { TRACE( "LevelGameBase#RaiseGameEnd", this ); }
+
+                if (!Bridge.staticEquals(this.OnGameEnd, null)) {
+                    this.OnGameEnd();
                 }
             },
-            /*CrushGameController.CompleteItem end.*/
+            /*LevelGameBase.RaiseGameEnd end.*/
 
-            /*CrushGameController.UpdateProgressUI start.*/
-            UpdateProgressUI: function () {
-if ( TRACE ) { TRACE( "CrushGameController#UpdateProgressUI", this ); }
-
-                if (UnityEngine.Object.op_Implicit(this.CurrentStepText)) {
-                    this.CurrentStepText.text = Bridge.toString(this.CurrentStep);
-                }
-                if (UnityEngine.Object.op_Implicit(this.MaxStepText)) {
-                    this.MaxStepText.text = Bridge.toString(this.MaxStep);
-                }
-                if (UnityEngine.Object.op_Implicit(this.Slider)) {
-                    this.Slider.value = this.FillSliderByProgress ? (this.MaxStep > 0 ? this.CurrentStep / this.MaxStep : 0.0) : 1.0;
-                }
-            },
-            /*CrushGameController.UpdateProgressUI end.*/
-
-            /*CrushGameController.TimeUp start.*/
-            TimeUp: function () {
-if ( TRACE ) { TRACE( "CrushGameController#TimeUp", this ); }
-
-                if (this.Ended) {
-                    return;
-                }
-                this.StartCoroutine$1(this.EndRoutine(false));
-            },
-            /*CrushGameController.TimeUp end.*/
-
-            /*CrushGameController.EndRoutine start.*/
-            EndRoutine: function (win) {
-if ( TRACE ) { TRACE( "CrushGameController#EndRoutine", this ); }
+            /*LevelGameBase.ShowEndFrame start.*/
+            ShowEndFrame: function (frame, win) {
+if ( TRACE ) { TRACE( "LevelGameBase#ShowEndFrame", this ); }
 
                 var $step = 0,
                     $jumpFromFinally,
                     $returnValue,
-                    frame,
                     comic,
                     back,
                     blocks,
@@ -881,7 +517,7 @@ if ( TRACE ) { TRACE( "CrushGameController#EndRoutine", this ); }
                         for (;;) {
                             switch ($step) {
                                 case 0: {
-                                    if (this.Ended) {
+                                    if (!UnityEngine.Object.op_Implicit(frame)) {
                                             $step = 1;
                                             continue;
                                         } 
@@ -892,84 +528,6 @@ if ( TRACE ) { TRACE( "CrushGameController#EndRoutine", this ); }
                                     return false;
                                 }
                                 case 2: {
-                                    this.Ended = true;
-                                        this.HideHand();
-                                        if (this.dragging != null) {
-                                            this.ReturnItem(this.dragging);
-                                            this.dragging = null;
-                                        }
-                                        if (!Bridge.staticEquals(this.OnGameEnd, null)) {
-                                            this.OnGameEnd();
-                                        }
-                                        if (win) {
-                                            $step = 3;
-                                            continue;
-                                        } else  {
-                                            $step = 8;
-                                            continue;
-                                        }
-                                }
-                                case 3: {
-                                    // chờ anim nhân vật của bước cuối chạy hết rồi mới sang màn truyện
-                                    $step = 4;
-                                    continue;
-                                }
-                                case 4: {
-                                    if ( UnityEngine.Time.time < this.animEndTime ) {
-                                            $step = 5;
-                                            continue;
-                                        } 
-                                        $step = 7;
-                                        continue;
-                                }
-                                case 5: {
-                                    $enumerator.current = null;
-                                        $step = 6;
-                                        return true;
-                                }
-                                case 6: {
-                                    
-                                        $step = 4;
-                                        continue;
-                                }
-                                case 7: {
-                                    $step = 12;
-                                    continue;
-                                }
-                                case 8: {
-                                    if (this.FailDelay > 0) {
-                                            $step = 9;
-                                            continue;
-                                        } 
-                                        $step = 11;
-                                        continue;
-                                }
-                                case 9: {
-                                    $enumerator.current = new UnityEngine.WaitForSeconds(this.FailDelay);
-                                        $step = 10;
-                                        return true;
-                                }
-                                case 10: {
-                                    $step = 11;
-                                    continue;
-                                }
-                                case 11: {
-                                    $step = 12;
-                                    continue;
-                                }
-                                case 12: {
-                                    frame = win ? this.WinFrame : this.FailFrame;
-                                        if (!UnityEngine.Object.op_Implicit(frame)) {
-                                            $step = 13;
-                                            continue;
-                                        } 
-                                        $step = 14;
-                                        continue;
-                                }
-                                case 13: {
-                                    return false;
-                                }
-                                case 14: {
                                     frame.transform.SetAsLastSibling();
                                         comic = win ? frame.transform.Find("Comic") : null;
                                         back = UnityEngine.Object.op_Implicit(comic) ? comic.Find("Back") : null;
@@ -979,63 +537,63 @@ if ( TRACE ) { TRACE( "CrushGameController#EndRoutine", this ); }
                                         blocks = UnityEngine.Object.op_Implicit(comic) ? this.PrepareComic(comic) : null; // ẩn các khung trước khi frame hiện
                                         frame.SetActive(true);
                                         if (win) {
-                                            $step = 15;
+                                            $step = 3;
                                             continue;
                                         } 
-                                        $step = 24;
+                                        $step = 12;
                                         continue;
                                 }
-                                case 15: {
+                                case 3: {
                                     if (blocks != null && blocks.Count > 0) {
-                                            $step = 16;
+                                            $step = 4;
                                             continue;
                                         } else  {
-                                            $step = 18;
+                                            $step = 6;
                                             continue;
                                         }
                                 }
-                                case 16: {
+                                case 4: {
                                     $enumerator.current = this.PlayComic(blocks);
-                                        $step = 17;
+                                        $step = 5;
                                         return true;
                                 }
-                                case 17: {
-                                    $step = 20;
+                                case 5: {
+                                    $step = 8;
                                     continue;
                                 }
-                                case 18: {
+                                case 6: {
                                     $enumerator.current = new UnityEngine.WaitForSeconds(4.0);
-                                        $step = 19;
+                                        $step = 7;
                                         return true;
                                 }
-                                case 19: {
-                                    $step = 20;
+                                case 7: {
+                                    $step = 8;
                                     continue;
                                 }
-                                case 20: {
+                                case 8: {
                                     popup = frame.transform.Find("VictoryOverlay");
                                         if (UnityEngine.Object.op_Implicit(popup)) {
-                                            $step = 21;
+                                            $step = 9;
                                             continue;
                                         } 
-                                        $step = 23;
+                                        $step = 11;
                                         continue;
                                 }
-                                case 21: {
+                                case 9: {
                                     $enumerator.current = new UnityEngine.WaitForSeconds(this.ComicEndDelay);
-                                        $step = 22;
+                                        $step = 10;
                                         return true;
                                 }
-                                case 22: {
+                                case 10: {
                                     popup.gameObject.SetActive(true);
-                                    $step = 23;
+                                    $step = 11;
                                     continue;
                                 }
-                                case 23: {
-                                    $step = 24;
+                                case 11: {
+                                    $step = 12;
                                     continue;
                                 }
-                                case 24: {
+                                case 12: {
 
                                 }
                                 default: {
@@ -1050,20 +608,20 @@ if ( TRACE ) { TRACE( "CrushGameController#EndRoutine", this ); }
                 }));
                 return $enumerator;
             },
-            /*CrushGameController.EndRoutine end.*/
+            /*LevelGameBase.ShowEndFrame end.*/
 
-            /*CrushGameController.PrepareComic start.*/
+            /*LevelGameBase.PrepareComic start.*/
             PrepareComic: function (comic) {
-if ( TRACE ) { TRACE( "CrushGameController#PrepareComic", this ); }
+if ( TRACE ) { TRACE( "LevelGameBase#PrepareComic", this ); }
 
                 var $t;
-                var blocks = new (System.Collections.Generic.List$1(CrushGameController.ComicBlock)).ctor();
+                var blocks = new (System.Collections.Generic.List$1(LevelGameBase.ComicBlock)).ctor();
                 for (var i = 0; i < comic.childCount; i = (i + 1) | 0) {
                     var t = comic.GetChild(i);
                     if (!System.String.startsWith(t.name, "Block_")) {
                         continue;
                     }
-                    var b = ($t = new CrushGameController.ComicBlock(), $t.Go = t.gameObject, $t);
+                    var b = ($t = new LevelGameBase.ComicBlock(), $t.Go = t.gameObject, $t);
                     for (var c = 0; c < t.childCount; c = (c + 1) | 0) {
                         var e = t.GetChild(c);
                         if (System.String.startsWith(e.name, "Background")) {
@@ -1071,7 +629,7 @@ if ( TRACE ) { TRACE( "CrushGameController#PrepareComic", this ); }
                             if (UnityEngine.Object.op_Implicit(b.Background)) {
                                 DG.Tweening.ShortcutExtensions.DOKill(b.Background);
                                 b.BgAlpha = b.Background.color.a > 0.0 ? b.Background.color.a : 1.0;
-                                CrushGameController.SetAlpha(b.Background, 0.0);
+                                LevelGameBase.SetAlpha(b.Background, 0.0);
                             }
                         } else if (System.String.startsWith(e.name, "Chat_")) {
                             DG.Tweening.ShortcutExtensions.DOKill(e);
@@ -1085,11 +643,11 @@ if ( TRACE ) { TRACE( "CrushGameController#PrepareComic", this ); }
                 }
                 return blocks;
             },
-            /*CrushGameController.PrepareComic end.*/
+            /*LevelGameBase.PrepareComic end.*/
 
-            /*CrushGameController.PlayComic start.*/
+            /*LevelGameBase.PlayComic start.*/
             PlayComic: function (blocks) {
-if ( TRACE ) { TRACE( "CrushGameController#PlayComic", this ); }
+if ( TRACE ) { TRACE( "LevelGameBase#PlayComic", this ); }
 
                 var $step = 0,
                     $jumpFromFinally,
@@ -1159,11 +717,11 @@ if ( TRACE ) { TRACE( "CrushGameController#PlayComic", this ); }
                 }));
                 return $enumerator;
             },
-            /*CrushGameController.PlayComic end.*/
+            /*LevelGameBase.PlayComic end.*/
 
-            /*CrushGameController.PopChat start.*/
+            /*LevelGameBase.PopChat start.*/
             PopChat: function (chat, scale, delay) {
-if ( TRACE ) { TRACE( "CrushGameController#PopChat", this ); }
+if ( TRACE ) { TRACE( "LevelGameBase#PopChat", this ); }
 
                 var $step = 0,
                     $jumpFromFinally,
@@ -1209,376 +767,12 @@ if ( TRACE ) { TRACE( "CrushGameController#PopChat", this ); }
                 }));
                 return $enumerator;
             },
-            /*CrushGameController.PopChat end.*/
-
-            /*CrushGameController.ShowTutorial start.*/
-            ShowTutorial: function () {
-if ( TRACE ) { TRACE( "CrushGameController#ShowTutorial", this ); }
-
-                var item = (this.TutorialItemIndex >= 0 && this.TutorialItemIndex < this.Items.Count) ? this.Items.getItem(this.TutorialItemIndex) : null;
-                if (item == null || !item.Available) {
-                    item = this.FirstAvailable();
-                }
-                if (item == null) {
-                    return;
-                }
-                this.PlayHandOn(item);
-                this.handMode = CrushGameController.HandMode.Tutorial;
-            },
-            /*CrushGameController.ShowTutorial end.*/
-
-            /*CrushGameController.OnHintClick start.*/
-            OnHintClick: function () {
-if ( TRACE ) { TRACE( "CrushGameController#OnHintClick", this ); }
-
-                if (this.Ended) {
-                    return;
-                }
-                if (this.HintCount <= 0) {
-                    this.ClickCTA();
-                    return;
-                }
-                var item = this.FirstAvailable();
-                if (item == null) {
-                    return;
-                }
-                this.HintCount = (this.HintCount - 1) | 0;
-                this.UpdateHintUI();
-                this.PlayHandOn(item);
-                this.handMode = CrushGameController.HandMode.Guide;
-                this.guideItem = item;
-            },
-            /*CrushGameController.OnHintClick end.*/
-
-            /*CrushGameController.UpdateHintUI start.*/
-            UpdateHintUI: function () {
-if ( TRACE ) { TRACE( "CrushGameController#UpdateHintUI", this ); }
-
-                if (UnityEngine.Object.op_Implicit(this.HintCountText)) {
-                    this.HintCountText.text = Bridge.toString(UnityEngine.Mathf.Max(0, this.HintCount));
-                }
-            },
-            /*CrushGameController.UpdateHintUI end.*/
-
-            /*CrushGameController.FirstAvailable start.*/
-            FirstAvailable: function () {
-if ( TRACE ) { TRACE( "CrushGameController#FirstAvailable", this ); }
-
-                for (var i = 0; i < this.Items.Count; i = (i + 1) | 0) {
-                    if (this.Items.getItem(i).Available) {
-                        return this.Items.getItem(i);
-                    }
-                }
-                return null;
-            },
-            /*CrushGameController.FirstAvailable end.*/
-
-            /*CrushGameController.PlayHandOn start.*/
-            PlayHandOn: function (item) {
-if ( TRACE ) { TRACE( "CrushGameController#PlayHandOn", this ); }
-
-                if (!UnityEngine.Object.op_Implicit(this.Hand)) {
-                    return;
-                }
-                this.KillHand();
-                this.Hand.gameObject.SetActive(true);
-                this.Hand.localScale = new pc.Vec3( 1, 1, 1 );
-                var from = item.Drag.position.$clone();
-                if (item.IsTap || !UnityEngine.Object.op_Implicit(item.Target)) {
-                    this.Hand.position = from.$clone();
-                    this.handSeq = DG.Tweening.TweenSettingsExtensions.SetLoops$1(DG.Tweening.Sequence, DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.DOTween.Sequence(), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 0.8, 0.35)), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 1.0, 0.35)), -1, DG.Tweening.LoopType.Restart);
-                    return;
-                }
-                var to = item.Target.position.$clone();
-                this.handSeq = DG.Tweening.TweenSettingsExtensions.SetLoops$1(DG.Tweening.Sequence, DG.Tweening.TweenSettingsExtensions.AppendInterval(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.AppendCallback(DG.Tweening.DOTween.Sequence(), Bridge.fn.bind(this, function () {
-                    this.Hand.position = from.$clone();
-                    this.Hand.localScale = new pc.Vec3( 1, 1, 1 );
-                })), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 0.8, 0.3)), DG.Tweening.TweenSettingsExtensions.SetEase$2(DG.Tweening.Core.TweenerCore$3(UnityEngine.Vector3,UnityEngine.Vector3,DG.Tweening.Plugins.Options.VectorOptions), DG.Tweening.ShortcutExtensions.DOMove(this.Hand, to.$clone(), 1.0), DG.Tweening.Ease.InOutSine)), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 1.0, 0.2)), 0.4), -1, DG.Tweening.LoopType.Restart);
-            },
-            /*CrushGameController.PlayHandOn end.*/
-
-            /*CrushGameController.KillHand start.*/
-            KillHand: function () {
-if ( TRACE ) { TRACE( "CrushGameController#KillHand", this ); }
-
-                if (this.handSeq != null) {
-                    DG.Tweening.TweenExtensions.Kill(this.handSeq);
-                }
-                this.handSeq = null;
-                if (UnityEngine.Object.op_Implicit(this.Hand)) {
-                    DG.Tweening.ShortcutExtensions.DOKill(this.Hand);
-                }
-            },
-            /*CrushGameController.KillHand end.*/
-
-            /*CrushGameController.HideHand start.*/
-            HideHand: function () {
-if ( TRACE ) { TRACE( "CrushGameController#HideHand", this ); }
-
-                this.KillHand();
-                if (UnityEngine.Object.op_Implicit(this.Hand)) {
-                    this.Hand.gameObject.SetActive(false);
-                }
-                this.handMode = CrushGameController.HandMode.None;
-                this.guideItem = null;
-            },
-            /*CrushGameController.HideHand end.*/
-
-            /*CrushGameController.ClickCTA start.*/
-            ClickCTA: function () {
-if ( TRACE ) { TRACE( "CrushGameController#ClickCTA", this ); }
-
-                Luna.Unity.Playable.InstallFullGame();
-            },
-            /*CrushGameController.ClickCTA end.*/
-
-            /*CrushGameController.ExtendAnimEnd start.*/
-            ExtendAnimEnd: function (t) {
-if ( TRACE ) { TRACE( "CrushGameController#ExtendAnimEnd", this ); }
-
-                if (t > this.animEndTime) {
-                    this.animEndTime = t;
-                }
-            },
-            /*CrushGameController.ExtendAnimEnd end.*/
-
-            /*CrushGameController.SetAnim start.*/
-            SetAnim: function (sg, anim, loop) {
-if ( TRACE ) { TRACE( "CrushGameController#SetAnim", this ); }
-
-                this.StopAnimRoutine(sg);
-                sg.AnimationState.SetAnimation$1(0, anim, loop);
-            },
-            /*CrushGameController.SetAnim end.*/
-
-            /*CrushGameController.PlayTimed start.*/
-            PlayTimed: function (sg, delay, anim, duration, next) {
-if ( TRACE ) { TRACE( "CrushGameController#PlayTimed", this ); }
-
-                this.StopAnimRoutine(sg);
-                this.animRoutines.setItem(sg, this.StartCoroutine$1(this.TimedAnim(sg, delay, anim, duration, next)));
-            },
-            /*CrushGameController.PlayTimed end.*/
-
-            /*CrushGameController.TimedAnim start.*/
-            TimedAnim: function (sg, delay, anim, duration, next) {
-if ( TRACE ) { TRACE( "CrushGameController#TimedAnim", this ); }
-
-                var $step = 0,
-                    $jumpFromFinally,
-                    $returnValue,
-                    $async_e;
-
-                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
-                    try {
-                        for (;;) {
-                            switch ($step) {
-                                case 0: {
-                                    if (delay > 0) {
-                                            $step = 1;
-                                            continue;
-                                        } 
-                                        $step = 3;
-                                        continue;
-                                }
-                                case 1: {
-                                    $enumerator.current = new UnityEngine.WaitForSeconds(delay);
-                                        $step = 2;
-                                        return true;
-                                }
-                                case 2: {
-                                    $step = 3;
-                                    continue;
-                                }
-                                case 3: {
-                                    sg.AnimationState.SetAnimation$1(0, anim, true);
-                                        if (System.String.isNullOrEmpty(next)) {
-                                            $step = 4;
-                                            continue;
-                                        } 
-                                        $step = 5;
-                                        continue;
-                                }
-                                case 4: {
-                                    return false;
-                                }
-                                case 5: {
-                                    $enumerator.current = new UnityEngine.WaitForSeconds(duration);
-                                        $step = 6;
-                                        return true;
-                                }
-                                case 6: {
-                                    sg.AnimationState.SetAnimation$1(0, next, true);
-
-                                }
-                                default: {
-                                    return false;
-                                }
-                            }
-                        }
-                    } catch($async_e1) {
-                        $async_e = System.Exception.create($async_e1);
-                        throw $async_e;
-                    }
-                }));
-                return $enumerator;
-            },
-            /*CrushGameController.TimedAnim end.*/
-
-            /*CrushGameController.StopAnimRoutine start.*/
-            StopAnimRoutine: function (sg) {
-if ( TRACE ) { TRACE( "CrushGameController#StopAnimRoutine", this ); }
-
-                var c = { };
-                if (this.animRoutines.tryGetValue(sg, c) && c.v != null) {
-                    this.StopCoroutine$2(c.v);
-                }
-                this.animRoutines.remove(sg);
-            },
-            /*CrushGameController.StopAnimRoutine end.*/
-
-            /*CrushGameController.HideSlot start.*/
-            HideSlot: function (sg, slotName) {
-if ( TRACE ) { TRACE( "CrushGameController#HideSlot", this ); }
-
-                if (!this.hiddenSlots.containsKey(sg)) {
-                    sg.addUpdateComplete(Bridge.fn.cacheBind(this, this.ApplyHiddenSlot));
-                }
-                this.hiddenSlots.setItem(sg, slotName);
-                this.ApplyHiddenSlot(sg);
-            },
-            /*CrushGameController.HideSlot end.*/
-
-            /*CrushGameController.ShowSlot start.*/
-            ShowSlot: function (sg) {
-if ( TRACE ) { TRACE( "CrushGameController#ShowSlot", this ); }
-
-                var slotName = { };
-                if (!this.hiddenSlots.tryGetValue(sg, slotName)) {
-                    return;
-                }
-                this.hiddenSlots.remove(sg);
-                sg.removeUpdateComplete(Bridge.fn.cacheBind(this, this.ApplyHiddenSlot));
-                var slot = sg.Skeleton.FindSlot(slotName.v);
-                if (slot != null) {
-                    slot.SetToSetupPose();
-                }
-            },
-            /*CrushGameController.ShowSlot end.*/
-
-            /*CrushGameController.ApplyHiddenSlot start.*/
-            ApplyHiddenSlot: function (anim) {
-if ( TRACE ) { TRACE( "CrushGameController#ApplyHiddenSlot", this ); }
-
-                var sg = Bridge.as(anim, Spine.Unity.SkeletonGraphic);
-                var slotName = { };
-                if (UnityEngine.MonoBehaviour.op_Equality(sg, null) || !this.hiddenSlots.tryGetValue(sg, slotName)) {
-                    return;
-                }
-                var slot = sg.Skeleton.FindSlot(slotName.v);
-                if (slot != null) {
-                    slot.Attachment = null;
-                }
-            },
-            /*CrushGameController.ApplyHiddenSlot end.*/
-
-            /*CrushGameController.PlaySfx start.*/
-            PlaySfx: function (list) {
-if ( TRACE ) { TRACE( "CrushGameController#PlaySfx", this ); }
-
-                var $t;
-                $t = Bridge.getEnumerator(list);
-                try {
-                    while ($t.moveNext()) {
-                        var s = $t.Current;
-                        if (!UnityEngine.Object.op_Implicit(s.Clip)) {
-                            continue;
-                        }
-                        if (s.Delay <= 0) {
-                            this.PlayClip(s.Clip);
-                        } else {
-                            this.StartCoroutine$1(this.PlayDelayed(s.Clip, s.Delay));
-                        }
-                    }
-                } finally {
-                    if (Bridge.is($t, System.IDisposable)) {
-                        $t.System$IDisposable$Dispose();
-                    }
-                }
-            },
-            /*CrushGameController.PlaySfx end.*/
-
-            /*CrushGameController.PlayDelayed start.*/
-            PlayDelayed: function (clip, delay) {
-if ( TRACE ) { TRACE( "CrushGameController#PlayDelayed", this ); }
-
-                var $step = 0,
-                    $jumpFromFinally,
-                    $returnValue,
-                    $async_e;
-
-                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
-                    try {
-                        for (;;) {
-                            switch ($step) {
-                                case 0: {
-                                    $enumerator.current = new UnityEngine.WaitForSeconds(delay);
-                                        $step = 1;
-                                        return true;
-                                }
-                                case 1: {
-                                    this.PlayClip(clip);
-
-                                }
-                                default: {
-                                    return false;
-                                }
-                            }
-                        }
-                    } catch($async_e1) {
-                        $async_e = System.Exception.create($async_e1);
-                        throw $async_e;
-                    }
-                }));
-                return $enumerator;
-            },
-            /*CrushGameController.PlayDelayed end.*/
-
-            /*CrushGameController.PlayClip start.*/
-            PlayClip: function (clip) {
-if ( TRACE ) { TRACE( "CrushGameController#PlayClip", this ); }
-
-                if (UnityEngine.Object.op_Implicit(AudioController.Ins) && UnityEngine.Object.op_Implicit(clip)) {
-                    AudioController.Ins.PlaySFX(clip);
-                }
-            },
-            /*CrushGameController.PlayClip end.*/
+            /*LevelGameBase.PopChat end.*/
 
 
         }
     });
-    /*CrushGameController end.*/
-
-    /*CrushGameController+ComicBlock start.*/
-    Bridge.define("CrushGameController.ComicBlock", {
-        $kind: 1002,
-        fields: {
-            Go: null,
-            Background: null,
-            BgAlpha: 0,
-            Chats: null,
-            ChatScales: null
-        },
-        ctors: {
-            init: function () {
-if ( TRACE ) { TRACE( "CrushGameController.ComicBlock#init", this ); }
-
-                this.Chats = new (System.Collections.Generic.List$1(UnityEngine.Transform)).ctor();
-                this.ChatScales = new (System.Collections.Generic.List$1(UnityEngine.Vector3)).ctor();
-            }
-        }
-    });
-    /*CrushGameController+ComicBlock end.*/
+    /*LevelGameBase end.*/
 
     /*CrushGameController+HandMode start.*/
     Bridge.define("CrushGameController.HandMode", {
@@ -5089,6 +4283,93 @@ if ( TRACE ) { TRACE( "DG.Tweening.DOTweenProShortcuts#DOSpiral", this ); }
     });
     /*DG.Tweening.DOTweenProShortcuts end.*/
 
+    /*FocusAnim start.*/
+    Bridge.define("FocusAnim", {
+        fields: {
+            Skeleton: null,
+            Anim: null,
+            Time: 0,
+            Next: null
+        }
+    });
+    /*FocusAnim end.*/
+
+    /*FocusGameController+HandMode start.*/
+    Bridge.define("FocusGameController.HandMode", {
+        $kind: 1006,
+        statics: {
+            fields: {
+                None: 0,
+                Tutorial: 1,
+                Guide: 2
+            }
+        }
+    });
+    /*FocusGameController+HandMode end.*/
+
+    /*FocusSfx start.*/
+    Bridge.define("FocusSfx", {
+        fields: {
+            Clip: null,
+            Delay: 0
+        }
+    });
+    /*FocusSfx end.*/
+
+    /*FocusSkin start.*/
+    Bridge.define("FocusSkin", {
+        fields: {
+            Skeleton: null,
+            Skin: null
+        }
+    });
+    /*FocusSkin end.*/
+
+    /*FocusStep start.*/
+    Bridge.define("FocusStep", {
+        fields: {
+            Name: null,
+            IsTap: false,
+            Drag: null,
+            Target: null,
+            DragImage: null,
+            PickupSkeleton: null,
+            PickupSkin: null,
+            ReturnSkin: null,
+            EnableOnDone: null,
+            DisableOnDone: null,
+            SkinsOnDone: null,
+            AnimsOnDone: null,
+            DoneSfx: null,
+            Done: false,
+            StartPos: null,
+            StartParent: null,
+            StartSibling: 0
+        },
+        props: {
+            Available: {
+                get: function () {
+if ( TRACE ) { TRACE( "FocusStep#Available#get", this ); }
+
+                    return !this.Done && UnityEngine.Object.op_Implicit(this.Drag) && this.Drag.gameObject.activeInHierarchy;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "FocusStep#init", this ); }
+
+                this.StartPos = new UnityEngine.Vector3();
+                this.EnableOnDone = new (System.Collections.Generic.List$1(UnityEngine.GameObject)).ctor();
+                this.DisableOnDone = new (System.Collections.Generic.List$1(UnityEngine.GameObject)).ctor();
+                this.SkinsOnDone = new (System.Collections.Generic.List$1(FocusSkin)).ctor();
+                this.AnimsOnDone = new (System.Collections.Generic.List$1(FocusAnim)).ctor();
+                this.DoneSfx = new (System.Collections.Generic.List$1(FocusSfx)).ctor();
+            }
+        }
+    });
+    /*FocusStep end.*/
+
     /*GameController start.*/
     Bridge.define("GameController", {
         inherits: [UnityEngine.MonoBehaviour],
@@ -5888,6 +5169,27 @@ if ( TRACE ) { TRACE( "LayoutController#Fit", this ); }
     });
     /*LayoutController end.*/
 
+    /*LevelGameBase+ComicBlock start.*/
+    Bridge.define("LevelGameBase.ComicBlock", {
+        $kind: 1002,
+        fields: {
+            Go: null,
+            Background: null,
+            BgAlpha: 0,
+            Chats: null,
+            ChatScales: null
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "LevelGameBase.ComicBlock#init", this ); }
+
+                this.Chats = new (System.Collections.Generic.List$1(UnityEngine.Transform)).ctor();
+                this.ChatScales = new (System.Collections.Generic.List$1(UnityEngine.Vector3)).ctor();
+            }
+        }
+    });
+    /*LevelGameBase+ComicBlock end.*/
+
     /*LockController start.*/
     Bridge.define("LockController", {
         inherits: [UnityEngine.MonoBehaviour],
@@ -6207,8 +5509,8 @@ if ( TRACE ) { TRACE( "LunaController#Awake", this ); }
             Start: function () {
 if ( TRACE ) { TRACE( "LunaController#Start", this ); }
 
-                CrushGameController.Ins.addOnStepDone(Bridge.fn.cacheBind(this, this.UpdateCount));
-                CrushGameController.Ins.addOnGameEnd(Bridge.fn.cacheBind(this, this.OnGameEnd));
+                LevelGameBase.Current.addOnStepDone(Bridge.fn.cacheBind(this, this.UpdateCount));
+                LevelGameBase.Current.addOnGameEnd(Bridge.fn.cacheBind(this, this.OnGameEnd));
                 this.timer = this.StartCoroutine$1(this.EndGame());
             },
             /*LunaController.Start end.*/
@@ -6262,7 +5564,7 @@ if ( TRACE ) { TRACE( "LunaController#EndGame", this ); }
                                     this.time.text = "0";
                                         this.timer = null;
                                         this.ShowEndCard();
-                                        CrushGameController.Ins.TimeUp();
+                                        LevelGameBase.Current.TimeUp();
 
                                 }
                                 default: {
@@ -31306,6 +30608,1615 @@ if ( TRACE ) { TRACE( "Sub#$clone", this ); }
     });
     /*Sub end.*/
 
+    /*CrushGameController start.*/
+    Bridge.define("CrushGameController", {
+        inherits: [LevelGameBase],
+        statics: {
+            fields: {
+                Ins: null
+            },
+            methods: {
+                /*CrushGameController.AnimDuration:static start.*/
+                AnimDuration: function (sg, anim) {
+if ( TRACE ) { TRACE( "CrushGameController#AnimDuration", this ); }
+
+                    if (UnityEngine.MonoBehaviour.op_Equality(sg, null) || sg.Skeleton == null) {
+                        return 0.0;
+                    }
+                    var a = sg.Skeleton.Data.FindAnimation(anim);
+                    return a != null ? a.Duration : 0.0;
+                },
+                /*CrushGameController.AnimDuration:static end.*/
+
+
+            }
+        },
+        fields: {
+            LevelRoot: null,
+            DragLayer: null,
+            Items: null,
+            ReactLockTime: 0,
+            ReturnTime: 0,
+            Minjun: null,
+            Lee: null,
+            SleepyBoy: null,
+            CurrentStepText: null,
+            MaxStepText: null,
+            Slider: null,
+            FillSliderByProgress: false,
+            WinFrame: null,
+            FailFrame: null,
+            FailDelay: 0,
+            HintButton: null,
+            HintCountText: null,
+            HintCount: 0,
+            Hand: null,
+            TutorialItemIndex: 0,
+            DefaultPickupSfx: null,
+            CurrentStep: 0,
+            Ended: false,
+            handMode: 0,
+            guideItem: null,
+            handSeq: null,
+            dragging: null,
+            dragOffset: null,
+            lockUntil: 0,
+            animRoutines: null,
+            hiddenSlots: null,
+            rayResults: null,
+            pointerData: null,
+            animEndTime: 0
+        },
+        props: {
+            MaxStep: {
+                get: function () {
+if ( TRACE ) { TRACE( "CrushGameController#MaxStep#get", this ); }
+
+                    return this.Items.Count;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "CrushGameController#init", this ); }
+
+                this.dragOffset = new UnityEngine.Vector3();
+                this.Items = new (System.Collections.Generic.List$1(CrushItem)).ctor();
+                this.ReactLockTime = 0.8;
+                this.ReturnTime = 0.25;
+                this.FillSliderByProgress = true;
+                this.FailDelay = 1.0;
+                this.HintCount = 1;
+                this.TutorialItemIndex = 0;
+                this.handMode = CrushGameController.HandMode.None;
+                this.animRoutines = new (System.Collections.Generic.Dictionary$2(Spine.Unity.SkeletonGraphic,UnityEngine.Coroutine)).ctor();
+                this.hiddenSlots = new (System.Collections.Generic.Dictionary$2(Spine.Unity.SkeletonGraphic,System.String)).ctor();
+                this.rayResults = new (System.Collections.Generic.List$1(UnityEngine.EventSystems.RaycastResult)).ctor();
+            }
+        },
+        methods: {
+            /*CrushGameController.Awake start.*/
+            Awake: function () {
+if ( TRACE ) { TRACE( "CrushGameController#Awake", this ); }
+
+                var $t;
+                LevelGameBase.prototype.Awake.call(this);
+                CrushGameController.Ins = this;
+                $t = Bridge.getEnumerator(this.Items);
+                try {
+                    while ($t.moveNext()) {
+                        var item = $t.Current;
+                        if (UnityEngine.Object.op_Implicit(item.DragImage)) {
+                            item.DragImage.SetActive(false);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                if (UnityEngine.Object.op_Implicit(this.HintButton)) {
+                    this.HintButton.onClick.AddListener(Bridge.fn.cacheBind(this, this.OnHintClick));
+                }
+                if (UnityEngine.Object.op_Implicit(this.WinFrame)) {
+                    this.WinFrame.SetActive(false);
+                }
+                if (UnityEngine.Object.op_Implicit(this.FailFrame)) {
+                    this.FailFrame.SetActive(false);
+                }
+                if (UnityEngine.Object.op_Implicit(this.Hand)) {
+                    this.Hand.gameObject.SetActive(false);
+                }
+                this.UpdateProgressUI();
+                this.UpdateHintUI();
+            },
+            /*CrushGameController.Awake end.*/
+
+            /*CrushGameController.Start start.*/
+            Start: function () {
+if ( TRACE ) { TRACE( "CrushGameController#Start", this ); }
+
+                if (UnityEngine.Object.op_Implicit(AudioController.Ins)) {
+                    AudioController.Ins.PlayMusic();
+                }
+                this.ShowTutorial();
+            },
+            /*CrushGameController.Start end.*/
+
+            /*CrushGameController.OnDestroy start.*/
+            OnDestroy: function () {
+if ( TRACE ) { TRACE( "CrushGameController#OnDestroy", this ); }
+
+                LevelGameBase.prototype.OnDestroy.call(this);
+                if (this.handSeq != null) {
+                    DG.Tweening.TweenExtensions.Kill(this.handSeq);
+                }
+                if (UnityEngine.MonoBehaviour.op_Equality(CrushGameController.Ins, this)) {
+                    CrushGameController.Ins = null;
+                }
+            },
+            /*CrushGameController.OnDestroy end.*/
+
+            /*CrushGameController.Update start.*/
+            Update: function () {
+if ( TRACE ) { TRACE( "CrushGameController#Update", this ); }
+
+                if (this.Ended) {
+                    return;
+                }
+
+                if (UnityEngine.Input.GetMouseButtonDown(0)) {
+                    this.PointerDown();
+                }
+                if (this.dragging != null) {
+                    this.MoveDrag();
+                    if (UnityEngine.Input.GetMouseButtonUp(0)) {
+                        this.PointerUp();
+                    }
+                }
+            },
+            /*CrushGameController.Update end.*/
+
+            /*CrushGameController.PointerDown start.*/
+            PointerDown: function () {
+if ( TRACE ) { TRACE( "CrushGameController#PointerDown", this ); }
+
+                if (this.handMode === CrushGameController.HandMode.Tutorial) {
+                    this.HideHand();
+                }
+                if (UnityEngine.Time.time < this.lockUntil) {
+                    return;
+                }
+
+                var item = this.RaycastItem(UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition));
+                if (item == null) {
+                    return;
+                }
+                if (item.IsTap) {
+                    this.CompleteItem(item);
+                    return;
+                }
+                this.BeginDrag(item);
+            },
+            /*CrushGameController.PointerDown end.*/
+
+            /*CrushGameController.RaycastItem start.*/
+            RaycastItem: function (screenPos) {
+if ( TRACE ) { TRACE( "CrushGameController#RaycastItem", this ); }
+
+                if (UnityEngine.MonoBehaviour.op_Equality(UnityEngine.EventSystems.EventSystem.current, null)) {
+                    return null;
+                }
+                if (this.pointerData == null) {
+                    this.pointerData = new UnityEngine.EventSystems.PointerEventData(UnityEngine.EventSystems.EventSystem.current);
+                }
+                this.pointerData.position = screenPos.$clone();
+                this.rayResults.clear();
+                UnityEngine.EventSystems.EventSystem.current.RaycastAll(this.pointerData, this.rayResults);
+                for (var r = 0; r < this.rayResults.Count; r = (r + 1) | 0) {
+                    var hit = this.rayResults.getItem(r).$clone().gameObject;
+                    for (var i = 0; i < this.Items.Count; i = (i + 1) | 0) {
+                        var item = this.Items.getItem(i);
+                        if (item.Available && UnityEngine.GameObject.op_Equality(item.Drag.gameObject, hit)) {
+                            return item;
+                        }
+                    }
+                }
+                return null;
+            },
+            /*CrushGameController.RaycastItem end.*/
+
+            /*CrushGameController.BeginDrag start.*/
+            BeginDrag: function (item) {
+if ( TRACE ) { TRACE( "CrushGameController#BeginDrag", this ); }
+
+                this.dragging = item;
+                DG.Tweening.ShortcutExtensions.DOKill(item.Drag);
+                item.StartParent = item.Drag.parent;
+                item.StartSibling = item.Drag.GetSiblingIndex();
+                item.StartPos = item.Drag.position.$clone();
+                item.Drag.SetParent(this.DragLayer, true);
+                item.Drag.SetAsLastSibling();
+                this.dragOffset = item.Drag.position.$clone().sub( UnityEngine.Vector3.FromVector2(UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition)) );
+
+                if (UnityEngine.Object.op_Implicit(item.DragImage)) {
+                    item.DragImage.SetActive(true);
+                }
+                if (UnityEngine.Object.op_Implicit(item.HideWhileDrag)) {
+                    item.HideWhileDrag.SetActive(false);
+                }
+                if (UnityEngine.Object.op_Implicit(item.PickupSkeleton) && !System.String.isNullOrEmpty(item.PickupAnim)) {
+                    this.SetAnim(item.PickupSkeleton, item.PickupAnim, true);
+                }
+                if (UnityEngine.Object.op_Implicit(item.SlotSkeleton) && !System.String.isNullOrEmpty(item.SlotName)) {
+                    this.HideSlot(item.SlotSkeleton, item.SlotName);
+                }
+
+                if (item.PickupSfx.Count > 0) {
+                    this.PlaySfx(item.PickupSfx);
+                } else {
+                    if (UnityEngine.Object.op_Implicit(this.DefaultPickupSfx)) {
+                        this.PlayClip(this.DefaultPickupSfx);
+                    }
+                }
+
+                if (this.handMode === CrushGameController.HandMode.Guide && UnityEngine.Object.op_Implicit(this.Hand)) {
+                    this.Hand.gameObject.SetActive(false);
+                }
+            },
+            /*CrushGameController.BeginDrag end.*/
+
+            /*CrushGameController.MoveDrag start.*/
+            MoveDrag: function () {
+if ( TRACE ) { TRACE( "CrushGameController#MoveDrag", this ); }
+
+                var world = UnityEngine.Vector3.FromVector2(UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition)).add( this.dragOffset );
+                if (UnityEngine.Object.op_Implicit(this.LevelRoot)) {
+                    var local = this.LevelRoot.InverseTransformPoint(world);
+                    var rect = this.LevelRoot.rect.$clone();
+                    local.x = Math.max(rect.xMin, Math.min(local.x, rect.xMax));
+                    local.y = Math.max(rect.yMin, Math.min(local.y, rect.yMax));
+                    world = this.LevelRoot.TransformPoint$1(local);
+                }
+                this.dragging.Drag.position = world.$clone();
+            },
+            /*CrushGameController.MoveDrag end.*/
+
+            /*CrushGameController.PointerUp start.*/
+            PointerUp: function () {
+if ( TRACE ) { TRACE( "CrushGameController#PointerUp", this ); }
+
+                var item = this.dragging;
+                this.dragging = null;
+
+                var screen = UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition.$clone());
+                var hit = UnityEngine.Object.op_Implicit(item.Target) && item.Target.gameObject.activeInHierarchy && UnityEngine.RectTransformUtility.RectangleContainsScreenPoint$1(item.Target, screen, null);
+                if (hit) {
+                    item.Drag.gameObject.SetActive(false);
+                    this.CompleteItem(item);
+                } else {
+                    this.ReturnItem(item);
+                }
+                if (this.handMode === CrushGameController.HandMode.Guide && this.guideItem != null && !this.guideItem.Done && UnityEngine.Object.op_Implicit(this.Hand)) {
+                    this.Hand.gameObject.SetActive(true);
+                }
+            },
+            /*CrushGameController.PointerUp end.*/
+
+            /*CrushGameController.ReturnItem start.*/
+            ReturnItem: function (item) {
+if ( TRACE ) { TRACE( "CrushGameController#ReturnItem", this ); }
+
+                DG.Tweening.TweenSettingsExtensions.OnComplete(DG.Tweening.Core.TweenerCore$3(UnityEngine.Vector3,UnityEngine.Vector3,DG.Tweening.Plugins.Options.VectorOptions), DG.Tweening.ShortcutExtensions.DOMove(item.Drag, item.StartPos.$clone(), this.ReturnTime), Bridge.fn.bind(this, function () {
+                    item.Drag.SetParent(item.StartParent, true);
+                    item.Drag.SetSiblingIndex(item.StartSibling);
+                    if (UnityEngine.Object.op_Implicit(item.DragImage)) {
+                        item.DragImage.SetActive(false);
+                    }
+                    if (UnityEngine.Object.op_Implicit(item.HideWhileDrag)) {
+                        item.HideWhileDrag.SetActive(true);
+                    }
+                    if (UnityEngine.Object.op_Implicit(item.PickupSkeleton) && !System.String.isNullOrEmpty(item.RestoreAnim)) {
+                        this.SetAnim(item.PickupSkeleton, item.RestoreAnim, true);
+                    }
+                    if (UnityEngine.Object.op_Implicit(item.SlotSkeleton) && !System.String.isNullOrEmpty(item.SlotName)) {
+                        this.ShowSlot(item.SlotSkeleton);
+                    }
+                }));
+            },
+            /*CrushGameController.ReturnItem end.*/
+
+            /*CrushGameController.CompleteItem start.*/
+            CompleteItem: function (item) {
+if ( TRACE ) { TRACE( "CrushGameController#CompleteItem", this ); }
+
+                var $t, $t1;
+                if (item.Done) {
+                    return;
+                }
+                item.Done = true;
+                this.lockUntil = UnityEngine.Time.time + this.ReactLockTime;
+                if (item.IsTap && UnityEngine.Object.op_Implicit(item.Drag)) {
+                    item.Drag.gameObject.SetActive(false);
+                }
+
+                $t = Bridge.getEnumerator(item.DisableOnDone);
+                try {
+                    while ($t.moveNext()) {
+                        var go = $t.Current;
+                        if (UnityEngine.Object.op_Implicit(go)) {
+                            go.SetActive(false);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                $t1 = Bridge.getEnumerator(item.EnableOnDone);
+                try {
+                    while ($t1.moveNext()) {
+                        var go1 = $t1.Current;
+                        if (UnityEngine.Object.op_Implicit(go1)) {
+                            go1.SetActive(true);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t1, System.IDisposable)) {
+                        $t1.System$IDisposable$Dispose();
+                    }
+                }
+                this.PlaySfx(item.DoneSfx);
+
+                var now = UnityEngine.Time.time;
+                if (UnityEngine.Object.op_Implicit(this.Minjun) && !System.String.isNullOrEmpty(item.MinjunAnim)) {
+                    this.PlayTimed(this.Minjun, 0.0, item.MinjunAnim, item.MinjunAnimTime, "idle");
+                    this.ExtendAnimEnd(now + item.MinjunAnimTime);
+                }
+                if (UnityEngine.Object.op_Implicit(this.Lee) && item.LeeLaugh) {
+                    this.PlayTimed(this.Lee, 0.4, "action1", 1.6, "idle");
+                    this.ExtendAnimEnd(now + 2.0);
+                }
+                if (UnityEngine.Object.op_Implicit(this.Lee) && !System.String.isNullOrEmpty(item.LeeFinalAnim)) {
+                    this.PlayTimed(this.Lee, 0.0, item.LeeFinalAnim, 0.0, null);
+                    this.ExtendAnimEnd(now + CrushGameController.AnimDuration(this.Lee, item.LeeFinalAnim));
+                }
+                if (UnityEngine.Object.op_Implicit(this.SleepyBoy) && item.BoyWake) {
+                    this.StopAnimRoutine(this.SleepyBoy);
+                    this.SleepyBoy.AnimationState.SetAnimation$1(0, "action", false);
+                    this.SleepyBoy.AnimationState.AddAnimation$1(0, "win", false, 0.0);
+                    this.SleepyBoy.AnimationState.AddAnimation$1(0, "idle", true, 0.0);
+                    this.ExtendAnimEnd(now + CrushGameController.AnimDuration(this.SleepyBoy, "action") + CrushGameController.AnimDuration(this.SleepyBoy, "win"));
+                }
+
+                if (Bridge.referenceEquals(this.guideItem, item)) {
+                    this.HideHand();
+                }
+
+                this.CurrentStep = (this.CurrentStep + 1) | 0;
+                this.UpdateProgressUI();
+                this.RaiseStepDone();
+                if (this.CurrentStep >= this.MaxStep) {
+                    this.StartCoroutine$1(this.EndRoutine(true));
+                }
+            },
+            /*CrushGameController.CompleteItem end.*/
+
+            /*CrushGameController.UpdateProgressUI start.*/
+            UpdateProgressUI: function () {
+if ( TRACE ) { TRACE( "CrushGameController#UpdateProgressUI", this ); }
+
+                if (UnityEngine.Object.op_Implicit(this.CurrentStepText)) {
+                    this.CurrentStepText.text = Bridge.toString(this.CurrentStep);
+                }
+                if (UnityEngine.Object.op_Implicit(this.MaxStepText)) {
+                    this.MaxStepText.text = Bridge.toString(this.MaxStep);
+                }
+                if (UnityEngine.Object.op_Implicit(this.Slider)) {
+                    this.Slider.value = this.FillSliderByProgress ? (this.MaxStep > 0 ? this.CurrentStep / this.MaxStep : 0.0) : 1.0;
+                }
+            },
+            /*CrushGameController.UpdateProgressUI end.*/
+
+            /*CrushGameController.TimeUp start.*/
+            TimeUp: function () {
+if ( TRACE ) { TRACE( "CrushGameController#TimeUp", this ); }
+
+                if (this.Ended) {
+                    return;
+                }
+                this.StartCoroutine$1(this.EndRoutine(false));
+            },
+            /*CrushGameController.TimeUp end.*/
+
+            /*CrushGameController.EndRoutine start.*/
+            EndRoutine: function (win) {
+if ( TRACE ) { TRACE( "CrushGameController#EndRoutine", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    if (this.Ended) {
+                                            $step = 1;
+                                            continue;
+                                        } 
+                                        $step = 2;
+                                        continue;
+                                }
+                                case 1: {
+                                    return false;
+                                }
+                                case 2: {
+                                    this.Ended = true;
+                                        this.HideHand();
+                                        if (this.dragging != null) {
+                                            this.ReturnItem(this.dragging);
+                                            this.dragging = null;
+                                        }
+                                        this.RaiseGameEnd();
+                                        if (win) {
+                                            $step = 3;
+                                            continue;
+                                        } else  {
+                                            $step = 8;
+                                            continue;
+                                        }
+                                }
+                                case 3: {
+                                    // chờ anim nhân vật của bước cuối chạy hết rồi mới sang màn truyện
+                                    $step = 4;
+                                    continue;
+                                }
+                                case 4: {
+                                    if ( UnityEngine.Time.time < this.animEndTime ) {
+                                            $step = 5;
+                                            continue;
+                                        } 
+                                        $step = 7;
+                                        continue;
+                                }
+                                case 5: {
+                                    $enumerator.current = null;
+                                        $step = 6;
+                                        return true;
+                                }
+                                case 6: {
+                                    
+                                        $step = 4;
+                                        continue;
+                                }
+                                case 7: {
+                                    $step = 12;
+                                    continue;
+                                }
+                                case 8: {
+                                    if (this.FailDelay > 0) {
+                                            $step = 9;
+                                            continue;
+                                        } 
+                                        $step = 11;
+                                        continue;
+                                }
+                                case 9: {
+                                    $enumerator.current = new UnityEngine.WaitForSeconds(this.FailDelay);
+                                        $step = 10;
+                                        return true;
+                                }
+                                case 10: {
+                                    $step = 11;
+                                    continue;
+                                }
+                                case 11: {
+                                    $step = 12;
+                                    continue;
+                                }
+                                case 12: {
+                                    $enumerator.current = this.ShowEndFrame(win ? this.WinFrame : this.FailFrame, win);
+                                        $step = 13;
+                                        return true;
+                                }
+                                case 13: {
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*CrushGameController.EndRoutine end.*/
+
+            /*CrushGameController.ShowTutorial start.*/
+            ShowTutorial: function () {
+if ( TRACE ) { TRACE( "CrushGameController#ShowTutorial", this ); }
+
+                var item = (this.TutorialItemIndex >= 0 && this.TutorialItemIndex < this.Items.Count) ? this.Items.getItem(this.TutorialItemIndex) : null;
+                if (item == null || !item.Available) {
+                    item = this.FirstAvailable();
+                }
+                if (item == null) {
+                    return;
+                }
+                this.PlayHandOn(item);
+                this.handMode = CrushGameController.HandMode.Tutorial;
+            },
+            /*CrushGameController.ShowTutorial end.*/
+
+            /*CrushGameController.OnHintClick start.*/
+            OnHintClick: function () {
+if ( TRACE ) { TRACE( "CrushGameController#OnHintClick", this ); }
+
+                if (this.Ended) {
+                    return;
+                }
+                if (this.HintCount <= 0) {
+                    this.ClickCTA();
+                    return;
+                }
+                var item = this.FirstAvailable();
+                if (item == null) {
+                    return;
+                }
+                this.HintCount = (this.HintCount - 1) | 0;
+                this.UpdateHintUI();
+                this.PlayHandOn(item);
+                this.handMode = CrushGameController.HandMode.Guide;
+                this.guideItem = item;
+            },
+            /*CrushGameController.OnHintClick end.*/
+
+            /*CrushGameController.UpdateHintUI start.*/
+            UpdateHintUI: function () {
+if ( TRACE ) { TRACE( "CrushGameController#UpdateHintUI", this ); }
+
+                if (UnityEngine.Object.op_Implicit(this.HintCountText)) {
+                    this.HintCountText.text = Bridge.toString(UnityEngine.Mathf.Max(0, this.HintCount));
+                }
+            },
+            /*CrushGameController.UpdateHintUI end.*/
+
+            /*CrushGameController.FirstAvailable start.*/
+            FirstAvailable: function () {
+if ( TRACE ) { TRACE( "CrushGameController#FirstAvailable", this ); }
+
+                for (var i = 0; i < this.Items.Count; i = (i + 1) | 0) {
+                    if (this.Items.getItem(i).Available) {
+                        return this.Items.getItem(i);
+                    }
+                }
+                return null;
+            },
+            /*CrushGameController.FirstAvailable end.*/
+
+            /*CrushGameController.PlayHandOn start.*/
+            PlayHandOn: function (item) {
+if ( TRACE ) { TRACE( "CrushGameController#PlayHandOn", this ); }
+
+                if (!UnityEngine.Object.op_Implicit(this.Hand)) {
+                    return;
+                }
+                this.KillHand();
+                this.Hand.gameObject.SetActive(true);
+                this.Hand.localScale = new pc.Vec3( 1, 1, 1 );
+                var from = item.Drag.position.$clone();
+                if (item.IsTap || !UnityEngine.Object.op_Implicit(item.Target)) {
+                    this.Hand.position = from.$clone();
+                    this.handSeq = DG.Tweening.TweenSettingsExtensions.SetLoops$1(DG.Tweening.Sequence, DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.DOTween.Sequence(), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 0.8, 0.35)), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 1.0, 0.35)), -1, DG.Tweening.LoopType.Restart);
+                    return;
+                }
+                var to = item.Target.position.$clone();
+                this.handSeq = DG.Tweening.TweenSettingsExtensions.SetLoops$1(DG.Tweening.Sequence, DG.Tweening.TweenSettingsExtensions.AppendInterval(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.AppendCallback(DG.Tweening.DOTween.Sequence(), Bridge.fn.bind(this, function () {
+                    this.Hand.position = from.$clone();
+                    this.Hand.localScale = new pc.Vec3( 1, 1, 1 );
+                })), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 0.8, 0.3)), DG.Tweening.TweenSettingsExtensions.SetEase$2(DG.Tweening.Core.TweenerCore$3(UnityEngine.Vector3,UnityEngine.Vector3,DG.Tweening.Plugins.Options.VectorOptions), DG.Tweening.ShortcutExtensions.DOMove(this.Hand, to.$clone(), 1.0), DG.Tweening.Ease.InOutSine)), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 1.0, 0.2)), 0.4), -1, DG.Tweening.LoopType.Restart);
+            },
+            /*CrushGameController.PlayHandOn end.*/
+
+            /*CrushGameController.KillHand start.*/
+            KillHand: function () {
+if ( TRACE ) { TRACE( "CrushGameController#KillHand", this ); }
+
+                if (this.handSeq != null) {
+                    DG.Tweening.TweenExtensions.Kill(this.handSeq);
+                }
+                this.handSeq = null;
+                if (UnityEngine.Object.op_Implicit(this.Hand)) {
+                    DG.Tweening.ShortcutExtensions.DOKill(this.Hand);
+                }
+            },
+            /*CrushGameController.KillHand end.*/
+
+            /*CrushGameController.HideHand start.*/
+            HideHand: function () {
+if ( TRACE ) { TRACE( "CrushGameController#HideHand", this ); }
+
+                this.KillHand();
+                if (UnityEngine.Object.op_Implicit(this.Hand)) {
+                    this.Hand.gameObject.SetActive(false);
+                }
+                this.handMode = CrushGameController.HandMode.None;
+                this.guideItem = null;
+            },
+            /*CrushGameController.HideHand end.*/
+
+            /*CrushGameController.ClickCTA start.*/
+            ClickCTA: function () {
+if ( TRACE ) { TRACE( "CrushGameController#ClickCTA", this ); }
+
+                Luna.Unity.Playable.InstallFullGame();
+            },
+            /*CrushGameController.ClickCTA end.*/
+
+            /*CrushGameController.ExtendAnimEnd start.*/
+            ExtendAnimEnd: function (t) {
+if ( TRACE ) { TRACE( "CrushGameController#ExtendAnimEnd", this ); }
+
+                if (t > this.animEndTime) {
+                    this.animEndTime = t;
+                }
+            },
+            /*CrushGameController.ExtendAnimEnd end.*/
+
+            /*CrushGameController.SetAnim start.*/
+            SetAnim: function (sg, anim, loop) {
+if ( TRACE ) { TRACE( "CrushGameController#SetAnim", this ); }
+
+                this.StopAnimRoutine(sg);
+                sg.AnimationState.SetAnimation$1(0, anim, loop);
+            },
+            /*CrushGameController.SetAnim end.*/
+
+            /*CrushGameController.PlayTimed start.*/
+            PlayTimed: function (sg, delay, anim, duration, next) {
+if ( TRACE ) { TRACE( "CrushGameController#PlayTimed", this ); }
+
+                this.StopAnimRoutine(sg);
+                this.animRoutines.setItem(sg, this.StartCoroutine$1(this.TimedAnim(sg, delay, anim, duration, next)));
+            },
+            /*CrushGameController.PlayTimed end.*/
+
+            /*CrushGameController.TimedAnim start.*/
+            TimedAnim: function (sg, delay, anim, duration, next) {
+if ( TRACE ) { TRACE( "CrushGameController#TimedAnim", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    if (delay > 0) {
+                                            $step = 1;
+                                            continue;
+                                        } 
+                                        $step = 3;
+                                        continue;
+                                }
+                                case 1: {
+                                    $enumerator.current = new UnityEngine.WaitForSeconds(delay);
+                                        $step = 2;
+                                        return true;
+                                }
+                                case 2: {
+                                    $step = 3;
+                                    continue;
+                                }
+                                case 3: {
+                                    sg.AnimationState.SetAnimation$1(0, anim, true);
+                                        if (System.String.isNullOrEmpty(next)) {
+                                            $step = 4;
+                                            continue;
+                                        } 
+                                        $step = 5;
+                                        continue;
+                                }
+                                case 4: {
+                                    return false;
+                                }
+                                case 5: {
+                                    $enumerator.current = new UnityEngine.WaitForSeconds(duration);
+                                        $step = 6;
+                                        return true;
+                                }
+                                case 6: {
+                                    sg.AnimationState.SetAnimation$1(0, next, true);
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*CrushGameController.TimedAnim end.*/
+
+            /*CrushGameController.StopAnimRoutine start.*/
+            StopAnimRoutine: function (sg) {
+if ( TRACE ) { TRACE( "CrushGameController#StopAnimRoutine", this ); }
+
+                var c = { };
+                if (this.animRoutines.tryGetValue(sg, c) && c.v != null) {
+                    this.StopCoroutine$2(c.v);
+                }
+                this.animRoutines.remove(sg);
+            },
+            /*CrushGameController.StopAnimRoutine end.*/
+
+            /*CrushGameController.HideSlot start.*/
+            HideSlot: function (sg, slotName) {
+if ( TRACE ) { TRACE( "CrushGameController#HideSlot", this ); }
+
+                if (!this.hiddenSlots.containsKey(sg)) {
+                    sg.addUpdateComplete(Bridge.fn.cacheBind(this, this.ApplyHiddenSlot));
+                }
+                this.hiddenSlots.setItem(sg, slotName);
+                this.ApplyHiddenSlot(sg);
+            },
+            /*CrushGameController.HideSlot end.*/
+
+            /*CrushGameController.ShowSlot start.*/
+            ShowSlot: function (sg) {
+if ( TRACE ) { TRACE( "CrushGameController#ShowSlot", this ); }
+
+                var slotName = { };
+                if (!this.hiddenSlots.tryGetValue(sg, slotName)) {
+                    return;
+                }
+                this.hiddenSlots.remove(sg);
+                sg.removeUpdateComplete(Bridge.fn.cacheBind(this, this.ApplyHiddenSlot));
+                var slot = sg.Skeleton.FindSlot(slotName.v);
+                if (slot != null) {
+                    slot.SetToSetupPose();
+                }
+            },
+            /*CrushGameController.ShowSlot end.*/
+
+            /*CrushGameController.ApplyHiddenSlot start.*/
+            ApplyHiddenSlot: function (anim) {
+if ( TRACE ) { TRACE( "CrushGameController#ApplyHiddenSlot", this ); }
+
+                var sg = Bridge.as(anim, Spine.Unity.SkeletonGraphic);
+                var slotName = { };
+                if (UnityEngine.MonoBehaviour.op_Equality(sg, null) || !this.hiddenSlots.tryGetValue(sg, slotName)) {
+                    return;
+                }
+                var slot = sg.Skeleton.FindSlot(slotName.v);
+                if (slot != null) {
+                    slot.Attachment = null;
+                }
+            },
+            /*CrushGameController.ApplyHiddenSlot end.*/
+
+            /*CrushGameController.PlaySfx start.*/
+            PlaySfx: function (list) {
+if ( TRACE ) { TRACE( "CrushGameController#PlaySfx", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(list);
+                try {
+                    while ($t.moveNext()) {
+                        var s = $t.Current;
+                        if (!UnityEngine.Object.op_Implicit(s.Clip)) {
+                            continue;
+                        }
+                        if (s.Delay <= 0) {
+                            this.PlayClip(s.Clip);
+                        } else {
+                            this.StartCoroutine$1(this.PlayDelayed(s.Clip, s.Delay));
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*CrushGameController.PlaySfx end.*/
+
+            /*CrushGameController.PlayDelayed start.*/
+            PlayDelayed: function (clip, delay) {
+if ( TRACE ) { TRACE( "CrushGameController#PlayDelayed", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    $enumerator.current = new UnityEngine.WaitForSeconds(delay);
+                                        $step = 1;
+                                        return true;
+                                }
+                                case 1: {
+                                    this.PlayClip(clip);
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*CrushGameController.PlayDelayed end.*/
+
+            /*CrushGameController.PlayClip start.*/
+            PlayClip: function (clip) {
+if ( TRACE ) { TRACE( "CrushGameController#PlayClip", this ); }
+
+                if (UnityEngine.Object.op_Implicit(AudioController.Ins) && UnityEngine.Object.op_Implicit(clip)) {
+                    AudioController.Ins.PlaySFX(clip);
+                }
+            },
+            /*CrushGameController.PlayClip end.*/
+
+
+        }
+    });
+    /*CrushGameController end.*/
+
+    /*FocusGameController start.*/
+    Bridge.define("FocusGameController", {
+        inherits: [LevelGameBase],
+        statics: {
+            methods: {
+                /*FocusGameController.SetSkin:static start.*/
+                SetSkin: function (sg, skin) {
+if ( TRACE ) { TRACE( "FocusGameController#SetSkin", this ); }
+
+                    if (UnityEngine.MonoBehaviour.op_Equality(sg, null) || sg.Skeleton == null || System.String.isNullOrEmpty(skin)) {
+                        return;
+                    }
+                    if (sg.Skeleton.Data.FindSkin(skin) == null) {
+                        return;
+                    }
+                    sg.Skeleton.SetSkin$1(skin);
+                    sg.Skeleton.SetSlotsToSetupPose();
+                    sg.AnimationState.Apply(sg.Skeleton);
+                },
+                /*FocusGameController.SetSkin:static end.*/
+
+
+            }
+        },
+        fields: {
+            LevelRoot: null,
+            DragLayer: null,
+            Steps: null,
+            ReactLockTime: 0,
+            ReturnTime: 0,
+            CurrentStepText: null,
+            MaxStepText: null,
+            Slider: null,
+            FillSliderByProgress: false,
+            WinFrame: null,
+            FailFrame: null,
+            WinDelay: 0,
+            FailDelay: 0,
+            HintButton: null,
+            HintCountText: null,
+            HintCount: 0,
+            Hand: null,
+            TutorialStepIndex: 0,
+            DefaultPickupSfx: null,
+            CurrentStep: 0,
+            Ended: false,
+            handMode: 0,
+            guideStep: null,
+            handSeq: null,
+            dragging: null,
+            dragOffset: null,
+            lockUntil: 0,
+            animRoutines: null,
+            rayResults: null,
+            pointerData: null
+        },
+        props: {
+            MaxStep: {
+                get: function () {
+if ( TRACE ) { TRACE( "FocusGameController#MaxStep#get", this ); }
+
+                    return this.Steps.Count;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "FocusGameController#init", this ); }
+
+                this.dragOffset = new UnityEngine.Vector3();
+                this.Steps = new (System.Collections.Generic.List$1(FocusStep)).ctor();
+                this.ReactLockTime = 0.5;
+                this.ReturnTime = 0.25;
+                this.FillSliderByProgress = true;
+                this.WinDelay = 1.0;
+                this.FailDelay = 1.0;
+                this.HintCount = 1;
+                this.TutorialStepIndex = 0;
+                this.handMode = FocusGameController.HandMode.None;
+                this.animRoutines = new (System.Collections.Generic.Dictionary$2(Spine.Unity.SkeletonGraphic,UnityEngine.Coroutine)).ctor();
+                this.rayResults = new (System.Collections.Generic.List$1(UnityEngine.EventSystems.RaycastResult)).ctor();
+            }
+        },
+        methods: {
+            /*FocusGameController.Awake start.*/
+            Awake: function () {
+if ( TRACE ) { TRACE( "FocusGameController#Awake", this ); }
+
+                var $t;
+                LevelGameBase.prototype.Awake.call(this);
+                $t = Bridge.getEnumerator(this.Steps);
+                try {
+                    while ($t.moveNext()) {
+                        var s = $t.Current;
+                        if (UnityEngine.Object.op_Implicit(s.DragImage)) {
+                            s.DragImage.SetActive(false);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                if (UnityEngine.Object.op_Implicit(this.HintButton)) {
+                    this.HintButton.onClick.AddListener(Bridge.fn.cacheBind(this, this.OnHintClick));
+                }
+                if (UnityEngine.Object.op_Implicit(this.WinFrame)) {
+                    this.WinFrame.SetActive(false);
+                }
+                if (UnityEngine.Object.op_Implicit(this.FailFrame)) {
+                    this.FailFrame.SetActive(false);
+                }
+                if (UnityEngine.Object.op_Implicit(this.Hand)) {
+                    this.Hand.gameObject.SetActive(false);
+                }
+                this.UpdateProgressUI();
+                this.UpdateHintUI();
+            },
+            /*FocusGameController.Awake end.*/
+
+            /*FocusGameController.Start start.*/
+            Start: function () {
+if ( TRACE ) { TRACE( "FocusGameController#Start", this ); }
+
+                if (UnityEngine.Object.op_Implicit(AudioController.Ins)) {
+                    AudioController.Ins.PlayMusic();
+                }
+                this.ShowTutorial();
+            },
+            /*FocusGameController.Start end.*/
+
+            /*FocusGameController.OnDestroy start.*/
+            OnDestroy: function () {
+if ( TRACE ) { TRACE( "FocusGameController#OnDestroy", this ); }
+
+                LevelGameBase.prototype.OnDestroy.call(this);
+                if (this.handSeq != null) {
+                    DG.Tweening.TweenExtensions.Kill(this.handSeq);
+                }
+            },
+            /*FocusGameController.OnDestroy end.*/
+
+            /*FocusGameController.Update start.*/
+            Update: function () {
+if ( TRACE ) { TRACE( "FocusGameController#Update", this ); }
+
+                if (this.Ended) {
+                    return;
+                }
+
+                if (UnityEngine.Input.GetMouseButtonDown(0)) {
+                    this.PointerDown();
+                }
+                if (this.dragging != null) {
+                    this.MoveDrag();
+                    if (UnityEngine.Input.GetMouseButtonUp(0)) {
+                        this.PointerUp();
+                    }
+                }
+            },
+            /*FocusGameController.Update end.*/
+
+            /*FocusGameController.PointerDown start.*/
+            PointerDown: function () {
+if ( TRACE ) { TRACE( "FocusGameController#PointerDown", this ); }
+
+                if (this.handMode === FocusGameController.HandMode.Tutorial) {
+                    this.HideHand();
+                }
+                if (UnityEngine.Time.time < this.lockUntil) {
+                    return;
+                }
+
+                var step = this.RaycastStep(UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition));
+                if (step == null) {
+                    return;
+                }
+                if (step.IsTap) {
+                    this.CompleteStep(step);
+                    return;
+                }
+                this.BeginDrag(step);
+            },
+            /*FocusGameController.PointerDown end.*/
+
+            /*FocusGameController.RaycastStep start.*/
+            RaycastStep: function (screenPos) {
+if ( TRACE ) { TRACE( "FocusGameController#RaycastStep", this ); }
+
+                if (UnityEngine.MonoBehaviour.op_Equality(UnityEngine.EventSystems.EventSystem.current, null)) {
+                    return null;
+                }
+                if (this.pointerData == null) {
+                    this.pointerData = new UnityEngine.EventSystems.PointerEventData(UnityEngine.EventSystems.EventSystem.current);
+                }
+                this.pointerData.position = screenPos.$clone();
+                this.rayResults.clear();
+                UnityEngine.EventSystems.EventSystem.current.RaycastAll(this.pointerData, this.rayResults);
+                for (var r = 0; r < this.rayResults.Count; r = (r + 1) | 0) {
+                    var hit = this.rayResults.getItem(r).$clone().gameObject;
+                    for (var i = 0; i < this.Steps.Count; i = (i + 1) | 0) {
+                        var s = this.Steps.getItem(i);
+                        if (s.Available && UnityEngine.GameObject.op_Equality(s.Drag.gameObject, hit)) {
+                            return s;
+                        }
+                    }
+                }
+                return null;
+            },
+            /*FocusGameController.RaycastStep end.*/
+
+            /*FocusGameController.BeginDrag start.*/
+            BeginDrag: function (step) {
+if ( TRACE ) { TRACE( "FocusGameController#BeginDrag", this ); }
+
+                this.dragging = step;
+                DG.Tweening.ShortcutExtensions.DOKill(step.Drag);
+                step.StartParent = step.Drag.parent;
+                step.StartSibling = step.Drag.GetSiblingIndex();
+                step.StartPos = step.Drag.position.$clone();
+                step.Drag.SetParent(this.DragLayer, true);
+                step.Drag.SetAsLastSibling();
+                this.dragOffset = step.Drag.position.$clone().sub( UnityEngine.Vector3.FromVector2(UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition)) );
+
+                if (UnityEngine.Object.op_Implicit(step.DragImage)) {
+                    step.DragImage.SetActive(true);
+                }
+                if (UnityEngine.Object.op_Implicit(step.PickupSkeleton) && !System.String.isNullOrEmpty(step.PickupSkin)) {
+                    FocusGameController.SetSkin(step.PickupSkeleton, step.PickupSkin);
+                }
+                if (UnityEngine.Object.op_Implicit(this.DefaultPickupSfx)) {
+                    this.PlayClip(this.DefaultPickupSfx);
+                }
+
+                if (this.handMode === FocusGameController.HandMode.Guide && UnityEngine.Object.op_Implicit(this.Hand)) {
+                    this.Hand.gameObject.SetActive(false);
+                }
+            },
+            /*FocusGameController.BeginDrag end.*/
+
+            /*FocusGameController.MoveDrag start.*/
+            MoveDrag: function () {
+if ( TRACE ) { TRACE( "FocusGameController#MoveDrag", this ); }
+
+                var world = UnityEngine.Vector3.FromVector2(UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition)).add( this.dragOffset );
+                if (UnityEngine.Object.op_Implicit(this.LevelRoot)) {
+                    var local = this.LevelRoot.InverseTransformPoint(world);
+                    var rect = this.LevelRoot.rect.$clone();
+                    local.x = Math.max(rect.xMin, Math.min(local.x, rect.xMax));
+                    local.y = Math.max(rect.yMin, Math.min(local.y, rect.yMax));
+                    world = this.LevelRoot.TransformPoint$1(local);
+                }
+                this.dragging.Drag.position = world.$clone();
+            },
+            /*FocusGameController.MoveDrag end.*/
+
+            /*FocusGameController.PointerUp start.*/
+            PointerUp: function () {
+if ( TRACE ) { TRACE( "FocusGameController#PointerUp", this ); }
+
+                var step = this.dragging;
+                this.dragging = null;
+
+                var screen = UnityEngine.Vector2.FromVector3(UnityEngine.Input.mousePosition.$clone());
+                var hit = UnityEngine.Object.op_Implicit(step.Target) && step.Target.gameObject.activeInHierarchy && UnityEngine.RectTransformUtility.RectangleContainsScreenPoint$1(step.Target, screen, null);
+                if (hit) {
+                    step.Drag.gameObject.SetActive(false);
+                    this.CompleteStep(step);
+                } else {
+                    this.ReturnStep(step);
+                }
+                if (this.handMode === FocusGameController.HandMode.Guide && this.guideStep != null && !this.guideStep.Done && UnityEngine.Object.op_Implicit(this.Hand)) {
+                    this.Hand.gameObject.SetActive(true);
+                }
+            },
+            /*FocusGameController.PointerUp end.*/
+
+            /*FocusGameController.ReturnStep start.*/
+            ReturnStep: function (step) {
+if ( TRACE ) { TRACE( "FocusGameController#ReturnStep", this ); }
+
+                DG.Tweening.TweenSettingsExtensions.OnComplete(DG.Tweening.Core.TweenerCore$3(UnityEngine.Vector3,UnityEngine.Vector3,DG.Tweening.Plugins.Options.VectorOptions), DG.Tweening.ShortcutExtensions.DOMove(step.Drag, step.StartPos.$clone(), this.ReturnTime), function () {
+                    step.Drag.SetParent(step.StartParent, true);
+                    step.Drag.SetSiblingIndex(step.StartSibling);
+                    if (UnityEngine.Object.op_Implicit(step.DragImage)) {
+                        step.DragImage.SetActive(false);
+                    }
+                    if (UnityEngine.Object.op_Implicit(step.PickupSkeleton) && !System.String.isNullOrEmpty(step.ReturnSkin)) {
+                        FocusGameController.SetSkin(step.PickupSkeleton, step.ReturnSkin);
+                    }
+                });
+            },
+            /*FocusGameController.ReturnStep end.*/
+
+            /*FocusGameController.CompleteStep start.*/
+            CompleteStep: function (step) {
+if ( TRACE ) { TRACE( "FocusGameController#CompleteStep", this ); }
+
+                var $t, $t1, $t2, $t3;
+                if (step.Done) {
+                    return;
+                }
+                step.Done = true;
+                this.lockUntil = UnityEngine.Time.time + this.ReactLockTime;
+
+                $t = Bridge.getEnumerator(step.DisableOnDone);
+                try {
+                    while ($t.moveNext()) {
+                        var go = $t.Current;
+                        if (UnityEngine.Object.op_Implicit(go)) {
+                            go.SetActive(false);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                $t1 = Bridge.getEnumerator(step.EnableOnDone);
+                try {
+                    while ($t1.moveNext()) {
+                        var go1 = $t1.Current;
+                        if (UnityEngine.Object.op_Implicit(go1)) {
+                            go1.SetActive(true);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t1, System.IDisposable)) {
+                        $t1.System$IDisposable$Dispose();
+                    }
+                }
+                $t2 = Bridge.getEnumerator(step.SkinsOnDone);
+                try {
+                    while ($t2.moveNext()) {
+                        var s = $t2.Current;
+                        if (UnityEngine.Object.op_Implicit(s.Skeleton)) {
+                            FocusGameController.SetSkin(s.Skeleton, s.Skin);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t2, System.IDisposable)) {
+                        $t2.System$IDisposable$Dispose();
+                    }
+                }
+                $t3 = Bridge.getEnumerator(step.AnimsOnDone);
+                try {
+                    while ($t3.moveNext()) {
+                        var a = $t3.Current;
+                        if (UnityEngine.Object.op_Implicit(a.Skeleton)) {
+                            this.PlayTimed(a.Skeleton, a.Anim, a.Time, a.Next);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t3, System.IDisposable)) {
+                        $t3.System$IDisposable$Dispose();
+                    }
+                }
+                this.PlaySfx(step.DoneSfx);
+
+                if (Bridge.referenceEquals(this.guideStep, step)) {
+                    this.HideHand();
+                }
+
+                this.CurrentStep = (this.CurrentStep + 1) | 0;
+                this.UpdateProgressUI();
+                this.RaiseStepDone();
+                if (this.CurrentStep >= this.MaxStep) {
+                    this.StartCoroutine$1(this.EndRoutine(true));
+                }
+            },
+            /*FocusGameController.CompleteStep end.*/
+
+            /*FocusGameController.UpdateProgressUI start.*/
+            UpdateProgressUI: function () {
+if ( TRACE ) { TRACE( "FocusGameController#UpdateProgressUI", this ); }
+
+                if (UnityEngine.Object.op_Implicit(this.CurrentStepText)) {
+                    this.CurrentStepText.text = Bridge.toString(this.CurrentStep);
+                }
+                if (UnityEngine.Object.op_Implicit(this.MaxStepText)) {
+                    this.MaxStepText.text = Bridge.toString(this.MaxStep);
+                }
+                if (UnityEngine.Object.op_Implicit(this.Slider)) {
+                    this.Slider.value = this.FillSliderByProgress ? (this.MaxStep > 0 ? this.CurrentStep / this.MaxStep : 0.0) : 1.0;
+                }
+            },
+            /*FocusGameController.UpdateProgressUI end.*/
+
+            /*FocusGameController.TimeUp start.*/
+            TimeUp: function () {
+if ( TRACE ) { TRACE( "FocusGameController#TimeUp", this ); }
+
+                if (this.Ended) {
+                    return;
+                }
+                this.StartCoroutine$1(this.EndRoutine(false));
+            },
+            /*FocusGameController.TimeUp end.*/
+
+            /*FocusGameController.EndRoutine start.*/
+            EndRoutine: function (win) {
+if ( TRACE ) { TRACE( "FocusGameController#EndRoutine", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    delay,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    if (this.Ended) {
+                                            $step = 1;
+                                            continue;
+                                        } 
+                                        $step = 2;
+                                        continue;
+                                }
+                                case 1: {
+                                    return false;
+                                }
+                                case 2: {
+                                    this.Ended = true;
+                                        this.HideHand();
+                                        if (this.dragging != null) {
+                                            this.ReturnStep(this.dragging);
+                                            this.dragging = null;
+                                        }
+                                        this.RaiseGameEnd();
+                                        delay = win ? this.WinDelay : this.FailDelay;
+                                        if (delay > 0) {
+                                            $step = 3;
+                                            continue;
+                                        } 
+                                        $step = 5;
+                                        continue;
+                                }
+                                case 3: {
+                                    $enumerator.current = new UnityEngine.WaitForSeconds(delay);
+                                        $step = 4;
+                                        return true;
+                                }
+                                case 4: {
+                                    $step = 5;
+                                    continue;
+                                }
+                                case 5: {
+                                    $enumerator.current = this.ShowEndFrame(win ? this.WinFrame : this.FailFrame, win);
+                                        $step = 6;
+                                        return true;
+                                }
+                                case 6: {
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*FocusGameController.EndRoutine end.*/
+
+            /*FocusGameController.ShowTutorial start.*/
+            ShowTutorial: function () {
+if ( TRACE ) { TRACE( "FocusGameController#ShowTutorial", this ); }
+
+                var step = (this.TutorialStepIndex >= 0 && this.TutorialStepIndex < this.Steps.Count) ? this.Steps.getItem(this.TutorialStepIndex) : null;
+                if (step == null || !step.Available) {
+                    step = this.FirstAvailable();
+                }
+                if (step == null) {
+                    return;
+                }
+                this.PlayHandOn(step);
+                this.handMode = FocusGameController.HandMode.Tutorial;
+            },
+            /*FocusGameController.ShowTutorial end.*/
+
+            /*FocusGameController.OnHintClick start.*/
+            OnHintClick: function () {
+if ( TRACE ) { TRACE( "FocusGameController#OnHintClick", this ); }
+
+                if (this.Ended) {
+                    return;
+                }
+                if (this.HintCount <= 0) {
+                    Luna.Unity.Playable.InstallFullGame();
+                    return;
+                }
+                var step = this.FirstAvailable();
+                if (step == null) {
+                    return;
+                }
+                this.HintCount = (this.HintCount - 1) | 0;
+                this.UpdateHintUI();
+                this.PlayHandOn(step);
+                this.handMode = FocusGameController.HandMode.Guide;
+                this.guideStep = step;
+            },
+            /*FocusGameController.OnHintClick end.*/
+
+            /*FocusGameController.UpdateHintUI start.*/
+            UpdateHintUI: function () {
+if ( TRACE ) { TRACE( "FocusGameController#UpdateHintUI", this ); }
+
+                if (UnityEngine.Object.op_Implicit(this.HintCountText)) {
+                    this.HintCountText.text = Bridge.toString(UnityEngine.Mathf.Max(0, this.HintCount));
+                }
+            },
+            /*FocusGameController.UpdateHintUI end.*/
+
+            /*FocusGameController.FirstAvailable start.*/
+            FirstAvailable: function () {
+if ( TRACE ) { TRACE( "FocusGameController#FirstAvailable", this ); }
+
+                for (var i = 0; i < this.Steps.Count; i = (i + 1) | 0) {
+                    if (this.Steps.getItem(i).Available) {
+                        return this.Steps.getItem(i);
+                    }
+                }
+                return null;
+            },
+            /*FocusGameController.FirstAvailable end.*/
+
+            /*FocusGameController.PlayHandOn start.*/
+            PlayHandOn: function (step) {
+if ( TRACE ) { TRACE( "FocusGameController#PlayHandOn", this ); }
+
+                if (!UnityEngine.Object.op_Implicit(this.Hand)) {
+                    return;
+                }
+                this.KillHand();
+                this.Hand.gameObject.SetActive(true);
+                this.Hand.localScale = new pc.Vec3( 1, 1, 1 );
+                var from = step.Drag.position.$clone();
+                if (step.IsTap || !UnityEngine.Object.op_Implicit(step.Target)) {
+                    this.Hand.position = from.$clone();
+                    this.handSeq = DG.Tweening.TweenSettingsExtensions.SetLoops$1(DG.Tweening.Sequence, DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.DOTween.Sequence(), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 0.8, 0.35)), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 1.0, 0.35)), -1, DG.Tweening.LoopType.Restart);
+                    return;
+                }
+                var to = step.Target.position.$clone();
+                this.handSeq = DG.Tweening.TweenSettingsExtensions.SetLoops$1(DG.Tweening.Sequence, DG.Tweening.TweenSettingsExtensions.AppendInterval(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.Append(DG.Tweening.TweenSettingsExtensions.AppendCallback(DG.Tweening.DOTween.Sequence(), Bridge.fn.bind(this, function () {
+                    this.Hand.position = from.$clone();
+                    this.Hand.localScale = new pc.Vec3( 1, 1, 1 );
+                })), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 0.8, 0.3)), DG.Tweening.TweenSettingsExtensions.SetEase$2(DG.Tweening.Core.TweenerCore$3(UnityEngine.Vector3,UnityEngine.Vector3,DG.Tweening.Plugins.Options.VectorOptions), DG.Tweening.ShortcutExtensions.DOMove(this.Hand, to.$clone(), 1.0), DG.Tweening.Ease.InOutSine)), DG.Tweening.ShortcutExtensions.DOScale(this.Hand, 1.0, 0.2)), 0.4), -1, DG.Tweening.LoopType.Restart);
+            },
+            /*FocusGameController.PlayHandOn end.*/
+
+            /*FocusGameController.KillHand start.*/
+            KillHand: function () {
+if ( TRACE ) { TRACE( "FocusGameController#KillHand", this ); }
+
+                if (this.handSeq != null) {
+                    DG.Tweening.TweenExtensions.Kill(this.handSeq);
+                }
+                this.handSeq = null;
+                if (UnityEngine.Object.op_Implicit(this.Hand)) {
+                    DG.Tweening.ShortcutExtensions.DOKill(this.Hand);
+                }
+            },
+            /*FocusGameController.KillHand end.*/
+
+            /*FocusGameController.HideHand start.*/
+            HideHand: function () {
+if ( TRACE ) { TRACE( "FocusGameController#HideHand", this ); }
+
+                this.KillHand();
+                if (UnityEngine.Object.op_Implicit(this.Hand)) {
+                    this.Hand.gameObject.SetActive(false);
+                }
+                this.handMode = FocusGameController.HandMode.None;
+                this.guideStep = null;
+            },
+            /*FocusGameController.HideHand end.*/
+
+            /*FocusGameController.PlayTimed start.*/
+            PlayTimed: function (sg, anim, duration, next) {
+if ( TRACE ) { TRACE( "FocusGameController#PlayTimed", this ); }
+
+                this.StopAnimRoutine(sg);
+                this.animRoutines.setItem(sg, this.StartCoroutine$1(this.TimedAnim(sg, anim, duration, next)));
+            },
+            /*FocusGameController.PlayTimed end.*/
+
+            /*FocusGameController.TimedAnim start.*/
+            TimedAnim: function (sg, anim, duration, next) {
+if ( TRACE ) { TRACE( "FocusGameController#TimedAnim", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    sg.AnimationState.SetAnimation$1(0, anim, true);
+                                        if (System.String.isNullOrEmpty(next)) {
+                                            $step = 1;
+                                            continue;
+                                        } 
+                                        $step = 2;
+                                        continue;
+                                }
+                                case 1: {
+                                    return false;
+                                }
+                                case 2: {
+                                    $enumerator.current = new UnityEngine.WaitForSeconds(duration);
+                                        $step = 3;
+                                        return true;
+                                }
+                                case 3: {
+                                    sg.AnimationState.SetAnimation$1(0, next, true);
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*FocusGameController.TimedAnim end.*/
+
+            /*FocusGameController.StopAnimRoutine start.*/
+            StopAnimRoutine: function (sg) {
+if ( TRACE ) { TRACE( "FocusGameController#StopAnimRoutine", this ); }
+
+                var c = { };
+                if (this.animRoutines.tryGetValue(sg, c) && c.v != null) {
+                    this.StopCoroutine$2(c.v);
+                }
+                this.animRoutines.remove(sg);
+            },
+            /*FocusGameController.StopAnimRoutine end.*/
+
+            /*FocusGameController.PlaySfx start.*/
+            PlaySfx: function (list) {
+if ( TRACE ) { TRACE( "FocusGameController#PlaySfx", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(list);
+                try {
+                    while ($t.moveNext()) {
+                        var s = $t.Current;
+                        if (!UnityEngine.Object.op_Implicit(s.Clip)) {
+                            continue;
+                        }
+                        if (s.Delay <= 0) {
+                            this.PlayClip(s.Clip);
+                        } else {
+                            this.StartCoroutine$1(this.PlayDelayed(s.Clip, s.Delay));
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*FocusGameController.PlaySfx end.*/
+
+            /*FocusGameController.PlayDelayed start.*/
+            PlayDelayed: function (clip, delay) {
+if ( TRACE ) { TRACE( "FocusGameController#PlayDelayed", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    $enumerator.current = new UnityEngine.WaitForSeconds(delay);
+                                        $step = 1;
+                                        return true;
+                                }
+                                case 1: {
+                                    this.PlayClip(clip);
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*FocusGameController.PlayDelayed end.*/
+
+            /*FocusGameController.PlayClip start.*/
+            PlayClip: function (clip) {
+if ( TRACE ) { TRACE( "FocusGameController#PlayClip", this ); }
+
+                if (UnityEngine.Object.op_Implicit(AudioController.Ins) && UnityEngine.Object.op_Implicit(clip)) {
+                    AudioController.Ins.PlaySFX(clip);
+                }
+            },
+            /*FocusGameController.PlayClip end.*/
+
+
+        }
+    });
+    /*FocusGameController end.*/
+
     /*Spine.CurveTimeline start.*/
     /**
      * The base class for timelines that interpolate between frame values using stepped, linear, or a Bezier curve.
@@ -54400,16 +55311,12 @@ if ( TRACE ) { TRACE( "Spine.PhysicsConstraintWindTimeline#Global", this ); }
     /*AudioController end.*/
 
     /*CrushGameController start.*/
-    $m("CrushGameController", function () { return {"nested":[CrushGameController.HandMode,CrushGameController.ComicBlock],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"AnimDuration","is":true,"t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"anim","pt":$n[0].String,"ps":1}],"sn":"AnimDuration","rt":$n[0].Single,"p":[$n[4].SkeletonGraphic,$n[0].String],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ApplyHiddenSlot","t":8,"pi":[{"n":"anim","pt":$n[4].ISkeletonAnimation,"ps":0}],"sn":"ApplyHiddenSlot","rt":$n[0].Void,"p":[$n[4].ISkeletonAnimation]},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"BeginDrag","t":8,"pi":[{"n":"item","pt":CrushItem,"ps":0}],"sn":"BeginDrag","rt":$n[0].Void,"p":[CrushItem]},{"a":1,"n":"ClickCTA","t":8,"sn":"ClickCTA","rt":$n[0].Void},{"a":1,"n":"CompleteItem","t":8,"pi":[{"n":"item","pt":CrushItem,"ps":0}],"sn":"CompleteItem","rt":$n[0].Void,"p":[CrushItem]},{"a":1,"n":"EndRoutine","t":8,"pi":[{"n":"win","pt":$n[0].Boolean,"ps":0}],"sn":"EndRoutine","rt":$n[3].IEnumerator,"p":[$n[0].Boolean]},{"a":1,"n":"ExtendAnimEnd","t":8,"pi":[{"n":"t","pt":$n[0].Single,"ps":0}],"sn":"ExtendAnimEnd","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"FirstAvailable","t":8,"sn":"FirstAvailable","rt":CrushItem},{"a":1,"n":"HideHand","t":8,"sn":"HideHand","rt":$n[0].Void},{"a":1,"n":"HideSlot","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"slotName","pt":$n[0].String,"ps":1}],"sn":"HideSlot","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic,$n[0].String]},{"a":1,"n":"KillHand","t":8,"sn":"KillHand","rt":$n[0].Void},{"a":1,"n":"MoveDrag","t":8,"sn":"MoveDrag","rt":$n[0].Void},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":2,"n":"OnHintClick","t":8,"sn":"OnHintClick","rt":$n[0].Void},{"a":1,"n":"PlayClip","t":8,"pi":[{"n":"clip","pt":$n[2].AudioClip,"ps":0}],"sn":"PlayClip","rt":$n[0].Void,"p":[$n[2].AudioClip]},{"a":1,"n":"PlayComic","t":8,"pi":[{"n":"blocks","pt":$n[1].List$1(CrushGameController.ComicBlock),"ps":0}],"sn":"PlayComic","rt":$n[3].IEnumerator,"p":[$n[1].List$1(CrushGameController.ComicBlock)]},{"a":1,"n":"PlayDelayed","t":8,"pi":[{"n":"clip","pt":$n[2].AudioClip,"ps":0},{"n":"delay","pt":$n[0].Single,"ps":1}],"sn":"PlayDelayed","rt":$n[3].IEnumerator,"p":[$n[2].AudioClip,$n[0].Single]},{"a":1,"n":"PlayHandOn","t":8,"pi":[{"n":"item","pt":CrushItem,"ps":0}],"sn":"PlayHandOn","rt":$n[0].Void,"p":[CrushItem]},{"a":1,"n":"PlaySfx","t":8,"pi":[{"n":"list","pt":$n[1].List$1(CrushSfx),"ps":0}],"sn":"PlaySfx","rt":$n[0].Void,"p":[$n[1].List$1(CrushSfx)]},{"a":1,"n":"PlayTimed","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"delay","pt":$n[0].Single,"ps":1},{"n":"anim","pt":$n[0].String,"ps":2},{"n":"duration","pt":$n[0].Single,"ps":3},{"n":"next","pt":$n[0].String,"ps":4}],"sn":"PlayTimed","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic,$n[0].Single,$n[0].String,$n[0].Single,$n[0].String]},{"a":1,"n":"PointerDown","t":8,"sn":"PointerDown","rt":$n[0].Void},{"a":1,"n":"PointerUp","t":8,"sn":"PointerUp","rt":$n[0].Void},{"a":1,"n":"PopChat","t":8,"pi":[{"n":"chat","pt":$n[2].Transform,"ps":0},{"n":"scale","pt":$n[2].Vector3,"ps":1},{"n":"delay","pt":$n[0].Single,"ps":2}],"sn":"PopChat","rt":$n[3].IEnumerator,"p":[$n[2].Transform,$n[2].Vector3,$n[0].Single]},{"a":1,"n":"PrepareComic","t":8,"pi":[{"n":"comic","pt":$n[2].Transform,"ps":0}],"sn":"PrepareComic","rt":$n[1].List$1(CrushGameController.ComicBlock),"p":[$n[2].Transform]},{"a":1,"n":"RaycastItem","t":8,"pi":[{"n":"screenPos","pt":$n[2].Vector2,"ps":0}],"sn":"RaycastItem","rt":CrushItem,"p":[$n[2].Vector2]},{"a":1,"n":"ReturnItem","t":8,"pi":[{"n":"item","pt":CrushItem,"ps":0}],"sn":"ReturnItem","rt":$n[0].Void,"p":[CrushItem]},{"a":1,"n":"SetAlpha","is":true,"t":8,"pi":[{"n":"g","pt":$n[5].Graphic,"ps":0},{"n":"a","pt":$n[0].Single,"ps":1}],"sn":"SetAlpha","rt":$n[0].Void,"p":[$n[5].Graphic,$n[0].Single]},{"a":1,"n":"SetAnim","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"anim","pt":$n[0].String,"ps":1},{"n":"loop","pt":$n[0].Boolean,"ps":2}],"sn":"SetAnim","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic,$n[0].String,$n[0].Boolean]},{"a":1,"n":"ShowSlot","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0}],"sn":"ShowSlot","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic]},{"a":1,"n":"ShowTutorial","t":8,"sn":"ShowTutorial","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"StopAnimRoutine","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0}],"sn":"StopAnimRoutine","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic]},{"a":2,"n":"TimeUp","t":8,"sn":"TimeUp","rt":$n[0].Void},{"a":1,"n":"TimedAnim","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"delay","pt":$n[0].Single,"ps":1},{"n":"anim","pt":$n[0].String,"ps":2},{"n":"duration","pt":$n[0].Single,"ps":3},{"n":"next","pt":$n[0].String,"ps":4}],"sn":"TimedAnim","rt":$n[3].IEnumerator,"p":[$n[4].SkeletonGraphic,$n[0].Single,$n[0].String,$n[0].Single,$n[0].String]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"UpdateHintUI","t":8,"sn":"UpdateHintUI","rt":$n[0].Void},{"a":1,"n":"UpdateProgressUI","t":8,"sn":"UpdateProgressUI","rt":$n[0].Void},{"a":2,"n":"CurrentStep","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_CurrentStep","t":8,"rt":$n[0].Int32,"fg":"CurrentStep","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_CurrentStep","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"CurrentStep"},"fn":"CurrentStep"},{"a":2,"n":"Ended","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Ended","t":8,"rt":$n[0].Boolean,"fg":"Ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_Ended","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"Ended"},"fn":"Ended"},{"a":2,"n":"MaxStep","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_MaxStep","t":8,"rt":$n[0].Int32,"fg":"MaxStep","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"MaxStep"},{"a":2,"n":"ComicBgFade","t":4,"rt":$n[0].Single,"sn":"ComicBgFade","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Comic (CutScene g\u1ed1c)")],"a":2,"n":"ComicBlockTime","t":4,"rt":$n[0].Single,"sn":"ComicBlockTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ComicChatDelays","t":4,"rt":$n[0].Array.type(System.Single),"sn":"ComicChatDelays"},{"a":2,"n":"ComicChatPop","t":4,"rt":$n[0].Single,"sn":"ComicChatPop","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ComicEndDelay","t":4,"rt":$n[0].Single,"sn":"ComicEndDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Progress (UI gi\u1eef nguy\u00ean)")],"a":2,"n":"CurrentStepText","t":4,"rt":$n[5].Text,"sn":"CurrentStepText"},{"at":[new UnityEngine.HeaderAttribute("Sound")],"a":2,"n":"DefaultPickupSfx","t":4,"rt":$n[2].AudioClip,"sn":"DefaultPickupSfx"},{"a":2,"n":"DragLayer","t":4,"rt":$n[2].RectTransform,"sn":"DragLayer"},{"a":2,"n":"FailDelay","t":4,"rt":$n[0].Single,"sn":"FailDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"FailFrame","t":4,"rt":$n[2].GameObject,"sn":"FailFrame"},{"a":2,"n":"FillSliderByProgress","t":4,"rt":$n[0].Boolean,"sn":"FillSliderByProgress","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Hand","t":4,"rt":$n[2].RectTransform,"sn":"Hand"},{"at":[new UnityEngine.HeaderAttribute("Hint / Tutorial")],"a":2,"n":"HintButton","t":4,"rt":$n[5].Button,"sn":"HintButton"},{"a":2,"n":"HintCount","t":4,"rt":$n[0].Int32,"sn":"HintCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"HintCountText","t":4,"rt":$n[5].Text,"sn":"HintCountText"},{"a":2,"n":"Ins","is":true,"t":4,"rt":CrushGameController,"sn":"Ins"},{"a":2,"n":"Items","t":4,"rt":$n[1].List$1(CrushItem),"sn":"Items"},{"a":2,"n":"Lee","t":4,"rt":$n[4].SkeletonGraphic,"sn":"Lee"},{"at":[new UnityEngine.HeaderAttribute("Level")],"a":2,"n":"LevelRoot","t":4,"rt":$n[2].RectTransform,"sn":"LevelRoot"},{"a":2,"n":"MaxStepText","t":4,"rt":$n[5].Text,"sn":"MaxStepText"},{"at":[new UnityEngine.HeaderAttribute("Nh\u00e2n v\u1eadt")],"a":2,"n":"Minjun","t":4,"rt":$n[4].SkeletonGraphic,"sn":"Minjun"},{"a":2,"n":"ReactLockTime","t":4,"rt":$n[0].Single,"sn":"ReactLockTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ReturnTime","t":4,"rt":$n[0].Single,"sn":"ReturnTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"SleepyBoy","t":4,"rt":$n[4].SkeletonGraphic,"sn":"SleepyBoy"},{"a":2,"n":"Slider","t":4,"rt":$n[5].Slider,"sn":"Slider"},{"a":2,"n":"TutorialItemIndex","t":4,"rt":$n[0].Int32,"sn":"TutorialItemIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.HeaderAttribute("End")],"a":2,"n":"WinFrame","t":4,"rt":$n[2].GameObject,"sn":"WinFrame"},{"a":1,"n":"animEndTime","t":4,"rt":$n[0].Single,"sn":"animEndTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"animRoutines","t":4,"rt":$n[1].Dictionary$2(Spine.Unity.SkeletonGraphic,UnityEngine.Coroutine),"sn":"animRoutines","ro":true},{"a":1,"n":"dragOffset","t":4,"rt":$n[2].Vector3,"sn":"dragOffset"},{"a":1,"n":"dragging","t":4,"rt":CrushItem,"sn":"dragging"},{"a":1,"n":"guideItem","t":4,"rt":CrushItem,"sn":"guideItem"},{"a":1,"n":"handMode","t":4,"rt":CrushGameController.HandMode,"sn":"handMode","box":function ($v) { return Bridge.box($v, CrushGameController.HandMode, System.Enum.toStringFn(CrushGameController.HandMode));}},{"a":1,"n":"handSeq","t":4,"rt":$n[6].Sequence,"sn":"handSeq"},{"a":1,"n":"hiddenSlots","t":4,"rt":$n[1].Dictionary$2(Spine.Unity.SkeletonGraphic,System.String),"sn":"hiddenSlots","ro":true},{"a":1,"n":"lockUntil","t":4,"rt":$n[0].Single,"sn":"lockUntil","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"pointerData","t":4,"rt":$n[7].PointerEventData,"sn":"pointerData"},{"a":1,"n":"rayResults","t":4,"rt":$n[1].List$1(UnityEngine.EventSystems.RaycastResult),"sn":"rayResults","ro":true},{"a":2,"n":"OnGameEnd","t":2,"ad":{"a":2,"n":"add_OnGameEnd","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"addOnGameEnd","rt":$n[0].Void,"p":[Function]},"r":{"a":2,"n":"remove_OnGameEnd","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"removeOnGameEnd","rt":$n[0].Void,"p":[Function]}},{"a":2,"n":"OnStepDone","t":2,"ad":{"a":2,"n":"add_OnStepDone","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"addOnStepDone","rt":$n[0].Void,"p":[Function]},"r":{"a":2,"n":"remove_OnStepDone","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"removeOnStepDone","rt":$n[0].Void,"p":[Function]}},{"a":1,"backing":true,"n":"<CurrentStep>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"CurrentStep","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"backing":true,"n":"<Ended>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"Ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}}]}; }, $n);
+    $m("CrushGameController", function () { return {"nested":[CrushGameController.HandMode],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"AnimDuration","is":true,"t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"anim","pt":$n[0].String,"ps":1}],"sn":"AnimDuration","rt":$n[0].Single,"p":[$n[4].SkeletonGraphic,$n[0].String],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ApplyHiddenSlot","t":8,"pi":[{"n":"anim","pt":$n[4].ISkeletonAnimation,"ps":0}],"sn":"ApplyHiddenSlot","rt":$n[0].Void,"p":[$n[4].ISkeletonAnimation]},{"ov":true,"a":3,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"BeginDrag","t":8,"pi":[{"n":"item","pt":CrushItem,"ps":0}],"sn":"BeginDrag","rt":$n[0].Void,"p":[CrushItem]},{"a":1,"n":"ClickCTA","t":8,"sn":"ClickCTA","rt":$n[0].Void},{"a":1,"n":"CompleteItem","t":8,"pi":[{"n":"item","pt":CrushItem,"ps":0}],"sn":"CompleteItem","rt":$n[0].Void,"p":[CrushItem]},{"a":1,"n":"EndRoutine","t":8,"pi":[{"n":"win","pt":$n[0].Boolean,"ps":0}],"sn":"EndRoutine","rt":$n[3].IEnumerator,"p":[$n[0].Boolean]},{"a":1,"n":"ExtendAnimEnd","t":8,"pi":[{"n":"t","pt":$n[0].Single,"ps":0}],"sn":"ExtendAnimEnd","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"FirstAvailable","t":8,"sn":"FirstAvailable","rt":CrushItem},{"a":1,"n":"HideHand","t":8,"sn":"HideHand","rt":$n[0].Void},{"a":1,"n":"HideSlot","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"slotName","pt":$n[0].String,"ps":1}],"sn":"HideSlot","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic,$n[0].String]},{"a":1,"n":"KillHand","t":8,"sn":"KillHand","rt":$n[0].Void},{"a":1,"n":"MoveDrag","t":8,"sn":"MoveDrag","rt":$n[0].Void},{"ov":true,"a":3,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":2,"n":"OnHintClick","t":8,"sn":"OnHintClick","rt":$n[0].Void},{"a":1,"n":"PlayClip","t":8,"pi":[{"n":"clip","pt":$n[2].AudioClip,"ps":0}],"sn":"PlayClip","rt":$n[0].Void,"p":[$n[2].AudioClip]},{"a":1,"n":"PlayDelayed","t":8,"pi":[{"n":"clip","pt":$n[2].AudioClip,"ps":0},{"n":"delay","pt":$n[0].Single,"ps":1}],"sn":"PlayDelayed","rt":$n[3].IEnumerator,"p":[$n[2].AudioClip,$n[0].Single]},{"a":1,"n":"PlayHandOn","t":8,"pi":[{"n":"item","pt":CrushItem,"ps":0}],"sn":"PlayHandOn","rt":$n[0].Void,"p":[CrushItem]},{"a":1,"n":"PlaySfx","t":8,"pi":[{"n":"list","pt":$n[1].List$1(CrushSfx),"ps":0}],"sn":"PlaySfx","rt":$n[0].Void,"p":[$n[1].List$1(CrushSfx)]},{"a":1,"n":"PlayTimed","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"delay","pt":$n[0].Single,"ps":1},{"n":"anim","pt":$n[0].String,"ps":2},{"n":"duration","pt":$n[0].Single,"ps":3},{"n":"next","pt":$n[0].String,"ps":4}],"sn":"PlayTimed","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic,$n[0].Single,$n[0].String,$n[0].Single,$n[0].String]},{"a":1,"n":"PointerDown","t":8,"sn":"PointerDown","rt":$n[0].Void},{"a":1,"n":"PointerUp","t":8,"sn":"PointerUp","rt":$n[0].Void},{"a":1,"n":"RaycastItem","t":8,"pi":[{"n":"screenPos","pt":$n[2].Vector2,"ps":0}],"sn":"RaycastItem","rt":CrushItem,"p":[$n[2].Vector2]},{"a":1,"n":"ReturnItem","t":8,"pi":[{"n":"item","pt":CrushItem,"ps":0}],"sn":"ReturnItem","rt":$n[0].Void,"p":[CrushItem]},{"a":1,"n":"SetAnim","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"anim","pt":$n[0].String,"ps":1},{"n":"loop","pt":$n[0].Boolean,"ps":2}],"sn":"SetAnim","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic,$n[0].String,$n[0].Boolean]},{"a":1,"n":"ShowSlot","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0}],"sn":"ShowSlot","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic]},{"a":1,"n":"ShowTutorial","t":8,"sn":"ShowTutorial","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"StopAnimRoutine","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0}],"sn":"StopAnimRoutine","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic]},{"ov":true,"a":2,"n":"TimeUp","t":8,"sn":"TimeUp","rt":$n[0].Void},{"a":1,"n":"TimedAnim","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"delay","pt":$n[0].Single,"ps":1},{"n":"anim","pt":$n[0].String,"ps":2},{"n":"duration","pt":$n[0].Single,"ps":3},{"n":"next","pt":$n[0].String,"ps":4}],"sn":"TimedAnim","rt":$n[3].IEnumerator,"p":[$n[4].SkeletonGraphic,$n[0].Single,$n[0].String,$n[0].Single,$n[0].String]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"UpdateHintUI","t":8,"sn":"UpdateHintUI","rt":$n[0].Void},{"a":1,"n":"UpdateProgressUI","t":8,"sn":"UpdateProgressUI","rt":$n[0].Void},{"a":2,"n":"CurrentStep","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_CurrentStep","t":8,"rt":$n[0].Int32,"fg":"CurrentStep","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_CurrentStep","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"CurrentStep"},"fn":"CurrentStep"},{"a":2,"n":"Ended","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Ended","t":8,"rt":$n[0].Boolean,"fg":"Ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_Ended","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"Ended"},"fn":"Ended"},{"a":2,"n":"MaxStep","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_MaxStep","t":8,"rt":$n[0].Int32,"fg":"MaxStep","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"MaxStep"},{"at":[new UnityEngine.HeaderAttribute("Progress (UI gi\u1eef nguy\u00ean)")],"a":2,"n":"CurrentStepText","t":4,"rt":$n[5].Text,"sn":"CurrentStepText"},{"at":[new UnityEngine.HeaderAttribute("Sound")],"a":2,"n":"DefaultPickupSfx","t":4,"rt":$n[2].AudioClip,"sn":"DefaultPickupSfx"},{"a":2,"n":"DragLayer","t":4,"rt":$n[2].RectTransform,"sn":"DragLayer"},{"a":2,"n":"FailDelay","t":4,"rt":$n[0].Single,"sn":"FailDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"FailFrame","t":4,"rt":$n[2].GameObject,"sn":"FailFrame"},{"a":2,"n":"FillSliderByProgress","t":4,"rt":$n[0].Boolean,"sn":"FillSliderByProgress","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Hand","t":4,"rt":$n[2].RectTransform,"sn":"Hand"},{"at":[new UnityEngine.HeaderAttribute("Hint / Tutorial")],"a":2,"n":"HintButton","t":4,"rt":$n[5].Button,"sn":"HintButton"},{"a":2,"n":"HintCount","t":4,"rt":$n[0].Int32,"sn":"HintCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"HintCountText","t":4,"rt":$n[5].Text,"sn":"HintCountText"},{"a":2,"n":"Ins","is":true,"t":4,"rt":CrushGameController,"sn":"Ins"},{"a":2,"n":"Items","t":4,"rt":$n[1].List$1(CrushItem),"sn":"Items"},{"a":2,"n":"Lee","t":4,"rt":$n[4].SkeletonGraphic,"sn":"Lee"},{"at":[new UnityEngine.HeaderAttribute("Level")],"a":2,"n":"LevelRoot","t":4,"rt":$n[2].RectTransform,"sn":"LevelRoot"},{"a":2,"n":"MaxStepText","t":4,"rt":$n[5].Text,"sn":"MaxStepText"},{"at":[new UnityEngine.HeaderAttribute("Nh\u00e2n v\u1eadt")],"a":2,"n":"Minjun","t":4,"rt":$n[4].SkeletonGraphic,"sn":"Minjun"},{"a":2,"n":"ReactLockTime","t":4,"rt":$n[0].Single,"sn":"ReactLockTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ReturnTime","t":4,"rt":$n[0].Single,"sn":"ReturnTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"SleepyBoy","t":4,"rt":$n[4].SkeletonGraphic,"sn":"SleepyBoy"},{"a":2,"n":"Slider","t":4,"rt":$n[5].Slider,"sn":"Slider"},{"a":2,"n":"TutorialItemIndex","t":4,"rt":$n[0].Int32,"sn":"TutorialItemIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.HeaderAttribute("End")],"a":2,"n":"WinFrame","t":4,"rt":$n[2].GameObject,"sn":"WinFrame"},{"a":1,"n":"animEndTime","t":4,"rt":$n[0].Single,"sn":"animEndTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"animRoutines","t":4,"rt":$n[1].Dictionary$2(Spine.Unity.SkeletonGraphic,UnityEngine.Coroutine),"sn":"animRoutines","ro":true},{"a":1,"n":"dragOffset","t":4,"rt":$n[2].Vector3,"sn":"dragOffset"},{"a":1,"n":"dragging","t":4,"rt":CrushItem,"sn":"dragging"},{"a":1,"n":"guideItem","t":4,"rt":CrushItem,"sn":"guideItem"},{"a":1,"n":"handMode","t":4,"rt":CrushGameController.HandMode,"sn":"handMode","box":function ($v) { return Bridge.box($v, CrushGameController.HandMode, System.Enum.toStringFn(CrushGameController.HandMode));}},{"a":1,"n":"handSeq","t":4,"rt":$n[6].Sequence,"sn":"handSeq"},{"a":1,"n":"hiddenSlots","t":4,"rt":$n[1].Dictionary$2(Spine.Unity.SkeletonGraphic,System.String),"sn":"hiddenSlots","ro":true},{"a":1,"n":"lockUntil","t":4,"rt":$n[0].Single,"sn":"lockUntil","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"pointerData","t":4,"rt":$n[7].PointerEventData,"sn":"pointerData"},{"a":1,"n":"rayResults","t":4,"rt":$n[1].List$1(UnityEngine.EventSystems.RaycastResult),"sn":"rayResults","ro":true},{"a":1,"backing":true,"n":"<CurrentStep>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"CurrentStep","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"backing":true,"n":"<Ended>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"Ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}}]}; }, $n);
     /*CrushGameController end.*/
 
     /*CrushGameController+HandMode start.*/
     $m("CrushGameController.HandMode", function () { return {"td":CrushGameController,"att":259,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Guide","is":true,"t":4,"rt":CrushGameController.HandMode,"sn":"Guide","box":function ($v) { return Bridge.box($v, CrushGameController.HandMode, System.Enum.toStringFn(CrushGameController.HandMode));}},{"a":2,"n":"None","is":true,"t":4,"rt":CrushGameController.HandMode,"sn":"None","box":function ($v) { return Bridge.box($v, CrushGameController.HandMode, System.Enum.toStringFn(CrushGameController.HandMode));}},{"a":2,"n":"Tutorial","is":true,"t":4,"rt":CrushGameController.HandMode,"sn":"Tutorial","box":function ($v) { return Bridge.box($v, CrushGameController.HandMode, System.Enum.toStringFn(CrushGameController.HandMode));}}]}; }, $n);
     /*CrushGameController+HandMode end.*/
-
-    /*CrushGameController+ComicBlock start.*/
-    $m("CrushGameController.ComicBlock", function () { return {"td":CrushGameController,"att":1048579,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Background","t":4,"rt":$n[5].Image,"sn":"Background"},{"a":2,"n":"BgAlpha","t":4,"rt":$n[0].Single,"sn":"BgAlpha","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ChatScales","t":4,"rt":$n[1].List$1(UnityEngine.Vector3),"sn":"ChatScales"},{"a":2,"n":"Chats","t":4,"rt":$n[1].List$1(UnityEngine.Transform),"sn":"Chats"},{"a":2,"n":"Go","t":4,"rt":$n[2].GameObject,"sn":"Go"}]}; }, $n);
-    /*CrushGameController+ComicBlock end.*/
 
     /*CrushItem start.*/
     $m("CrushItem", function () { return {"att":1056769,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Available","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Available","t":8,"rt":$n[0].Boolean,"fg":"Available","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Available"},{"a":2,"n":"BoyWake","t":4,"rt":$n[0].Boolean,"sn":"BoyWake","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"DisableOnDone","t":4,"rt":$n[1].List$1(UnityEngine.GameObject),"sn":"DisableOnDone"},{"a":2,"n":"Done","t":4,"rt":$n[0].Boolean,"sn":"Done","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"DoneSfx","t":4,"rt":$n[1].List$1(CrushSfx),"sn":"DoneSfx"},{"a":2,"n":"Drag","t":4,"rt":$n[2].RectTransform,"sn":"Drag"},{"a":2,"n":"DragImage","t":4,"rt":$n[2].GameObject,"sn":"DragImage"},{"a":2,"n":"EnableOnDone","t":4,"rt":$n[1].List$1(UnityEngine.GameObject),"sn":"EnableOnDone"},{"at":[new UnityEngine.HeaderAttribute("Khi nh\u1ea5c \u0111\u1ed3 l\u00ean")],"a":2,"n":"HideWhileDrag","t":4,"rt":$n[2].GameObject,"sn":"HideWhileDrag"},{"a":2,"n":"IsTap","t":4,"rt":$n[0].Boolean,"sn":"IsTap","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"LeeFinalAnim","t":4,"rt":$n[0].String,"sn":"LeeFinalAnim"},{"a":2,"n":"LeeLaugh","t":4,"rt":$n[0].Boolean,"sn":"LeeLaugh","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.HeaderAttribute("Khi ho\u00e0n th\u00e0nh")],"a":2,"n":"MinjunAnim","t":4,"rt":$n[0].String,"sn":"MinjunAnim"},{"a":2,"n":"MinjunAnimTime","t":4,"rt":$n[0].Single,"sn":"MinjunAnimTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"Name","t":4,"rt":$n[0].String,"sn":"Name"},{"a":2,"n":"PickupAnim","t":4,"rt":$n[0].String,"sn":"PickupAnim"},{"a":2,"n":"PickupSfx","t":4,"rt":$n[1].List$1(CrushSfx),"sn":"PickupSfx"},{"a":2,"n":"PickupSkeleton","t":4,"rt":$n[4].SkeletonGraphic,"sn":"PickupSkeleton"},{"a":2,"n":"RestoreAnim","t":4,"rt":$n[0].String,"sn":"RestoreAnim"},{"a":2,"n":"SlotName","t":4,"rt":$n[0].String,"sn":"SlotName"},{"a":2,"n":"SlotSkeleton","t":4,"rt":$n[4].SkeletonGraphic,"sn":"SlotSkeleton"},{"a":2,"n":"StartParent","t":4,"rt":$n[2].Transform,"sn":"StartParent"},{"a":2,"n":"StartPos","t":4,"rt":$n[2].Vector3,"sn":"StartPos"},{"a":2,"n":"StartSibling","t":4,"rt":$n[0].Int32,"sn":"StartSibling","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"Target","t":4,"rt":$n[2].RectTransform,"sn":"Target"}]}; }, $n);
@@ -54418,6 +55325,30 @@ if ( TRACE ) { TRACE( "Spine.PhysicsConstraintWindTimeline#Global", this ); }
     /*CrushSfx start.*/
     $m("CrushSfx", function () { return {"att":1056769,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Clip","t":4,"rt":$n[2].AudioClip,"sn":"Clip"},{"a":2,"n":"Delay","t":4,"rt":$n[0].Single,"sn":"Delay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
     /*CrushSfx end.*/
+
+    /*FocusGameController start.*/
+    $m("FocusGameController", function () { return {"nested":[FocusGameController.HandMode],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"ov":true,"a":3,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"BeginDrag","t":8,"pi":[{"n":"step","pt":FocusStep,"ps":0}],"sn":"BeginDrag","rt":$n[0].Void,"p":[FocusStep]},{"a":1,"n":"CompleteStep","t":8,"pi":[{"n":"step","pt":FocusStep,"ps":0}],"sn":"CompleteStep","rt":$n[0].Void,"p":[FocusStep]},{"a":1,"n":"EndRoutine","t":8,"pi":[{"n":"win","pt":$n[0].Boolean,"ps":0}],"sn":"EndRoutine","rt":$n[3].IEnumerator,"p":[$n[0].Boolean]},{"a":1,"n":"FirstAvailable","t":8,"sn":"FirstAvailable","rt":FocusStep},{"a":1,"n":"HideHand","t":8,"sn":"HideHand","rt":$n[0].Void},{"a":1,"n":"KillHand","t":8,"sn":"KillHand","rt":$n[0].Void},{"a":1,"n":"MoveDrag","t":8,"sn":"MoveDrag","rt":$n[0].Void},{"ov":true,"a":3,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":2,"n":"OnHintClick","t":8,"sn":"OnHintClick","rt":$n[0].Void},{"a":1,"n":"PlayClip","t":8,"pi":[{"n":"clip","pt":$n[2].AudioClip,"ps":0}],"sn":"PlayClip","rt":$n[0].Void,"p":[$n[2].AudioClip]},{"a":1,"n":"PlayDelayed","t":8,"pi":[{"n":"clip","pt":$n[2].AudioClip,"ps":0},{"n":"delay","pt":$n[0].Single,"ps":1}],"sn":"PlayDelayed","rt":$n[3].IEnumerator,"p":[$n[2].AudioClip,$n[0].Single]},{"a":1,"n":"PlayHandOn","t":8,"pi":[{"n":"step","pt":FocusStep,"ps":0}],"sn":"PlayHandOn","rt":$n[0].Void,"p":[FocusStep]},{"a":1,"n":"PlaySfx","t":8,"pi":[{"n":"list","pt":$n[1].List$1(FocusSfx),"ps":0}],"sn":"PlaySfx","rt":$n[0].Void,"p":[$n[1].List$1(FocusSfx)]},{"a":1,"n":"PlayTimed","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"anim","pt":$n[0].String,"ps":1},{"n":"duration","pt":$n[0].Single,"ps":2},{"n":"next","pt":$n[0].String,"ps":3}],"sn":"PlayTimed","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic,$n[0].String,$n[0].Single,$n[0].String]},{"a":1,"n":"PointerDown","t":8,"sn":"PointerDown","rt":$n[0].Void},{"a":1,"n":"PointerUp","t":8,"sn":"PointerUp","rt":$n[0].Void},{"a":1,"n":"RaycastStep","t":8,"pi":[{"n":"screenPos","pt":$n[2].Vector2,"ps":0}],"sn":"RaycastStep","rt":FocusStep,"p":[$n[2].Vector2]},{"a":1,"n":"ReturnStep","t":8,"pi":[{"n":"step","pt":FocusStep,"ps":0}],"sn":"ReturnStep","rt":$n[0].Void,"p":[FocusStep]},{"a":1,"n":"SetSkin","is":true,"t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"skin","pt":$n[0].String,"ps":1}],"sn":"SetSkin","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic,$n[0].String]},{"a":1,"n":"ShowTutorial","t":8,"sn":"ShowTutorial","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"StopAnimRoutine","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0}],"sn":"StopAnimRoutine","rt":$n[0].Void,"p":[$n[4].SkeletonGraphic]},{"ov":true,"a":2,"n":"TimeUp","t":8,"sn":"TimeUp","rt":$n[0].Void},{"a":1,"n":"TimedAnim","t":8,"pi":[{"n":"sg","pt":$n[4].SkeletonGraphic,"ps":0},{"n":"anim","pt":$n[0].String,"ps":1},{"n":"duration","pt":$n[0].Single,"ps":2},{"n":"next","pt":$n[0].String,"ps":3}],"sn":"TimedAnim","rt":$n[3].IEnumerator,"p":[$n[4].SkeletonGraphic,$n[0].String,$n[0].Single,$n[0].String]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"UpdateHintUI","t":8,"sn":"UpdateHintUI","rt":$n[0].Void},{"a":1,"n":"UpdateProgressUI","t":8,"sn":"UpdateProgressUI","rt":$n[0].Void},{"a":2,"n":"CurrentStep","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_CurrentStep","t":8,"rt":$n[0].Int32,"fg":"CurrentStep","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_CurrentStep","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"CurrentStep"},"fn":"CurrentStep"},{"a":2,"n":"Ended","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Ended","t":8,"rt":$n[0].Boolean,"fg":"Ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_Ended","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"Ended"},"fn":"Ended"},{"a":2,"n":"MaxStep","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_MaxStep","t":8,"rt":$n[0].Int32,"fg":"MaxStep","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"MaxStep"},{"at":[new UnityEngine.HeaderAttribute("Progress (UI gi\u1eef nguy\u00ean)")],"a":2,"n":"CurrentStepText","t":4,"rt":$n[5].Text,"sn":"CurrentStepText"},{"at":[new UnityEngine.HeaderAttribute("Sound")],"a":2,"n":"DefaultPickupSfx","t":4,"rt":$n[2].AudioClip,"sn":"DefaultPickupSfx"},{"a":2,"n":"DragLayer","t":4,"rt":$n[2].RectTransform,"sn":"DragLayer"},{"a":2,"n":"FailDelay","t":4,"rt":$n[0].Single,"sn":"FailDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"FailFrame","t":4,"rt":$n[2].GameObject,"sn":"FailFrame"},{"a":2,"n":"FillSliderByProgress","t":4,"rt":$n[0].Boolean,"sn":"FillSliderByProgress","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Hand","t":4,"rt":$n[2].RectTransform,"sn":"Hand"},{"at":[new UnityEngine.HeaderAttribute("Hint / Tutorial")],"a":2,"n":"HintButton","t":4,"rt":$n[5].Button,"sn":"HintButton"},{"a":2,"n":"HintCount","t":4,"rt":$n[0].Int32,"sn":"HintCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"HintCountText","t":4,"rt":$n[5].Text,"sn":"HintCountText"},{"at":[new UnityEngine.HeaderAttribute("Level")],"a":2,"n":"LevelRoot","t":4,"rt":$n[2].RectTransform,"sn":"LevelRoot"},{"a":2,"n":"MaxStepText","t":4,"rt":$n[5].Text,"sn":"MaxStepText"},{"a":2,"n":"ReactLockTime","t":4,"rt":$n[0].Single,"sn":"ReactLockTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ReturnTime","t":4,"rt":$n[0].Single,"sn":"ReturnTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"Slider","t":4,"rt":$n[5].Slider,"sn":"Slider"},{"a":2,"n":"Steps","t":4,"rt":$n[1].List$1(FocusStep),"sn":"Steps"},{"a":2,"n":"TutorialStepIndex","t":4,"rt":$n[0].Int32,"sn":"TutorialStepIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"WinDelay","t":4,"rt":$n[0].Single,"sn":"WinDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("End")],"a":2,"n":"WinFrame","t":4,"rt":$n[2].GameObject,"sn":"WinFrame"},{"a":1,"n":"animRoutines","t":4,"rt":$n[1].Dictionary$2(Spine.Unity.SkeletonGraphic,UnityEngine.Coroutine),"sn":"animRoutines","ro":true},{"a":1,"n":"dragOffset","t":4,"rt":$n[2].Vector3,"sn":"dragOffset"},{"a":1,"n":"dragging","t":4,"rt":FocusStep,"sn":"dragging"},{"a":1,"n":"guideStep","t":4,"rt":FocusStep,"sn":"guideStep"},{"a":1,"n":"handMode","t":4,"rt":FocusGameController.HandMode,"sn":"handMode","box":function ($v) { return Bridge.box($v, FocusGameController.HandMode, System.Enum.toStringFn(FocusGameController.HandMode));}},{"a":1,"n":"handSeq","t":4,"rt":$n[6].Sequence,"sn":"handSeq"},{"a":1,"n":"lockUntil","t":4,"rt":$n[0].Single,"sn":"lockUntil","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"pointerData","t":4,"rt":$n[7].PointerEventData,"sn":"pointerData"},{"a":1,"n":"rayResults","t":4,"rt":$n[1].List$1(UnityEngine.EventSystems.RaycastResult),"sn":"rayResults","ro":true},{"a":1,"backing":true,"n":"<CurrentStep>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"CurrentStep","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"backing":true,"n":"<Ended>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"Ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}}]}; }, $n);
+    /*FocusGameController end.*/
+
+    /*FocusGameController+HandMode start.*/
+    $m("FocusGameController.HandMode", function () { return {"td":FocusGameController,"att":259,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Guide","is":true,"t":4,"rt":FocusGameController.HandMode,"sn":"Guide","box":function ($v) { return Bridge.box($v, FocusGameController.HandMode, System.Enum.toStringFn(FocusGameController.HandMode));}},{"a":2,"n":"None","is":true,"t":4,"rt":FocusGameController.HandMode,"sn":"None","box":function ($v) { return Bridge.box($v, FocusGameController.HandMode, System.Enum.toStringFn(FocusGameController.HandMode));}},{"a":2,"n":"Tutorial","is":true,"t":4,"rt":FocusGameController.HandMode,"sn":"Tutorial","box":function ($v) { return Bridge.box($v, FocusGameController.HandMode, System.Enum.toStringFn(FocusGameController.HandMode));}}]}; }, $n);
+    /*FocusGameController+HandMode end.*/
+
+    /*FocusStep start.*/
+    $m("FocusStep", function () { return {"att":1056769,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Available","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Available","t":8,"rt":$n[0].Boolean,"fg":"Available","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Available"},{"a":2,"n":"AnimsOnDone","t":4,"rt":$n[1].List$1(FocusAnim),"sn":"AnimsOnDone"},{"a":2,"n":"DisableOnDone","t":4,"rt":$n[1].List$1(UnityEngine.GameObject),"sn":"DisableOnDone"},{"a":2,"n":"Done","t":4,"rt":$n[0].Boolean,"sn":"Done","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"DoneSfx","t":4,"rt":$n[1].List$1(FocusSfx),"sn":"DoneSfx"},{"a":2,"n":"Drag","t":4,"rt":$n[2].RectTransform,"sn":"Drag"},{"at":[new UnityEngine.HeaderAttribute("Khi nh\u1ea5c \u0111\u1ed3 l\u00ean (\u0111\u1ed3 \u0111ang n\u1eb1m tr\u00ean nh\u00e2n v\u1eadt)")],"a":2,"n":"DragImage","t":4,"rt":$n[2].GameObject,"sn":"DragImage"},{"at":[new UnityEngine.HeaderAttribute("Khi ho\u00e0n th\u00e0nh")],"a":2,"n":"EnableOnDone","t":4,"rt":$n[1].List$1(UnityEngine.GameObject),"sn":"EnableOnDone"},{"a":2,"n":"IsTap","t":4,"rt":$n[0].Boolean,"sn":"IsTap","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Name","t":4,"rt":$n[0].String,"sn":"Name"},{"a":2,"n":"PickupSkeleton","t":4,"rt":$n[4].SkeletonGraphic,"sn":"PickupSkeleton"},{"a":2,"n":"PickupSkin","t":4,"rt":$n[0].String,"sn":"PickupSkin"},{"a":2,"n":"ReturnSkin","t":4,"rt":$n[0].String,"sn":"ReturnSkin"},{"a":2,"n":"SkinsOnDone","t":4,"rt":$n[1].List$1(FocusSkin),"sn":"SkinsOnDone"},{"a":2,"n":"StartParent","t":4,"rt":$n[2].Transform,"sn":"StartParent"},{"a":2,"n":"StartPos","t":4,"rt":$n[2].Vector3,"sn":"StartPos"},{"a":2,"n":"StartSibling","t":4,"rt":$n[0].Int32,"sn":"StartSibling","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"Target","t":4,"rt":$n[2].RectTransform,"sn":"Target"}]}; }, $n);
+    /*FocusStep end.*/
+
+    /*FocusSkin start.*/
+    $m("FocusSkin", function () { return {"att":1056769,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Skeleton","t":4,"rt":$n[4].SkeletonGraphic,"sn":"Skeleton"},{"a":2,"n":"Skin","t":4,"rt":$n[0].String,"sn":"Skin"}]}; }, $n);
+    /*FocusSkin end.*/
+
+    /*FocusAnim start.*/
+    $m("FocusAnim", function () { return {"att":1056769,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Anim","t":4,"rt":$n[0].String,"sn":"Anim"},{"a":2,"n":"Next","t":4,"rt":$n[0].String,"sn":"Next"},{"a":2,"n":"Skeleton","t":4,"rt":$n[4].SkeletonGraphic,"sn":"Skeleton"},{"a":2,"n":"Time","t":4,"rt":$n[0].Single,"sn":"Time","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*FocusAnim end.*/
+
+    /*FocusSfx start.*/
+    $m("FocusSfx", function () { return {"att":1056769,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Clip","t":4,"rt":$n[2].AudioClip,"sn":"Clip"},{"a":2,"n":"Delay","t":4,"rt":$n[0].Single,"sn":"Delay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*FocusSfx end.*/
 
     /*GameController start.*/
     $m("GameController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"ActiveSub","t":8,"sn":"ActiveSub","rt":$n[3].IEnumerator},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":2,"n":"Complete","t":8,"sn":"Complete","rt":$n[0].Void},{"a":1,"n":"CreateIns","t":8,"sn":"CreateIns","rt":$n[0].Void},{"a":1,"n":"EndAfterTime","t":8,"sn":"EndAfterTime","rt":$n[3].IEnumerator},{"a":1,"n":"Fail","t":8,"sn":"Fail","rt":$n[0].Void},{"a":1,"n":"InitSkeletonMap","t":8,"sn":"InitSkeletonMap","rt":$n[0].Void},{"a":1,"n":"InitSubMap","t":8,"sn":"InitSubMap","rt":$n[0].Void},{"a":2,"n":"LockPlay","t":8,"pi":[{"n":"isLock","pt":$n[0].Boolean,"ps":0}],"sn":"LockPlay","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":2,"n":"PlayAnimation","t":8,"pi":[{"n":"item","pt":$n[2].GameObject,"ps":0},{"n":"area","pt":$n[2].GameObject,"ps":1}],"sn":"PlayAnimation","rt":$n[0].Boolean,"p":[$n[2].GameObject,$n[2].GameObject],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"ShowFail","t":8,"sn":"ShowFail","rt":$n[0].Void},{"a":2,"n":"ShowSub","t":8,"pi":[{"n":"text","pt":$n[0].String,"ps":0}],"sn":"ShowSub","rt":$n[0].Void,"p":[$n[0].String]},{"a":1,"n":"ShowWin","t":8,"sn":"ShowWin","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":2,"n":"UpdateStep","t":8,"sn":"UpdateStep","rt":$n[0].Void},{"a":1,"n":"Win","t":8,"sn":"Win","rt":$n[0].Void},{"a":2,"n":"CompleteStep","t":4,"rt":Function,"sn":"CompleteStep"},{"a":2,"n":"Ins","is":true,"t":4,"rt":GameController,"sn":"Ins"},{"a":2,"n":"OnComplete","t":4,"rt":Function,"sn":"OnComplete"},{"a":2,"n":"OnFail","t":4,"rt":Function,"sn":"OnFail"},{"a":2,"n":"OnWin","t":4,"rt":Function,"sn":"OnWin"},{"a":2,"n":"SetLockPlay","t":4,"rt":Function,"sn":"SetLockPlay"},{"at":[new UnityEngine.HeaderAttribute("Progress"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"complete","t":4,"rt":$n[0].Boolean,"sn":"complete","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"currentStep","t":4,"rt":$n[0].Int32,"sn":"currentStep","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"currentStepText","t":4,"rt":$n[5].Text,"sn":"currentStepText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"delayEnd","t":4,"rt":$n[0].Single,"sn":"delayEnd","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"enemy1","t":4,"rt":$n[2].GameObject,"sn":"enemy1"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"enemy2","t":4,"rt":$n[2].GameObject,"sn":"enemy2"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"failSub","t":4,"rt":$n[0].String,"sn":"failSub"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"failcene","t":4,"rt":$n[2].GameObject,"sn":"failcene"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"itemStep","t":4,"rt":$n[1].List$1(UnityEngine.GameObject),"sn":"itemStep"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"maxStep","t":4,"rt":$n[0].Int32,"sn":"maxStep","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"maxStepText","t":4,"rt":$n[5].Text,"sn":"maxStepText"},{"a":1,"n":"skeletonMap","t":4,"rt":$n[1].Dictionary$2(UnityEngine.GameObject,AnimationController),"sn":"skeletonMap"},{"at":[new UnityEngine.HeaderAttribute("Skeleton"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"skeletons","t":4,"rt":$n[1].List$1(SkeletonMap),"sn":"skeletons"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"slider","t":4,"rt":$n[5].Slider,"sn":"slider"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"startSub","t":4,"rt":$n[0].String,"sn":"startSub"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"sub","t":4,"rt":$n[2].RectTransform,"sn":"sub"},{"a":1,"n":"subMap","t":4,"rt":$n[1].Dictionary$2(UnityEngine.GameObject,System.String),"sn":"subMap"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"subText","t":4,"rt":$n[5].Text,"sn":"subText"},{"at":[new UnityEngine.HeaderAttribute("Sub"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"subTime","t":4,"rt":$n[0].Single,"sn":"subTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"subs","t":4,"rt":$n[1].List$1(Sub),"sn":"subs"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"winScene","t":4,"rt":$n[2].GameObject,"sn":"winScene"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"winSub","t":4,"rt":$n[0].String,"sn":"winSub"}]}; }, $n);
@@ -54442,6 +55373,14 @@ if ( TRACE ) { TRACE( "Spine.PhysicsConstraintWindTimeline#Global", this ); }
     /*LayoutController start.*/
     $m("LayoutController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Fit","t":8,"sn":"Fit","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"CTA","t":4,"rt":$n[2].GameObject,"sn":"CTA"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hide","t":4,"rt":$n[0].Boolean,"sn":"hide","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}}]}; }, $n);
     /*LayoutController end.*/
+
+    /*LevelGameBase start.*/
+    $m("LevelGameBase", function () { return {"nested":[LevelGameBase.ComicBlock],"att":1048705,"a":2,"m":[{"a":3,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"v":true,"a":3,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"v":true,"a":3,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":3,"n":"PlayComic","t":8,"pi":[{"n":"blocks","pt":$n[1].List$1(LevelGameBase.ComicBlock),"ps":0}],"sn":"PlayComic","rt":$n[3].IEnumerator,"p":[$n[1].List$1(LevelGameBase.ComicBlock)]},{"a":1,"n":"PopChat","t":8,"pi":[{"n":"chat","pt":$n[2].Transform,"ps":0},{"n":"scale","pt":$n[2].Vector3,"ps":1},{"n":"delay","pt":$n[0].Single,"ps":2}],"sn":"PopChat","rt":$n[3].IEnumerator,"p":[$n[2].Transform,$n[2].Vector3,$n[0].Single]},{"a":3,"n":"PrepareComic","t":8,"pi":[{"n":"comic","pt":$n[2].Transform,"ps":0}],"sn":"PrepareComic","rt":$n[1].List$1(LevelGameBase.ComicBlock),"p":[$n[2].Transform]},{"a":3,"n":"RaiseGameEnd","t":8,"sn":"RaiseGameEnd","rt":$n[0].Void},{"a":3,"n":"RaiseStepDone","t":8,"sn":"RaiseStepDone","rt":$n[0].Void},{"a":3,"n":"SetAlpha","is":true,"t":8,"pi":[{"n":"g","pt":$n[5].Graphic,"ps":0},{"n":"a","pt":$n[0].Single,"ps":1}],"sn":"SetAlpha","rt":$n[0].Void,"p":[$n[5].Graphic,$n[0].Single]},{"a":3,"n":"ShowEndFrame","t":8,"pi":[{"n":"frame","pt":$n[2].GameObject,"ps":0},{"n":"win","pt":$n[0].Boolean,"ps":1}],"sn":"ShowEndFrame","rt":$n[3].IEnumerator,"p":[$n[2].GameObject,$n[0].Boolean]},{"ab":true,"a":2,"n":"TimeUp","t":8,"sn":"TimeUp","rt":$n[0].Void},{"a":2,"n":"ComicBgFade","t":4,"rt":$n[0].Single,"sn":"ComicBgFade","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Comic (CutScene g\u1ed1c)")],"a":2,"n":"ComicBlockTime","t":4,"rt":$n[0].Single,"sn":"ComicBlockTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ComicChatDelays","t":4,"rt":$n[0].Array.type(System.Single),"sn":"ComicChatDelays"},{"a":2,"n":"ComicChatPop","t":4,"rt":$n[0].Single,"sn":"ComicChatPop","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ComicEndDelay","t":4,"rt":$n[0].Single,"sn":"ComicEndDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"Current","is":true,"t":4,"rt":LevelGameBase,"sn":"Current"},{"a":2,"n":"OnGameEnd","t":2,"ad":{"a":2,"n":"add_OnGameEnd","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"addOnGameEnd","rt":$n[0].Void,"p":[Function]},"r":{"a":2,"n":"remove_OnGameEnd","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"removeOnGameEnd","rt":$n[0].Void,"p":[Function]}},{"a":2,"n":"OnStepDone","t":2,"ad":{"a":2,"n":"add_OnStepDone","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"addOnStepDone","rt":$n[0].Void,"p":[Function]},"r":{"a":2,"n":"remove_OnStepDone","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"removeOnStepDone","rt":$n[0].Void,"p":[Function]}}]}; }, $n);
+    /*LevelGameBase end.*/
+
+    /*LevelGameBase+ComicBlock start.*/
+    $m("LevelGameBase.ComicBlock", function () { return {"td":LevelGameBase,"att":1048580,"a":3,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Background","t":4,"rt":$n[5].Image,"sn":"Background"},{"a":2,"n":"BgAlpha","t":4,"rt":$n[0].Single,"sn":"BgAlpha","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ChatScales","t":4,"rt":$n[1].List$1(UnityEngine.Vector3),"sn":"ChatScales"},{"a":2,"n":"Chats","t":4,"rt":$n[1].List$1(UnityEngine.Transform),"sn":"Chats"},{"a":2,"n":"Go","t":4,"rt":$n[2].GameObject,"sn":"Go"}]}; }, $n);
+    /*LevelGameBase+ComicBlock end.*/
 
     /*LockController start.*/
     $m("LockController", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"CheckPassword","t":8,"sn":"CheckPassword","rt":$n[0].Void},{"a":1,"n":"Correct","t":8,"sn":"Correct","rt":$n[3].IEnumerator},{"a":1,"n":"HideLock","t":8,"sn":"HideLock","rt":$n[0].Void},{"a":1,"n":"InputNumber","t":8,"pi":[{"n":"number","pt":$n[0].String,"ps":0}],"sn":"InputNumber","rt":$n[0].Void,"p":[$n[0].String]},{"a":1,"n":"NotCorrect","t":8,"sn":"NotCorrect","rt":$n[3].IEnumerator},{"a":2,"n":"PlayAnimation","t":8,"pi":[{"n":"anims","pt":$n[1].List$1(Anim),"ps":0},{"n":"currentIndex","pt":$n[0].Int32,"ps":1},{"n":"IsShow","pt":$n[0].Boolean,"ps":2}],"sn":"PlayAnimation","rt":$n[0].Void,"p":[$n[1].List$1(Anim),$n[0].Int32,$n[0].Boolean]},{"a":1,"n":"Reset","t":8,"sn":"Reset","rt":$n[0].Void},{"a":1,"n":"ShowInput","t":8,"sn":"ShowInput","rt":$n[0].Void},{"a":1,"n":"ShowLock","t":8,"sn":"ShowLock","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"EMPTY_STRING","is":true,"t":4,"rt":$n[0].String,"sn":"EMPTY_STRING"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"activeArea","t":4,"rt":$n[2].GameObject,"sn":"activeArea"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"activeObject","t":4,"rt":$n[2].GameObject,"sn":"activeObject"},{"at":[new UnityEngine.HeaderAttribute("Input"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"charText","t":4,"rt":$n[1].List$1(UnityEngine.UI.Text),"sn":"charText"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"correctScene","t":4,"rt":$n[2].GameObject,"sn":"correctScene"},{"at":[new UnityEngine.HeaderAttribute("Control"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"delayHide","t":4,"rt":$n[0].Single,"sn":"delayHide","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hideAnim","t":4,"rt":$n[1].List$1(Anim),"sn":"hideAnim"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hideButton","t":4,"rt":$n[5].Button,"sn":"hideButton"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"inputButtons","t":4,"rt":$n[1].List$1(InputButton),"sn":"inputButtons"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"inputScene","t":4,"rt":$n[2].GameObject,"sn":"inputScene"},{"at":[new UnityEngine.HeaderAttribute("Skeleton"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"lockSkeleton","t":4,"rt":$n[4].SkeletonGraphic,"sn":"lockSkeleton"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"notCorrectScene","t":4,"rt":$n[2].GameObject,"sn":"notCorrectScene"},{"at":[new UnityEngine.HeaderAttribute("Password"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"password","t":4,"rt":$n[0].String,"sn":"password"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"showAnim","t":4,"rt":$n[1].List$1(Anim),"sn":"showAnim"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"showButton","t":4,"rt":$n[5].Button,"sn":"showButton"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"textScene","t":4,"rt":$n[2].GameObject,"sn":"textScene"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"userInput","t":4,"rt":$n[0].String,"sn":"userInput"}]}; }, $n);

@@ -43,8 +43,8 @@ public class LunaController : MonoBehaviour
     }
     void Start()
     {
-        CrushGameController.Ins.OnStepDone += UpdateCount;
-        CrushGameController.Ins.OnGameEnd += OnGameEnd;
+        LevelGameBase.Current.OnStepDone += UpdateCount;
+        LevelGameBase.Current.OnGameEnd += OnGameEnd;
         timer = StartCoroutine(EndGame());
     }
 
@@ -66,7 +66,7 @@ public class LunaController : MonoBehaviour
         time.text = "0";
         timer = null;
         ShowEndCard();
-        CrushGameController.Ins.TimeUp();
+        LevelGameBase.Current.TimeUp();
     }
     // Thắng/thua: dừng đồng hồ, báo Luna game kết thúc
     private void OnGameEnd()

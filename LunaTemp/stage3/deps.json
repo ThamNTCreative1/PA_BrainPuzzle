@@ -26,9 +26,11 @@
       "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/InteractController.cs",
       "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/AudioController.cs",
       "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Crush/CrushGameController.cs",
-      "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LunaController.cs",
-      "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Crush/CrushItem.cs",
+      "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LevelGameBase.cs",
+      "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Focus/FocusGameController.cs",
+      "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Focus/FocusStep.cs",
       "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/Spine/Runtime/spine-unity/Components/SkeletonGraphic.cs",
+      "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/Crush/CrushItem.cs",
       "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LockController.cs",
       "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/Spine/Runtime/spine-csharp/AnimationState.cs",
       "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/Spine/Runtime/spine-csharp/Triangulator.cs",
@@ -125,7 +127,8 @@
       "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/Spine/Runtime/spine-unity/Utility/YieldInstructions/WaitForSpineAnimationEnd.cs",
       "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/Spine/Runtime/spine-unity/Utility/YieldInstructions/WaitForSpineTrackEntryEnd.cs",
       "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/Spine/Runtime/spine-unity/Components/SkeletonRendererCustomMaterials/SkeletonGraphicCustomMaterials.cs",
-      "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/Spine/Runtime/spine-unity/Components/Internal/SkeletonSubmeshGraphic.cs"
+      "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/Spine/Runtime/spine-unity/Components/Internal/SkeletonSubmeshGraphic.cs",
+      "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LunaController.cs"
     ],
     [
       "D:/ProjectGitHub/PA_BrainPuzzle/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/DestroyOtherOnActive.cs"

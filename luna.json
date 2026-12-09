@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "5b44dfd2230fe054ca8da1b65d37e310",
     "applicationID": 44827,
-    "creativeName": "C1_2612_HuyNQ_TPBT_V01_NgocNDL",
+    "creativeName": "C1_2612_HuyNQ_TPBT_V02_NgocNDL",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -9357,6 +9357,26 @@
             {
                 "name": "Spine.Unity.IHasSkeletonRenderer",
                 "excluded": true
+            },
+            {
+                "name": "LevelGameBase.ComicBlock",
+                "excluded": true
+            },
+            {
+                "name": "FocusAnim",
+                "excluded": false
+            },
+            {
+                "name": "FocusGameController.HandMode",
+                "excluded": false
+            },
+            {
+                "name": "FocusSfx",
+                "excluded": false
+            },
+            {
+                "name": "FocusSkin",
+                "excluded": false
             }
         ],
         "unusedMethods": [
@@ -36969,23 +36989,7 @@
                         "excluded": false
                     },
                     {
-                        "name": "SetAlpha",
-                        "excluded": false
-                    },
-                    {
                         "name": "AnimDuration",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PrepareComic",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PlayComic",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PopChat",
                         "excluded": false
                     },
                     {
@@ -37101,11 +37105,187 @@
                 ]
             },
             {
-                "className": "CrushGameController.ComicBlock",
+                "className": "LevelGameBase",
                 "staticMethods": [],
                 "instanceMethods": [
                     {
+                        "name": "SetAlpha",
+                        "excluded": true
+                    },
+                    {
                         "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RaiseStepDone",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RaiseGameEnd",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowEndFrame",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PrepareComic",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PlayComic",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PopChat",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "FocusStep",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Available#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "FocusGameController",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "SetSkin",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MaxStep#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PointerDown",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RaycastStep",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BeginDrag",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MoveDrag",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PointerUp",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReturnStep",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CompleteStep",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateProgressUI",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TimeUp",
+                        "excluded": false
+                    },
+                    {
+                        "name": "EndRoutine",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowTutorial",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnHintClick",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateHintUI",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FirstAvailable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PlayHandOn",
+                        "excluded": false
+                    },
+                    {
+                        "name": "KillHand",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HideHand",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayTimed",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TimedAnim",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StopAnimRoutine",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlaySfx",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayDelayed",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PlayClip",
                         "excluded": false
                     }
                 ]
