@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "5b44dfd2230fe054ca8da1b65d37e310",
     "applicationID": 44827,
-    "creativeName": "C1_2612_HuyNQ_TPBT_V02_NgocNDL",
+    "creativeName": "C1_2612_HuyNQ_TPBT_V03_NgocNDL",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -3152,10 +3152,6 @@
             },
             {
                 "name": "UnityEngine.Profiling.Profiler",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.PropertyHelper",
                 "excluded": true
             },
             {
@@ -8739,10 +8735,6 @@
                 "excluded": true
             },
             {
-                "name": "DG.Tweening.Plugins.Vector2Plugin",
-                "excluded": true
-            },
-            {
                 "name": "DG.Tweening.Plugins.Vector3ArrayPlugin",
                 "excluded": true
             },
@@ -8760,10 +8752,6 @@
             },
             {
                 "name": "DG.Tweening.Plugins.DoublePlugin",
-                "excluded": true
-            },
-            {
-                "name": "DG.Tweening.Plugins.FloatPlugin",
                 "excluded": true
             },
             {
@@ -9167,10 +9155,6 @@
                 "excluded": true
             },
             {
-                "name": "Spine.IkConstraintTimeline",
-                "excluded": true
-            },
-            {
                 "name": "Spine.PathAttachment",
                 "excluded": true
             },
@@ -9359,10 +9343,6 @@
                 "excluded": true
             },
             {
-                "name": "LevelGameBase.ComicBlock",
-                "excluded": true
-            },
-            {
                 "name": "FocusAnim",
                 "excluded": false
             },
@@ -9376,6 +9356,30 @@
             },
             {
                 "name": "FocusSkin",
+                "excluded": false
+            },
+            {
+                "name": "DriveAnim",
+                "excluded": false
+            },
+            {
+                "name": "DriveFade",
+                "excluded": false
+            },
+            {
+                "name": "DriveGameController.HandMode",
+                "excluded": false
+            },
+            {
+                "name": "DriveSfx",
+                "excluded": false
+            },
+            {
+                "name": "DriveSkinPart",
+                "excluded": false
+            },
+            {
+                "name": "DriveToggle",
                 "excluded": false
             }
         ],
@@ -13016,7 +13020,7 @@
                     },
                     {
                         "name": "remove",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetEnumerator",
@@ -18938,7 +18942,7 @@
                     },
                     {
                         "name": "anchoredPosition#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "sizeDelta#get",
@@ -19338,7 +19342,7 @@
                     },
                     {
                         "name": "remove",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetEnumerator",
@@ -19370,7 +19374,7 @@
                     },
                     {
                         "name": "removeAt",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RemoveAll",
@@ -19908,7 +19912,7 @@
                     },
                     {
                         "name": "OnCanvasGroupChanged",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "LayoutComplete",
@@ -19994,11 +19998,11 @@
                     },
                     {
                         "name": "UpdateCull",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetClipRect",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnTransformParentChanged",
@@ -21062,15 +21066,15 @@
                 "instanceMethods": [
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Reset",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getHashCode",
@@ -21082,7 +21086,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -24254,7 +24258,7 @@
                     },
                     {
                         "name": "DisableRectClipping",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetTexture",
@@ -24792,15 +24796,15 @@
                     },
                     {
                         "name": "ExtractBlocksRaycast",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "alpha#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "alpha#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "interactable#get",
@@ -24812,7 +24816,7 @@
                     },
                     {
                         "name": "blocksRaycasts#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "blocksRaycasts#set",
@@ -24820,7 +24824,7 @@
                     },
                     {
                         "name": "ignoreParentGroups#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ignoreParentGroups#set",
@@ -24828,27 +24832,27 @@
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Awake",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnEnable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddCanvasGroup",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RemoveCanvasGroup",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDidApplyAnimationProperties",
@@ -25676,7 +25680,7 @@
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IsRaycastLocationValid",
@@ -25692,7 +25696,7 @@
                     },
                     {
                         "name": "RemoveClippable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnTransformParentChanged",
@@ -26490,7 +26494,7 @@
                     },
                     {
                         "name": "To$4",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "To$1",
@@ -26518,7 +26522,7 @@
                     },
                     {
                         "name": "To$11",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "To$13",
@@ -27626,7 +27630,7 @@
                     },
                     {
                         "name": "SetOptions$9",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetOptions$8",
@@ -29042,7 +29046,7 @@
                     },
                     {
                         "name": "IkConstraints#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IkConstraints#set",
@@ -29154,7 +29158,7 @@
                     },
                     {
                         "name": "FindIkConstraint",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FindTransformConstraint",
@@ -36464,7 +36468,7 @@
                     },
                     {
                         "name": "DOFade",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DOFade$2",
@@ -36520,7 +36524,7 @@
                     },
                     {
                         "name": "DOAnchorPos",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DOAnchorPosX",
@@ -36818,7 +36822,7 @@
                     },
                     {
                         "name": "Unregister",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "init",
@@ -37110,7 +37114,7 @@
                 "instanceMethods": [
                     {
                         "name": "SetAlpha",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "init",
@@ -37138,11 +37142,11 @@
                     },
                     {
                         "name": "PrepareComic",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PlayComic",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PopChat",
@@ -37286,6 +37290,306 @@
                     },
                     {
                         "name": "PlayClip",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "DriveMove",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "DriveStep",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Available#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "DriveGameController",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Fade",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Move",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MaxStep#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Locked#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PointerDown",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RaycastStep",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BeginDrag",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MoveDrag",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PointerUp",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReturnStep",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CompleteStep",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CanDo",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Delayed",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DelayedRoutine",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateProgressUI",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TimeUp",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EndRoutine",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowTutorial",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnHintClick",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateHintUI",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FirstAvailable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PlayHandOn",
+                        "excluded": false
+                    },
+                    {
+                        "name": "KillHand",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HideHand",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetPart",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PlayTimed",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TimedAnim",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StopAnimRoutine",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayClip",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.IkConstraintTimeline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FrameEntries#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IkConstraintIndex#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFrame",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Apply",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.PropertyHelper",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "SetColor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetStruct",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetClass",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "DG.Tweening.Plugins.FloatPlugin",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Reset",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFrom$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ConvertToStartValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetRelativeEndValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetChangeValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetSpeedBasedDuration",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateAndApply",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "DG.Tweening.Plugins.Vector2Plugin",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Reset",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFrom$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ConvertToStartValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetRelativeEndValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetChangeValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetSpeedBasedDuration",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateAndApply",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "LevelGameBase.ComicBlock",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
                         "excluded": false
                     }
                 ]
@@ -37579,6 +37883,56 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/01 RESOURCES/Level_006/Sounds/girl_angry.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_006/Sounds/BG1.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_009/Sounds/loa.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_009/Sounds/Hit.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_009/Sounds/Fart.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_009/Sounds/scan.ogg"
                     }
                 ]
             },

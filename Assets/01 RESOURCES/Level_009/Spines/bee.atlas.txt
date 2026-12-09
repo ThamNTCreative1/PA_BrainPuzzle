@@ -1,0 +1,13 @@
+bee.png
+size:148,48
+filter:Linear,Linear
+pma:false
+bee_1
+bounds:117,2,27,42
+offsets:5,5,37,52
+bee_2
+bounds:78,7,37,37
+offsets:5,5,48,47
+bee_3
+bounds:2,2,74,42
+offsets:5,5,84,52

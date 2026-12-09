@@ -76,12 +76,12 @@ public static class Level2FocusBuilder
 
         // ---------- xoá gameplay cũ (giữ Header, Sub, Win, Fail) ----------
         int insertIndex = 1;
-        foreach (var n in new[] { "Spine", "Level6", "Level2" })
+        foreach (var n in new[] { "Spine", "Level6", "Level2", "Level8", "Level9" })
         {
             var t = game.Find(n);
             if (t) insertIndex = t.GetSiblingIndex();
         }
-        foreach (var n in new[] { "Level6", "Level2", "Spine", "Icon", "Tut1", "Tut2", "OKhoa", "InputScene" })
+        foreach (var n in new[] { "Level6", "Level2", "Level8", "Level9", "Spine", "Icon", "Tut1", "Tut2", "OKhoa", "InputScene" })
         {
             var t = game.Find(n);
             if (t) Undo.DestroyObjectImmediate(t.gameObject);

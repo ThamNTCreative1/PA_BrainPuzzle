@@ -1,0 +1,143 @@
+man.png
+size:2028,380
+filter:Linear,Linear
+pma:false
+6
+bounds:179,96,38,34
+offsets:1,1,40,36
+7
+bounds:1854,92,58,59
+offsets:2,1,61,61
+7 copy
+bounds:1794,92,58,59
+offsets:1,1,61,61
+Comp 1/Comp 1_00000
+bounds:1794,153,98,102
+offsets:13,63,200,200
+rotate:90
+Comp 1/Comp 1_00003
+bounds:1783,253,117,125
+offsets:18,46,200,200
+Comp 1/Comp 1_00005
+bounds:1391,23,138,164
+offsets:24,14,200,200
+Comp 1/Comp 1_00008
+bounds:552,2,146,175
+offsets:22,10,200,200
+rotate:90
+Comp 1/Comp 1_00010
+bounds:378,2,139,172
+offsets:31,15,200,200
+rotate:90
+Comp 1/Comp 1_00012
+bounds:1282,11,107,176
+offsets:64,14,200,200
+Comp 1/Comp 1_00015
+bounds:1173,6,107,181
+offsets:67,12,200,200
+Comp 1/Comp 1_00017
+bounds:1114,4,57,183
+offsets:117,13,200,200
+Comp 1/Comp 1_00020
+bounds:1622,233,54,145
+offsets:122,10,200,200
+Comp 1/Comp 1_00022
+bounds:1566,231,54,147
+offsets:124,7,200,200
+Comp 1/Comp 1_00024
+bounds:1606,83,51,146
+offsets:130,6,200,200
+Layer 120
+bounds:1442,190,59,36
+Man_Heart
+bounds:940,166,41,21
+offsets:1,1,43,23
+Man_Phone 2
+bounds:229,2,147,128
+offsets:5,2,166,139
+dep
+bounds:1921,5,98,61
+offsets:3,3,104,67
+rotate:90
+don_mong
+bounds:1902,261,118,117
+offsets:2,2,122,121
+item_loa
+bounds:1678,246,132,103
+offsets:3,3,138,109
+rotate:90
+item_pass
+bounds:2,2,127,91
+item_tranh
+bounds:2,95,175,283
+offsets:3,4,182,290
+keyyyyyyyy
+bounds:1531,43,149,73
+offsets:3,3,155,79
+rotate:90
+light
+bounds:722,160,22,218
+offsets:2,18,26,253
+man_action_1
+bounds:1659,92,139,133
+offsets:1,1,141,135
+rotate:90
+man_action_2
+bounds:1902,188,71,116
+offsets:1,2,74,120
+rotate:90
+man_action_3
+bounds:729,4,154,383
+offsets:0,1,154,384
+rotate:90
+man_action_4
+bounds:529,150,191,228
+offsets:0,0,191,229
+man_action_5
+bounds:746,178,200,129
+rotate:90
+man_action_6
+bounds:131,5,88,96
+rotate:90
+man_action_7
+bounds:1984,63,40,42
+rotate:90
+man_action_8
+bounds:773,162,58,14
+man_action_9
+bounds:746,161,25,15
+man_hand1
+bounds:179,132,75,246
+man_hand2
+bounds:256,142,69,236
+man_idle_1
+bounds:877,189,189,563
+rotate:90
+man_idle_2
+bounds:1442,228,122,150
+offsets:2,2,126,154
+man_idle_3
+bounds:1821,9,81,98
+offsets:3,3,87,104
+rotate:90
+man_idle_33
+bounds:1914,105,81,98
+rotate:90
+shiba_1
+bounds:1732,2,88,87
+offsets:0,1,88,88
+rotate:90
+shiba_2
+bounds:327,143,200,235
+shiba_3
+bounds:327,132,29,9
+offsets:1,1,31,11
+shiba_4
+bounds:1503,194,56,32
+offsets:2,2,59,35
+shiba_5
+bounds:877,164,61,23
+offsets:1,1,63,25
+sound
+bounds:1606,8,73,124
+rotate:90

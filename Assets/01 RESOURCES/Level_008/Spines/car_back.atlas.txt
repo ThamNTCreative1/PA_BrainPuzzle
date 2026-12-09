@@ -1,0 +1,11 @@
+car_back.png
+size:1772,1256
+filter:Linear,Linear
+pma:false
+boi_chair
+bounds:1412,430,823,357
+offsets:1,1,825,359
+rotate:90
+car
+bounds:2,2,1408,1251
+offsets:1,1,1410,1253

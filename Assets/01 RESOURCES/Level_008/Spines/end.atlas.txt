@@ -1,0 +1,12 @@
+end.png
+size:1092,612
+filter:Linear,Linear
+pma:false
+end_2
+bounds:2,2,550,608
+offsets:1,2,553,611
+end_3
+bounds:554,44,535,566
+heart
+bounds:554,7,35,29
+rotate:90

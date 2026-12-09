@@ -48,7 +48,7 @@ public abstract class LevelGameBase : MonoBehaviour
         if (win)
         {
             if (blocks != null && blocks.Count > 0) yield return PlayComic(blocks);
-            else yield return new WaitForSeconds(4f);
+            else yield return new WaitForSeconds(WinNoComicTime);
             var popup = frame.transform.Find("VictoryOverlay");
             if (popup)
             {
@@ -65,6 +65,7 @@ public abstract class LevelGameBase : MonoBehaviour
     public float ComicBgFade = 0.25f;
     public float ComicChatPop = 0.15f;
     public float ComicEndDelay = 0.25f;                     // sau khung cuối -> hiện VictoryOverlay
+    public float WinNoComicTime = 4f;                       // Win không có khung comic (vd cảnh kết Level 8): thời gian xem cảnh kết
 
     protected class ComicBlock
     {

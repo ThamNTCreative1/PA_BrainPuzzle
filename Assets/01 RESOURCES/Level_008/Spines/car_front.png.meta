@@ -1,0 +1,1976 @@
+fileFormatVersion: 2
+guid: f34a313facdbee34c93f21d73ead2600
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6320218018198601312
+    second: car_front_0
+  - first:
+      213: 5168982411094715811
+    second: car_front_1
+  - first:
+      213: 539776652219638373
+    second: car_front_2
+  - first:
+      213: -3671451028055175957
+    second: car_front_3
+  - first:
+      213: -7391100378784177783
+    second: car_front_4
+  - first:
+      213: 2176321057830779585
+    second: car_front_5
+  - first:
+      213: 2079809070819686771
+    second: car_front_6
+  - first:
+      213: -7601639426010536417
+    second: car_front_7
+  - first:
+      213: 3492011637631904346
+    second: car_front_8
+  - first:
+      213: 7105266431426364347
+    second: car_front_9
+  - first:
+      213: -5877128267807233700
+    second: car_front_10
+  - first:
+      213: 7423812215695991155
+    second: car_front_11
+  - first:
+      213: 5595132264321083487
+    second: car_front_12
+  - first:
+      213: -1976713961103484288
+    second: car_front_13
+  - first:
+      213: 5706922648267983403
+    second: car_front_14
+  - first:
+      213: -7168503930327350193
+    second: car_front_15
+  - first:
+      213: 4188053089579629820
+    second: car_front_16
+  - first:
+      213: 6900414000214847203
+    second: car_front_17
+  - first:
+      213: -2052395886981107185
+    second: car_front_18
+  - first:
+      213: 16842669149834154
+    second: car_front_19
+  - first:
+      213: 735070665755906332
+    second: car_front_20
+  - first:
+      213: -8560662445672298531
+    second: car_front_21
+  - first:
+      213: -4559058081693411184
+    second: car_front_22
+  - first:
+      213: 8804713663650536870
+    second: car_front_23
+  - first:
+      213: -8465974125491823327
+    second: car_front_24
+  - first:
+      213: 8774852066371859174
+    second: car_front_25
+  - first:
+      213: 7532779629835529270
+    second: car_front_26
+  - first:
+      213: 5353454887366976011
+    second: car_front_27
+  - first:
+      213: 6401306563796193856
+    second: car_front_28
+  - first:
+      213: 5028396472747672661
+    second: car_front_29
+  - first:
+      213: 6060061927214374752
+    second: car_front_30
+  - first:
+      213: -6881263354051026875
+    second: car_front_31
+  - first:
+      213: 4371834045986723418
+    second: car_front_32
+  - first:
+      213: 8917515685740291554
+    second: car_front_33
+  - first:
+      213: 1338540549032427033
+    second: car_front_34
+  - first:
+      213: -3344464367846548414
+    second: car_front_35
+  - first:
+      213: -7423861063528400534
+    second: car_front_36
+  - first:
+      213: -2029966215784937269
+    second: car_front_37
+  - first:
+      213: -1460405006561370022
+    second: car_front_38
+  - first:
+      213: 3569104495851371907
+    second: car_front_39
+  - first:
+      213: -8752945020724552114
+    second: car_front_40
+  - first:
+      213: -2342656620903372539
+    second: car_front_41
+  - first:
+      213: -2651154352227071766
+    second: car_front_42
+  - first:
+      213: -6707186378527091877
+    second: car_front_43
+  - first:
+      213: 1541767832622412525
+    second: car_front_44
+  - first:
+      213: -7997071704375238998
+    second: car_front_45
+  - first:
+      213: 832348352529839658
+    second: car_front_46
+  - first:
+      213: -6050703069748135688
+    second: car_front_47
+  - first:
+      213: -6052036244335430283
+    second: car_front_48
+  - first:
+      213: -497662036774445065
+    second: car_front_49
+  - first:
+      213: -2974020091138012740
+    second: car_front_50
+  - first:
+      213: 3276300013397640621
+    second: car_front_51
+  - first:
+      213: 1890471386216915809
+    second: car_front_52
+  - first:
+      213: 7590123689652933907
+    second: car_front_53
+  - first:
+      213: 8211772213736759790
+    second: car_front_54
+  - first:
+      213: -3410913029181012389
+    second: car_front_55
+  - first:
+      213: -416964011016842957
+    second: car_front_56
+  - first:
+      213: 367143999666260728
+    second: car_front_57
+  - first:
+      213: 91038408028193631
+    second: car_front_58
+  - first:
+      213: -361022759123310403
+    second: car_front_59
+  - first:
+      213: -6808187505232042526
+    second: car_front_60
+  - first:
+      213: 1086274454379268509
+    second: car_front_61
+  - first:
+      213: 489224570487301517
+    second: car_front_62
+  - first:
+      213: -4660487467121597557
+    second: car_front_63
+  - first:
+      213: -5215711404339316565
+    second: car_front_64
+  - first:
+      213: -3515365395865644751
+    second: car_front_65
+  - first:
+      213: -4317636274534319066
+    second: car_front_66
+  - first:
+      213: -2593321687007342815
+    second: car_front_67
+  - first:
+      213: 4134878373668787751
+    second: car_front_68
+  - first:
+      213: 5535673476769141050
+    second: car_front_69
+  - first:
+      213: 4521154253759353115
+    second: car_front_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: car_front_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1329
+        width: 107
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1cf3ac2331a48a0800000000000000
+      internalID: -6320218018198601312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_1
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1329
+        width: 192
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3adea8fcd1aebb740800000000000000
+      internalID: 5168982411094715811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_2
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1330
+        width: 185
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562e99d510cad7700800000000000000
+      internalID: 539776652219638373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_3
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1327
+        width: 185
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec478efdb26c0dc0800000000000000
+      internalID: -3671451028055175957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_4
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 1326
+        width: 152
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981605f7d598d6990800000000000000
+      internalID: -7391100378784177783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_5
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1430
+        width: 80
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cab431b878d33e10800000000000000
+      internalID: 2176321057830779585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_6
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1468
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379b7d2a457fcdc10800000000000000
+      internalID: 2079809070819686771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_7
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1412
+        width: 95
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16a90e973d818690800000000000000
+      internalID: -7601639426010536417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_8
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1412
+        width: 92
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a649c351e167030800000000000000
+      internalID: 3492011637631904346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_9
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 1412
+        width: 99
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb30daf8c2afa9260800000000000000
+      internalID: 7105266431426364347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_10
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 1412
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5961f19afe307ea0800000000000000
+      internalID: -5877128267807233700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_11
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 1352
+        width: 187
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371e3cb80eda60760800000000000000
+      internalID: 7423812215695991155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_12
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 1359
+        width: 133
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f586f2e6627e5ad40800000000000000
+      internalID: 5595132264321083487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_13
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 1465
+        width: 51
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a1fdd102d4194e0800000000000000
+      internalID: -1976713961103484288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_14
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 1464
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a05aa79ef033f40800000000000000
+      internalID: 5706922648267983403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_15
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 1312
+        width: 116
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44c8ddd7ab548c90800000000000000
+      internalID: -7168503930327350193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_16
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1430
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcfed08814fe1a30800000000000000
+      internalID: 4188053089579629820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_17
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 1413
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee20f529f133cf50800000000000000
+      internalID: 6900414000214847203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_18
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 1411
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02b40a90dc6483e0800000000000000
+      internalID: -2052395886981107185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_19
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 1356
+        width: 102
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabcebf7156db3000800000000000000
+      internalID: 16842669149834154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 865
+        width: 407
+        height: 462
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11d03d30ee733a00800000000000000
+      internalID: 735070665755906332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_21
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 865
+        width: 318
+        height: 460
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd70dabacda623980800000000000000
+      internalID: -8560662445672298531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_22
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 865
+        width: 228
+        height: 446
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0985a4264d8fab0c0800000000000000
+      internalID: -4559058081693411184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_23
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1224
+        width: 368
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad1bee7d60a03a70800000000000000
+      internalID: 8804713663650536870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_24
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 1213
+        width: 186
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d59643361d28a80800000000000000
+      internalID: -8465974125491823327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_25
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 1150
+        width: 191
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e272b4967986c970800000000000000
+      internalID: 8774852066371859174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_26
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 1151
+        width: 191
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c25a7b92fc98860800000000000000
+      internalID: 7532779629835529270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_27
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 1294
+        width: 65
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0266923bda4b4a40800000000000000
+      internalID: 5353454887366976011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_28
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 1223
+        width: 69
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042d279776206d850800000000000000
+      internalID: 6401306563796193856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_29
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 845
+        width: 367
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554c3fb43f378c540800000000000000
+      internalID: 5028396472747672661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_30
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 844
+        width: 188
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f5b78173aa91450800000000000000
+      internalID: 6060061927214374752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_31
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 1077
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54020ef1077d080a0800000000000000
+      internalID: -6881263354051026875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_32
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 1151
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a565fffd6efdbac30800000000000000
+      internalID: 4371834045986723418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_33
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 1140
+        width: 50
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e52687e44161cb70800000000000000
+      internalID: 8917515685740291554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_34
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 936
+        width: 191
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91eb8869983739210800000000000000
+      internalID: 1338540549032427033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_35
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 936
+        width: 183
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c1e8e80631691d0800000000000000
+      internalID: -3344464367846548414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_36
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 1080
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69398e22b529f890800000000000000
+      internalID: -7423861063528400534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_37
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 1130
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc848126b7c14d3e0800000000000000
+      internalID: -2029966215784937269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_38
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 1008
+        width: 57
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5025b352699bbbe0800000000000000
+      internalID: -1460405006561370022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_39
+      rect:
+        serializedVersion: 2
+        x: 2013
+        y: 1080
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d787901a1088130800000000000000
+      internalID: 3569104495851371907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_40
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 1006
+        width: 74
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e5035f0ea478680800000000000000
+      internalID: -8752945020724552114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_41
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 934
+        width: 74
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509665817363d7fd0800000000000000
+      internalID: -2342656620903372539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_42
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 934
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae846ceb925353bd0800000000000000
+      internalID: -2651154352227071766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_43
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 676
+        width: 263
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53dd8166894be2a0800000000000000
+      internalID: -6707186378527091877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_44
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 900
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de23595dca5756510800000000000000
+      internalID: 1541767832622412525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_45
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 900
+        width: 53
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaed269b7a1b40190800000000000000
+      internalID: -7997071704375238998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_46
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 900
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a263ce9aa681d8b00800000000000000
+      internalID: 832348352529839658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_47
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 886
+        width: 83
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8fb46bd95970ca0800000000000000
+      internalID: -6050703069748135688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_48
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 617
+        width: 105
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575f890d919d20ca0800000000000000
+      internalID: -6052036244335430283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_49
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 753
+        width: 44
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff9cd7a303f719f0800000000000000
+      internalID: -497662036774445065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_50
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 753
+        width: 44
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb908d0fb782ab6d0800000000000000
+      internalID: -2974020091138012740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_51
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 617
+        width: 105
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da58c2ce081c77d20800000000000000
+      internalID: 3276300013397640621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_52
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 844
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163ef79a5bd4c3a10800000000000000
+      internalID: 1890471386216915809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_53
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 676
+        width: 121
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3155a031849855960800000000000000
+      internalID: 7590123689652933907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_54
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 777
+        width: 92
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1e330125316f170800000000000000
+      internalID: 8211772213736759790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_55
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 618
+        width: 396
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b560ae7fba00aa0d0800000000000000
+      internalID: -3410913029181012389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_56
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 614
+        width: 194
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331183fe075a63af0800000000000000
+      internalID: -416964011016842957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_57
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 566
+        width: 106
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa0681c58b581500800000000000000
+      internalID: 367143999666260728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_58
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 675
+        width: 101
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53007323fe634100800000000000000
+      internalID: 91038408028193631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_59
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 449
+        width: 1170
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8af9e96b36dfaf0800000000000000
+      internalID: -361022759123310403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_60
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 612
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5246a09857481a0800000000000000
+      internalID: -6808187505232042526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_61
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 361
+        width: 318
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d998bd56cd8331f00800000000000000
+      internalID: 1086274454379268509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_62
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 361
+        width: 417
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85e943a7231ac600800000000000000
+      internalID: 489224570487301517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_63
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 454
+        width: 107
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83ae0a475f925fb0800000000000000
+      internalID: -4660487467121597557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_64
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 343
+        width: 110
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8b66d9c121e97b0800000000000000
+      internalID: -5215711404339316565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_65
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 1082
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1315ab33cc9e63fc0800000000000000
+      internalID: -3515365395865644751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_66
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 360
+        width: 87
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c7a032faca414c0800000000000000
+      internalID: -4317636274534319066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_67
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 6
+        width: 334
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f4c996aaba20cd0800000000000000
+      internalID: -2593321687007342815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_68
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 1
+        width: 338
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72619fb29f9026930800000000000000
+      internalID: 4134878373668787751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_69
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 227
+        width: 118
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a315067a2b9a2dc40800000000000000
+      internalID: 5535673476769141050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: car_front_70
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 2
+        width: 124
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b119216f6dd5ebe30800000000000000
+      internalID: 4521154253759353115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      car_front_0: -6320218018198601312
+      car_front_1: 5168982411094715811
+      car_front_10: -5877128267807233700
+      car_front_11: 7423812215695991155
+      car_front_12: 5595132264321083487
+      car_front_13: -1976713961103484288
+      car_front_14: 5706922648267983403
+      car_front_15: -7168503930327350193
+      car_front_16: 4188053089579629820
+      car_front_17: 6900414000214847203
+      car_front_18: -2052395886981107185
+      car_front_19: 16842669149834154
+      car_front_2: 539776652219638373
+      car_front_20: 735070665755906332
+      car_front_21: -8560662445672298531
+      car_front_22: -4559058081693411184
+      car_front_23: 8804713663650536870
+      car_front_24: -8465974125491823327
+      car_front_25: 8774852066371859174
+      car_front_26: 7532779629835529270
+      car_front_27: 5353454887366976011
+      car_front_28: 6401306563796193856
+      car_front_29: 5028396472747672661
+      car_front_3: -3671451028055175957
+      car_front_30: 6060061927214374752
+      car_front_31: -6881263354051026875
+      car_front_32: 4371834045986723418
+      car_front_33: 8917515685740291554
+      car_front_34: 1338540549032427033
+      car_front_35: -3344464367846548414
+      car_front_36: -7423861063528400534
+      car_front_37: -2029966215784937269
+      car_front_38: -1460405006561370022
+      car_front_39: 3569104495851371907
+      car_front_4: -7391100378784177783
+      car_front_40: -8752945020724552114
+      car_front_41: -2342656620903372539
+      car_front_42: -2651154352227071766
+      car_front_43: -6707186378527091877
+      car_front_44: 1541767832622412525
+      car_front_45: -7997071704375238998
+      car_front_46: 832348352529839658
+      car_front_47: -6050703069748135688
+      car_front_48: -6052036244335430283
+      car_front_49: -497662036774445065
+      car_front_5: 2176321057830779585
+      car_front_50: -2974020091138012740
+      car_front_51: 3276300013397640621
+      car_front_52: 1890471386216915809
+      car_front_53: 7590123689652933907
+      car_front_54: 8211772213736759790
+      car_front_55: -3410913029181012389
+      car_front_56: -416964011016842957
+      car_front_57: 367143999666260728
+      car_front_58: 91038408028193631
+      car_front_59: -361022759123310403
+      car_front_6: 2079809070819686771
+      car_front_60: -6808187505232042526
+      car_front_61: 1086274454379268509
+      car_front_62: 489224570487301517
+      car_front_63: -4660487467121597557
+      car_front_64: -5215711404339316565
+      car_front_65: -3515365395865644751
+      car_front_66: -4317636274534319066
+      car_front_67: -2593321687007342815
+      car_front_68: 4134878373668787751
+      car_front_69: 5535673476769141050
+      car_front_7: -7601639426010536417
+      car_front_70: 4521154253759353115
+      car_front_8: 3492011637631904346
+      car_front_9: 7105266431426364347
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

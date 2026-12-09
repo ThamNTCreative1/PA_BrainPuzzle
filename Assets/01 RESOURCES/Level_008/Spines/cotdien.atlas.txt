@@ -1,0 +1,11 @@
+cotdien.png
+size:1760,1132
+filter:Linear,Linear
+pma:false
+BG
+bounds:2,2,1125,1417
+offsets:1,1,1127,1419
+rotate:90
+tree2
+bounds:1421,739,334,388
+offsets:3,3,340,394
