@@ -1,0 +1,13 @@
+Cuc_Shit.png
+size:28,64
+filter:Linear,Linear
+pma:false
+smell_fx copy 2
+bounds:2,2,23,57
+offsets:1,1,25,59
+smell_fx copy
+bounds:2,2,23,57
+offsets:1,1,25,59
+smell_fx copy 3
+bounds:2,2,23,57
+offsets:1,1,25,59

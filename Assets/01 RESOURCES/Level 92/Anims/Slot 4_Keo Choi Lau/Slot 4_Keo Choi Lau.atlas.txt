@@ -1,0 +1,12 @@
+Slot 4_Keo Choi Lau.png
+size:432,372
+filter:Linear,Linear
+pma:false
+Bui_Ban
+bounds:387,329,41,40
+offsets:1,1,43,42
+rotate:90
+Layer 8 copy
+bounds:2,2,368,383
+offsets:0,1,368,384
+rotate:90

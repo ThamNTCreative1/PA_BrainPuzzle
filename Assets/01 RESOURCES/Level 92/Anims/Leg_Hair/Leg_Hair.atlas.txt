@@ -1,0 +1,14 @@
+Leg_Hair.png
+size:144,144
+filter:Linear,Linear
+pma:false
+fur1_fx
+bounds:106,37,30,27
+fur2_fx
+bounds:106,9,23,26
+hair
+bounds:2,66,138,75
+offsets:1,0,139,75
+leg_hair_cut
+bounds:2,2,102,62
+offsets:12,38,192,110

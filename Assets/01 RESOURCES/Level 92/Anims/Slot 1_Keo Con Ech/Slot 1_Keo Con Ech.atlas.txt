@@ -1,0 +1,17 @@
+Slot 1_Keo Con Ech.png
+size:836,308
+filter:Linear,Linear
+pma:false
+Roach 1
+bounds:2,2,574,303
+frog
+bounds:692,29,91,90
+frog_2
+bounds:578,18,112,101
+frog_pull
+bounds:743,211,94,88
+rotate:90
+frog_tongue
+bounds:578,121,184,163
+offsets:9,0,193,163
+rotate:90

@@ -1,0 +1,25 @@
+Slot 12_Keo Cai Keo.png
+size:420,156
+filter:Linear,Linear
+pma:false
+Scissors-1
+bounds:225,23,59,129
+offsets:1,1,61,131
+Scissors-2
+bounds:286,69,113,83
+offsets:1,1,115,86
+dress
+bounds:123,17,135,100
+offsets:1,1,137,102
+rotate:90
+fur1_fx
+bounds:390,37,30,27
+rotate:90
+fur2_fx
+bounds:390,12,23,26
+rotate:90
+girl_pic
+bounds:2,2,119,150
+leg_hair_cut
+bounds:286,5,102,62
+offsets:12,38,192,110

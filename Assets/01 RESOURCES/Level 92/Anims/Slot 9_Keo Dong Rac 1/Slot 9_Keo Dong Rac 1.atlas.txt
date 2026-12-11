@@ -1,0 +1,20 @@
+Slot 9_Keo Dong Rac 1.png
+size:556,224
+filter:Linear,Linear
+pma:false
+garbage_3
+bounds:428,9,125,75
+offsets:1,2,127,78
+garbage_4
+bounds:238,76,182,143
+offsets:1,2,184,146
+trash_bin
+bounds:2,21,198,234
+offsets:1,1,200,236
+rotate:90
+trash_bin_closed
+bounds:238,2,188,72
+offsets:1,1,190,74
+trash_bin_opend
+bounds:422,86,130,133
+offsets:1,1,132,135

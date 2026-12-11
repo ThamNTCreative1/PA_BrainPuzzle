@@ -36,6 +36,7 @@ public class GameController : MonoBehaviour
     [SerializeField] private Text subText;
     private Dictionary<GameObject, Sub> subMap;
     private Coroutine subCoroutine;
+    private Coroutine resultCoroutine;
 
     public static GameController Ins;
     private void CreateIns()
@@ -88,6 +89,11 @@ public class GameController : MonoBehaviour
     }
     public void UpdateStep()
     {
+        UpdateStep(null, DelayComplete);
+    }
+
+    public void UpdateStep(IEnumerator beforeResult, float resultDelay)
+    {
         if (complete || currentStep >= maxStep) return;
         if (normalStep && lastStep && currentStep >= maxStep - 2)
         {
@@ -98,7 +104,7 @@ public class GameController : MonoBehaviour
         slider.value = (float)currentStep / maxStep;
         MovePlayed?.Invoke();
         AudioController.Ins.PlaySFX(stepSound, stepSoundVolume);
-        if (!complete && currentStep >= maxStep) Complete(DelayComplete);
+        if (!complete && currentStep >= maxStep) Complete(resultDelay, beforeResult);
     }
     private void ShowLast()
     {
@@ -111,9 +117,14 @@ public class GameController : MonoBehaviour
     }
     public void Complete(float delay)
     {
+        Complete(delay, null);
+    }
+
+    private void Complete(float delay, IEnumerator beforeResult)
+    {
         if (complete) return;
         complete = true;
-        StartCoroutine(CompleteAfterTime(delay));
+        resultCoroutine = StartCoroutine(CompleteAfterTime(delay, beforeResult));
     }
     private void Start()
     {
@@ -132,6 +143,8 @@ public class GameController : MonoBehaviour
     public Action OnRetry;
     public void RestartAttempt()
     {
+        if (resultCoroutine != null) StopCoroutine(resultCoroutine);
+        resultCoroutine = null;
         failScene.SetActive(false);
         complete = false;
         currentStep = 0;
@@ -142,8 +155,13 @@ public class GameController : MonoBehaviour
     public event Action MovePlayed;
     public void LoseFromMove(float delay)
     {
+        LoseFromMove(delay, null);
+    }
+
+    public void LoseFromMove(float delay, IEnumerator beforeResult)
+    {
         if (complete) return;
-        Complete(delay);
+        Complete(delay, beforeResult);
         MovePlayed?.Invoke();
     }
     public Action<bool> SetLockPlay;
@@ -160,10 +178,12 @@ public class GameController : MonoBehaviour
         else yield return new WaitForSeconds(subTime);
         sub.gameObject.SetActive(false);
     }
-    private IEnumerator CompleteAfterTime(float delay)
+    private IEnumerator CompleteAfterTime(float delay, IEnumerator beforeResult)
     {
         OnEnd?.Invoke();
+        if (beforeResult != null) yield return beforeResult;
         yield return new WaitForSeconds(delay);
+        resultCoroutine = null;
         End(currentStep >= maxStep);
         OnComplete?.Invoke();
     }

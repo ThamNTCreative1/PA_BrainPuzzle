@@ -1,8 +1,8 @@
 {
     "version": "7.2.0",
     "projectId": "5b44dfd2230fe054ca8da1b65d37e310",
-    "applicationID": 34530,
-    "creativeName": "C1_2612_TamNTM_BM_V31_NgocBTU",
+    "applicationID": 43267,
+    "creativeName": "C1_2612_TamNTM_BTNS_V08_NgocBTU",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -129,11 +129,12 @@
             ]
         },
         "scenes": [
-            "Assets/Scenes/Level96.unity"
+            "Assets/Scenes/Level92.unity"
         ],
         "disabledScenes": [
             "Assets/Scenes/Level114.unity",
-            "Assets/Scenes/Level93.unity"
+            "Assets/Scenes/Level93.unity",
+            "Assets/Scenes/Level96.unity"
         ],
         "startupScene": 0,
         "packages": {
@@ -9210,10 +9211,6 @@
                 "excluded": true
             },
             {
-                "name": "Spine.DeformTimeline",
-                "excluded": true
-            },
-            {
                 "name": "Spine.IkConstraintTimeline",
                 "excluded": true
             },
@@ -9263,10 +9260,6 @@
             },
             {
                 "name": "Spine.ScaleYTimeline",
-                "excluded": true
-            },
-            {
-                "name": "Spine.ShearTimeline",
                 "excluded": true
             },
             {
@@ -9379,6 +9372,10 @@
             },
             {
                 "name": "Spine.Pool$1.IPoolable",
+                "excluded": false
+            },
+            {
+                "name": "Level92Gameplay.Layer",
                 "excluded": false
             }
         ],
@@ -16247,7 +16244,7 @@
                     },
                     {
                         "name": "center#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "center#set",
@@ -16315,7 +16312,7 @@
                     },
                     {
                         "name": "xMax#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "xMax#set",
@@ -16323,7 +16320,7 @@
                     },
                     {
                         "name": "xMin#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "xMin#set",
@@ -16339,7 +16336,7 @@
                     },
                     {
                         "name": "yMax#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "yMax#set",
@@ -16347,7 +16344,7 @@
                     },
                     {
                         "name": "yMin#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "yMin#set",
@@ -16371,7 +16368,7 @@
                     },
                     {
                         "name": "Contains",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "equals",
@@ -21369,7 +21366,7 @@
                     },
                     {
                         "name": "Shift",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CheckIndex",
@@ -21417,7 +21414,7 @@
                     },
                     {
                         "name": "RemoveAt",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Pop",
@@ -21925,7 +21922,7 @@
                     },
                     {
                         "name": "TrackComplete#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AnimationStart#get",
@@ -22113,7 +22110,7 @@
                     },
                     {
                         "name": "OnEvent",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Reset",
@@ -23753,7 +23750,7 @@
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Clear$1",
@@ -28300,6 +28297,22 @@
                     {
                         "name": "LoseFromMove",
                         "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateStep$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Complete$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LoseFromMove$1",
+                        "excluded": false
                     }
                 ]
             },
@@ -28393,7 +28406,7 @@
                     },
                     {
                         "name": "Name#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetTimelines",
@@ -28475,7 +28488,7 @@
                     },
                     {
                         "name": "OnEvent",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AssignEventSubscribersFrom",
@@ -28523,7 +28536,7 @@
                     },
                     {
                         "name": "ClearTrack",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetCurrent",
@@ -28869,7 +28882,7 @@
                     },
                     {
                         "name": "SetSlotsToSetupPose",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FindBone",
@@ -28881,11 +28894,11 @@
                     },
                     {
                         "name": "SetSkin$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetSkin",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetAttachment$1",
@@ -28943,11 +28956,11 @@
                     },
                     {
                         "name": "MakeClockwise",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IsClipping#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "init",
@@ -28955,11 +28968,11 @@
                     },
                     {
                         "name": "ClipStart",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ClipEnd$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ClipEnd",
@@ -28967,11 +28980,11 @@
                     },
                     {
                         "name": "ClipTriangles$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Clip",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -29153,15 +29166,15 @@
                     },
                     {
                         "name": "FindSlot",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FindSkin",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FindEvent",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FindAnimation",
@@ -29223,7 +29236,7 @@
                     },
                     {
                         "name": "AddSkin",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CopySkin",
@@ -29247,7 +29260,7 @@
                     },
                     {
                         "name": "AttachAll",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -29399,7 +29412,7 @@
                     },
                     {
                         "name": "Index#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Name#get",
@@ -29799,7 +29812,7 @@
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Dispose",
@@ -30161,7 +30174,7 @@
                     },
                     {
                         "name": "NewClippingAttachment",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FindRegion",
@@ -31063,7 +31076,7 @@
                     },
                     {
                         "name": "HullLength#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "HullLength#set",
@@ -31147,7 +31160,7 @@
                     },
                     {
                         "name": "ParentMesh#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "init",
@@ -35927,7 +35940,7 @@
                 "instanceMethods": [
                     {
                         "name": "Data#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Time#get",
@@ -35975,7 +35988,7 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "toString",
@@ -35989,11 +36002,11 @@
                 "instanceMethods": [
                     {
                         "name": "Name#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "toString",
@@ -36035,7 +36048,7 @@
                     },
                     {
                         "name": "Event",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Drain",
@@ -36129,7 +36142,7 @@
                 "instanceMethods": [
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -36181,15 +36194,15 @@
                 "instanceMethods": [
                     {
                         "name": "IsConcave",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PositiveArea",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Winding",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "init",
@@ -36197,11 +36210,11 @@
                     },
                     {
                         "name": "Triangulate",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Decompose",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -36301,7 +36314,7 @@
                     },
                     {
                         "name": "Id#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Bones#get",
@@ -36329,11 +36342,11 @@
                     },
                     {
                         "name": "TimelineAttachment#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TimelineAttachment#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
@@ -37099,15 +37112,15 @@
                 "instanceMethods": [
                     {
                         "name": "EndSlot#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "EndSlot#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -37279,15 +37292,15 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetFrame",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Apply",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -37305,15 +37318,227 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetFrame",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Apply",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Level92Gameplay",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplySkin",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
                         "excluded": true
+                    },
+                    {
+                        "name": "HandleResult",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetPuzzle",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Actor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ChangeSkin",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetHeld",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Play",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FinishTransformation",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FinishPlunger",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FinishGlasses",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReleaseStepAnimation",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnMosquitoEvent",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnFrogBite",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnBinLidClosed",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDressThrown",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnBoyRetch",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnBoySound",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnRopeSnap",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FinishLegCut",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FinishPictureCut",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayRoomOutro",
+                        "excluded": false
+                    },
+                    {
+                        "name": "InspectRoom",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Available",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Point",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPointerDown",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDrag",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MoveGirlForBath",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPointerUp",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CancelReturn",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReturnToFloor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Finish",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Level92Gameplay.Move",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.DeformTimeline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "SlotIndex#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Attachment#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Vertices#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFrame",
+                        "excluded": false
+                    },
+                    {
+                        "name": "setBezier",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetCurvePercent",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Apply",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.ShearTimeline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "BoneIndex#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Apply",
+                        "excluded": false
                     }
                 ]
             }
@@ -37433,6 +37658,26 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/01 RESOURCES/Level 96/Anims/Slot 6_Tap Canh Cua/Slot 6_Tap Canh Cua.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "jpeg",
+                        "compression": "quantQuality",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level 92/Anims/BG/BG_2.png"
+                    },
+                    {
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
+                        "compression": "quantQuality",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Logo/BTNSLogo.png"
                     }
                 ]
             },

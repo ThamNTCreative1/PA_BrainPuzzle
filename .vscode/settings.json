@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "BM_V31.slnx"
+    "dotnet.defaultSolution": "BTNS_V08.slnx"
 }
