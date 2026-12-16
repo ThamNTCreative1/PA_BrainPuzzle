@@ -1,8 +1,8 @@
 {
     "version": "7.2.0",
     "projectId": "62f8abeca0345f546a1526a76d57a51c",
-    "applicationID": 42533,
-    "creativeName": "C1_2611_DatDV_BEQ_V41_NgocNDL",
+    "applicationID": 43267,
+    "creativeName": "C1_2612_DatDV_BTNS_V07_NgocBTU",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -130,12 +130,9 @@
             ]
         },
         "scenes": [
-            "Assets/Scenes/Level107.unity"
+            "Assets/Scenes/Level90.unity"
         ],
-        "disabledScenes": [
-            "Assets/Scenes/Level104.unity",
-            "Assets/Scenes/SampleScene.unity"
-        ],
+        "disabledScenes": [],
         "startupScene": 0,
         "packages": {
             "default": {
@@ -2128,10 +2125,6 @@
             },
             {
                 "name": "UnityEngine.U2D.SpriteAtlas",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.WaitForSecondsRealtime",
                 "excluded": true
             },
             {
@@ -6399,10 +6392,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.UI.BaseMeshEffect",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.UI.CoroutineTween.FloatTween",
                 "excluded": true
             },
@@ -6431,10 +6420,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.UI.Shadow",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.EventSystems.Physics2DRaycaster",
                 "excluded": true
             },
@@ -6448,10 +6433,6 @@
             },
             {
                 "name": "UnityEngine.UI.HorizontalOrVerticalLayoutGroup",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.UI.Outline",
                 "excluded": true
             },
             {
@@ -6496,7 +6477,7 @@
             },
             {
                 "name": "UnityEngine.UI.IMeshModifier",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.UI.Button.ButtonClickedEvent",
@@ -7199,18 +7180,6 @@
                 "excluded": false
             },
             {
-                "name": "L59EndCard",
-                "excluded": true
-            },
-            {
-                "name": "L59HintHand",
-                "excluded": true
-            },
-            {
-                "name": "L59Luna",
-                "excluded": true
-            },
-            {
                 "name": "Spine.BoneMatrix",
                 "excluded": true
             },
@@ -7437,14 +7406,6 @@
             {
                 "name": "IAmAnEmptyScriptJustToMakeCodelessProjectsCompileProperty",
                 "excluded": true
-            },
-            {
-                "name": "L59Item",
-                "excluded": false
-            },
-            {
-                "name": "L59Target",
-                "excluded": false
             },
             {
                 "name": "Spine.Unity.ISpineComponent",
@@ -8464,10 +8425,6 @@
             },
             {
                 "name": "IPlayableLevel",
-                "excluded": false
-            },
-            {
-                "name": "L104Requirement",
                 "excluded": false
             }
         ],
@@ -14822,7 +14779,7 @@
                     },
                     {
                         "name": "Reset",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -18710,7 +18667,7 @@
                     },
                     {
                         "name": "disabledColor#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "disabledColor#set",
@@ -18922,7 +18879,7 @@
                     },
                     {
                         "name": "disabledSprite#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "disabledSprite#set",
@@ -24474,7 +24431,7 @@
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -25226,7 +25183,7 @@
                 "instanceMethods": [
                     {
                         "name": "materialCount#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "materialCount#set",
@@ -29384,7 +29341,7 @@
                     },
                     {
                         "name": "disabledTrigger#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "disabledTrigger#set",
@@ -29774,7 +29731,7 @@
                     },
                     {
                         "name": "FromMesh",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -33167,346 +33124,6 @@
                 ]
             },
             {
-                "className": "L59Audio",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "CreateSource",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PlayBgm",
-                        "excluded": false
-                    },
-                    {
-                        "name": "StopBgm",
-                        "excluded": true
-                    },
-                    {
-                        "name": "PlaySfx",
-                        "excluded": false
-                    },
-                    {
-                        "name": "PlayVoice",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "L59Draggable",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Item#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Rect#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "CaptureHome",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnBeginDrag",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDrag",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnEndDrag",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ReturnHome",
-                        "excluded": true
-                    },
-                    {
-                        "name": "SetDragVisual",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "L59PuffFx",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "IsAlive#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Play",
-                        "excluded": false
-                    },
-                    {
-                        "name": "StopEmitting",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDisable",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Spawn",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "L59Receiver",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "FindAt",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Target#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Zombie#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Rect#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnEnable",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDisable",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Accepts",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Receive",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "L59Touchable",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Rect#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnPointerClick",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "L59Zombie",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "AnimationFor",
-                        "excluded": false
-                    },
-                    {
-                        "name": "IsAvailable#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Rect#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Act",
-                        "excluded": false
-                    },
-                    {
-                        "name": "LeaveRoutine",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "L59ZombieLine",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "IsFree",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SetSortFront",
-                        "excluded": false
-                    },
-                    {
-                        "name": "FindNext",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Act",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "Level59Controller",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "PlayThenLoop",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ShowFor",
-                        "excluded": true
-                    },
-                    {
-                        "name": "CompletedSteps#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "RequiredStepsToWin#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDragBegan",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnReceived",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnPhoneTapped",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SunflowerRoutine",
-                        "excluded": true
-                    },
-                    {
-                        "name": "PhoneRoutine",
-                        "excluded": true
-                    },
-                    {
-                        "name": "AddStep",
-                        "excluded": false
-                    },
-                    {
-                        "name": "UpdateProgress",
-                        "excluded": false
-                    },
-                    {
-                        "name": "WinRoutine",
-                        "excluded": true
-                    },
-                    {
-                        "name": "TriggerTimeoutLose",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnCTAButtonClicked",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    },
-                    {
-                        "name": "ShowHint",
-                        "excluded": false
-                    },
-                    {
-                        "name": "HintTargetFor",
-                        "excluded": true
-                    },
-                    {
-                        "name": "SfxFor",
-                        "excluded": true
-                    },
-                    {
-                        "name": "PlaySfx",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SetBlock",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
                 "className": "LunaController",
                 "staticMethods": [],
                 "instanceMethods": [
@@ -34800,7 +34417,7 @@
                     },
                     {
                         "name": "WorldToScreenPoint",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FlipLayoutOnAxis",
@@ -35135,24 +34752,6 @@
                 ]
             },
             {
-                "className": "L59Tween",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "OutQuad",
-                        "excluded": false
-                    },
-                    {
-                        "name": "InQuart",
-                        "excluded": false
-                    },
-                    {
-                        "name": "MoveAnchored",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
                 "className": "UnityEngine.PlayerPrefs.SessionStorageWrapper",
                 "staticMethods": [],
                 "instanceMethods": [
@@ -35267,54 +34866,6 @@
                 ]
             },
             {
-                "className": "L104Action",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "L104Draggable",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnBeginDrag",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDrag",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnEndDrag",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ReturnHome",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Consume",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
                 "className": "L104Fitter",
                 "staticMethods": [],
                 "instanceMethods": [
@@ -35341,76 +34892,6 @@
                 ]
             },
             {
-                "className": "L104Hint",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "IsShowing#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Hide",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ShowNext",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Awake",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
-                "className": "L104Receiver",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Done#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Initialize",
-                        "excluded": false
-                    },
-                    {
-                        "name": "ApplyState",
-                        "excluded": false
-                    },
-                    {
-                        "name": "CanReceive",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Advance",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "L104Sound",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
                 "className": "PlayableLevel",
                 "staticMethods": [],
                 "instanceMethods": [
@@ -35421,93 +34902,97 @@
                 ]
             },
             {
-                "className": "Level104Controller",
+                "className": "UnityEngine.UI.BaseMeshEffect",
                 "staticMethods": [],
                 "instanceMethods": [
                     {
-                        "name": "CanInteract#get",
+                        "name": "graphic#get",
                         "excluded": false
                     },
                     {
-                        "name": "init",
+                        "name": "OnEnable",
                         "excluded": false
                     },
                     {
-                        "name": "Awake",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnDestroy",
+                        "name": "OnDisable",
                         "excluded": true
                     },
                     {
-                        "name": "Update",
-                        "excluded": false
-                    },
-                    {
-                        "name": "HideHint",
-                        "excluded": false
-                    },
-                    {
-                        "name": "FindAt",
-                        "excluded": false
-                    },
-                    {
-                        "name": "SetDropTargets",
-                        "excluded": false
-                    },
-                    {
-                        "name": "TryReceive",
-                        "excluded": false
-                    },
-                    {
-                        "name": "AnimationLength",
+                        "name": "OnDidApplyAnimationProperties",
                         "excluded": true
                     },
                     {
-                        "name": "ApplyAction",
-                        "excluded": false
-                    },
-                    {
-                        "name": "UnlockAfter",
-                        "excluded": true
-                    },
-                    {
-                        "name": "PlaySound",
-                        "excluded": false
-                    },
-                    {
-                        "name": "FinishWin",
-                        "excluded": true
-                    },
-                    {
-                        "name": "TriggerTimeoutLose",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Publish",
-                        "excluded": false
-                    },
-                    {
-                        "name": "NotifyEnded",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnCTAButtonClicked",
-                        "excluded": true
-                    },
-                    {
-                        "name": "ContainsSurface",
+                        "name": "ModifyMesh",
                         "excluded": true
                     }
                 ]
             },
             {
-                "className": "L107Draggable",
+                "className": "UnityEngine.UI.Shadow",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "effectColor#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "effectColor#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "effectDistance#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "effectDistance#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "useGraphicAlpha#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "useGraphicAlpha#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyShadowZeroAlloc",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyShadow",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ModifyMesh$1",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.Outline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ModifyMesh$1",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "L90Draggable",
                 "staticMethods": [],
                 "instanceMethods": [
                     {
@@ -35527,29 +35012,29 @@
                         "excluded": false
                     },
                     {
+                        "name": "Follow",
+                        "excluded": false
+                    },
+                    {
                         "name": "OnEndDrag",
                         "excluded": false
                     },
                     {
                         "name": "ReturnHome",
                         "excluded": false
-                    },
-                    {
-                        "name": "Consume",
-                        "excluded": false
                     }
                 ]
             },
             {
-                "className": "L107Hint",
+                "className": "L90Hint",
                 "staticMethods": [],
                 "instanceMethods": [
                     {
-                        "name": "IsShowing#get",
+                        "name": "Center",
                         "excluded": false
                     },
                     {
-                        "name": "init",
+                        "name": "IsShowing#get",
                         "excluded": false
                     },
                     {
@@ -35561,7 +35046,7 @@
                         "excluded": false
                     },
                     {
-                        "name": "ShowNext",
+                        "name": "Show",
                         "excluded": false
                     },
                     {
@@ -35571,37 +35056,7 @@
                 ]
             },
             {
-                "className": "L107Receiver",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Area",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Initialize",
-                        "excluded": false
-                    },
-                    {
-                        "name": "CanReceive",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Complete",
-                        "excluded": false
-                    },
-                    {
-                        "name": "HitArea",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
-                "className": "SpineSlotHider",
+                "className": "L90LoseFX",
                 "staticMethods": [],
                 "instanceMethods": [
                     {
@@ -35613,21 +35068,39 @@
                         "excluded": false
                     },
                     {
-                        "name": "OnDisable",
-                        "excluded": true
+                        "name": "FitArea",
+                        "excluded": false
                     },
                     {
-                        "name": "HideSlots",
+                        "name": "Sequence",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
                         "excluded": false
                     }
                 ]
             },
             {
-                "className": "Level107Controller",
+                "className": "L90Tap",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "OnPointerClick",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Level90Controller",
                 "staticMethods": [],
                 "instanceMethods": [
                     {
                         "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Duration",
                         "excluded": false
                     },
                     {
@@ -35640,6 +35113,10 @@
                     },
                     {
                         "name": "SetSkin",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RequiredStepsToWin#get",
                         "excluded": false
                     },
                     {
@@ -35663,23 +35140,19 @@
                         "excluded": false
                     },
                     {
-                        "name": "HideHint",
+                        "name": "Flow",
                         "excluded": false
                     },
                     {
-                        "name": "FindAt",
+                        "name": "NextRound",
                         "excluded": false
                     },
                     {
-                        "name": "TryReceive",
+                        "name": "WaitTap",
                         "excluded": false
                     },
                     {
-                        "name": "WinRoutine",
-                        "excluded": true
-                    },
-                    {
-                        "name": "TriggerTimeoutLose",
+                        "name": "Choose",
                         "excluded": false
                     },
                     {
@@ -35687,16 +35160,56 @@
                         "excluded": false
                     },
                     {
-                        "name": "MoveMan",
+                        "name": "OnHelp",
                         "excluded": false
                     },
                     {
-                        "name": "PlayVoice",
+                        "name": "OnHide",
                         "excluded": false
                     },
                     {
-                        "name": "PlaySfx",
-                        "excluded": true
+                        "name": "OnTap",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDragStarted",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnItemDropped",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TriggerTimeoutLose",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetHint",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetHint$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClearHint",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetButtons",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Scale",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Voice",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Anim",
+                        "excluded": false
                     },
                     {
                         "name": "Publish",
@@ -35708,6 +35221,36 @@
                     },
                     {
                         "name": "OnCTAButtonClicked",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SafeLength",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Leave",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.WaitForSecondsRealtime",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "keepWaiting#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Reset",
                         "excluded": false
                     }
                 ]
@@ -35828,6 +35371,76 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/05 Assets/UI/Levels/Level107/ImageAtlas/pc_blue.png"
+                    },
+                    {
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
+                        "compression": "none",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Fonts/Level104NumbersSDF.asset"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level90/Anims/IT + Cut Scene 4-5/IT + Cut Scene 4-5.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level90/Anims/BG + Girl/BG + Girl.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level90/Anims/Cut_Scene 1/Cut_Scene 1.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level90/Anims/Cut_Scene 2/Cut_Scene 2.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level90/Anims/Cut_Scene 3/Cut_Scene 3.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level90/Anims/Cut_Scene 6/Cut_Scene 6.png"
                     }
                 ]
             },
@@ -36161,6 +35774,16 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/_Game/Level107/Audio/BEQ_BMG_V41.mp3"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 32,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level90/Audio/BG_Horror.mp3"
                     }
                 ]
             },

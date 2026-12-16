@@ -1,0 +1,18 @@
+Cut_Scene 2.png
+size:1340,360
+filter:Linear,Linear
+pma:true
+R_hand_police
+bounds:2,2,216,82
+card_1
+bounds:220,6,39,20
+offsets:1,1,41,22
+card_2
+bounds:808,16,527,340
+offsets:1,1,529,342
+police
+bounds:2,86,270,804
+rotate:90
+police_scary
+bounds:220,28,64,56
+offsets:1,1,66,59

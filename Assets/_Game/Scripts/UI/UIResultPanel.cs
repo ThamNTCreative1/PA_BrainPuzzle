@@ -126,7 +126,7 @@ namespace EscapeBigHead
             }
             else
             {
-                L59Luna.InstallFullGame();
+                Luna.Unity.Playable.InstallFullGame();
             }
         }
     }
