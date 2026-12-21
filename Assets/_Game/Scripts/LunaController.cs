@@ -165,19 +165,15 @@ public class LunaController : MonoBehaviour
         {
             Level49GameController.Instance.TriggerTimeoutLose();
         }
-        else
-        {
-            ShowEndCard();
-        }
 
-        Luna.Unity.Playable.InstallFullGame();
+        // Hết giờ: chỉ hiện button CTA trong suốt, người chơi bấm mới gọi InstallFullGame.
+        ShowEndCard();
         Luna.Unity.LifeCycle.GameEnded();
     }
 
     public void ShowEndCard()
     {
         if (endCard != null) endCard.gameObject.SetActive(true);
-        Luna.Unity.Playable.InstallFullGame();
     }
 
     public void ClickCTA()
