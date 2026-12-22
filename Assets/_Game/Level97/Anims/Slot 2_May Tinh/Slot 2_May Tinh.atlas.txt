@@ -1,0 +1,12 @@
+Slot 2_May Tinh.png
+size:388,204
+filter:Linear,Linear
+pma:true
+laptop
+bounds:237,21,180,147
+offsets:1,1,182,149
+rotate:90
+pc
+bounds:2,2,199,233
+offsets:1,1,202,235
+rotate:90

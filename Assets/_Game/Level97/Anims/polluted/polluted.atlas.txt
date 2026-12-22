@@ -1,0 +1,7 @@
+polluted.png
+size:692,1264
+filter:Linear,Linear
+pma:true
+polluted
+bounds:2,2,685,1258
+offsets:1,1,687,1260

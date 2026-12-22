@@ -1,0 +1,10 @@
+Slot 8_Tu Quan Ao.png
+size:672,480
+filter:Linear,Linear
+pma:true
+closet_new
+bounds:336,3,331,472
+offsets:2,2,334,475
+closet_old
+bounds:2,2,332,473
+offsets:2,2,335,476

@@ -1,0 +1,23 @@
+Slot 6_Thung Giay.png
+size:456,196
+filter:Linear,Linear
+pma:true
+box
+bounds:2,3,230,188
+offsets:2,1,233,190
+trash_1
+bounds:361,2,87,25
+offsets:2,1,90,27
+trash_2
+bounds:361,137,91,54
+offsets:1,1,94,56
+trash_bin_2
+bounds:234,19,125,172
+offsets:1,1,127,174
+trash_bin_closed
+bounds:361,29,106,41
+offsets:1,1,108,43
+rotate:90
+trash_bin_opened
+bounds:404,39,40,96
+offsets:1,1,42,98

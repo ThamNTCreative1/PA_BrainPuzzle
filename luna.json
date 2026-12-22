@@ -1,8 +1,8 @@
 {
     "version": "7.2.0",
     "projectId": "62f8abeca0345f546a1526a76d57a51c",
-    "applicationID": 43267,
-    "creativeName": "C1_2612_DatDV_BTNS_V07_NgocBTU",
+    "applicationID": 36041,
+    "creativeName": "C1_2612_DatDV_BTTP_V23_NgocBTU",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -130,7 +130,7 @@
             ]
         },
         "scenes": [
-            "Assets/Scenes/Level90.unity"
+            "Assets/Scenes/Level97.unity"
         ],
         "disabledScenes": [],
         "startupScene": 0,
@@ -35441,6 +35441,86 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/_Game/Level90/Anims/Cut_Scene 6/Cut_Scene 6.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level97/Anims/Slot 8_Tu Quan Ao/Slot 8_Tu Quan Ao.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level97/Anims/Man_Slot 4_Cai Ghe/Man_Slot 4_Cai Ghe.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level97/Anims/Slot 1_Ban Go/Slot 1_Ban Go.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level97/Anims/Slot 3_San Nha/Slot 3_San Nha.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level97/Anims/Slot 7_Nha Ve Sinh/Slot 7_Nha Ve Sinh.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level97/Textures/man_1.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level97/Anims/Slot 5_Cai Giuong/Slot 5_Cai Giuong.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level97/Anims/Girl/Girl.png"
                     }
                 ]
             },
@@ -35784,6 +35864,16 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/_Game/Level90/Audio/BG_Horror.mp3"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 32,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Level97/Audio/L97_BGM.ogg"
                     }
                 ]
             },

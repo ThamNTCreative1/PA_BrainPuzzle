@@ -1,0 +1,16 @@
+Slot 5_Cai Giuong.png
+size:1168,276
+filter:Linear,Linear
+pma:true
+bed_new
+bounds:2,2,271,516
+offsets:1,1,273,518
+rotate:90
+bed_old
+bounds:520,2,271,516
+offsets:1,1,273,518
+rotate:90
+pillow_wibu
+bounds:1038,108,165,125
+offsets:2,2,168,128
+rotate:90

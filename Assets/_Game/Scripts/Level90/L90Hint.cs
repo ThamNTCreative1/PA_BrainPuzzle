@@ -4,7 +4,9 @@ using UnityEngine;
 // or swings back and forth between two buttons with a tap on each (ShowSwing).
 public class L90Hint : MonoBehaviour {
     public RectTransform hand;
-    RectTransform from, to; float started; bool swing;
+    RectTransform from, to; float started; bool swing; int loops;
+    // One slide of the drag hint (pause, move, pause).
+    public const float DragCycle = 1.95f;
 
     public bool IsShowing { get { return from != null && hand != null && hand.gameObject.activeSelf; } }
     void Awake() { if (hand != null) hand.pivot = new Vector2(.08f, .92f); }
@@ -14,9 +16,12 @@ public class L90Hint : MonoBehaviour {
         if (hand != null) { hand.localScale = Vector3.one; hand.gameObject.SetActive(false); }
     }
 
-    public void Show(RectTransform a, RectTransform b) {
+    // loopCount > 0: a drag hint plays that many slides back to back, then hides itself.
+    public void Show(RectTransform a, RectTransform b) { Show(a, b, 0); }
+
+    public void Show(RectTransform a, RectTransform b, int loopCount) {
         Hide(); if (hand == null || a == null) return;
-        from = a; to = b; started = Time.time;
+        from = a; to = b; started = Time.time; loops = loopCount;
         hand.position = Center(a); hand.SetAsLastSibling(); hand.gameObject.SetActive(true);
     }
 
@@ -47,7 +52,8 @@ public class L90Hint : MonoBehaviour {
             float s = 1f - 0.15f * Mathf.Abs(Mathf.Sin(time * 4f));
             hand.localScale = new Vector3(s, s, 1);
         } else {
-            float t = Mathf.Clamp01((time % 1.95f - .55f) / 1.1f);
+            if (loops > 0 && time >= loops * DragCycle) { Hide(); return; }
+            float t = Mathf.Clamp01((time % DragCycle - .55f) / 1.1f);
             hand.position = Vector3.Lerp(Center(from), Center(to), Mathf.SmoothStep(0, 1, t));
         }
     }

@@ -1,0 +1,10 @@
+Slot 1_Ban Go.png
+size:496,452
+filter:Linear,Linear
+pma:true
+table_new
+bounds:2,2,246,446
+offsets:1,1,248,448
+table_old
+bounds:250,2,242,446
+offsets:1,1,244,448

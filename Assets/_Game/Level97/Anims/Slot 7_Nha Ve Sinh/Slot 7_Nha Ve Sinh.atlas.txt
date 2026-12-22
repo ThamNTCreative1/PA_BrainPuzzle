@@ -1,0 +1,16 @@
+Slot 7_Nha Ve Sinh.png
+size:512,596
+filter:Linear,Linear
+pma:true
+door_toilet_closed
+bounds:2,135,220,459
+offsets:1,1,222,461
+door_toilet_opened
+bounds:446,48,63,546
+offsets:1,1,65,548
+man_bathe
+bounds:2,2,131,379
+rotate:90
+toilet_new
+bounds:224,136,220,458
+offsets:1,1,222,460

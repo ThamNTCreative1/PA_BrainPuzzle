@@ -1,0 +1,22 @@
+Slot 9_Tam Anh.png
+size:780,280
+filter:Linear,Linear
+pma:true
+fan
+bounds:555,37,216,103
+offsets:1,1,218,105
+pic
+bounds:555,142,220,136
+offsets:1,1,222,138
+smoke copy 2
+bounds:279,2,274,276
+offsets:1,8,291,291
+smoke
+bounds:279,2,274,276
+offsets:1,8,291,291
+smoke copy
+bounds:279,2,274,276
+offsets:1,8,291,291
+smoke copy 3
+bounds:2,2,275,276
+offsets:1,9,291,291

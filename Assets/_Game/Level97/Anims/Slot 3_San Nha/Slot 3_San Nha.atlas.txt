@@ -1,0 +1,12 @@
+Slot 3_San Nha.png
+size:1280,808
+filter:Linear,Linear
+pma:true
+floor_new
+bounds:2,2,804,665
+offsets:1,1,806,667
+rotate:90
+wall_new
+bounds:669,10,796,609
+offsets:1,1,798,611
+rotate:90
