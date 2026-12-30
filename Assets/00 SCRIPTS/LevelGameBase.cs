@@ -12,8 +12,12 @@ public abstract class LevelGameBase : MonoBehaviour
 
     public event Action OnStepDone;
     public event Action OnGameEnd;
+    public event Action OnItemClick;   // mỗi lần nhấn trúng một item còn làm được (kéo: lúc vừa nhấn, chưa cần thả)
 
     public abstract void TimeUp();
+
+    // Dừng thao tác gameplay khi màn CTA đã phủ (LunaController gọi); level cũ không override thì bỏ qua
+    public virtual void Freeze() { }
 
     protected virtual void Awake()
     {
@@ -28,6 +32,11 @@ public abstract class LevelGameBase : MonoBehaviour
     protected void RaiseStepDone()
     {
         if (OnStepDone != null) OnStepDone();
+    }
+
+    protected void RaiseItemClick()
+    {
+        if (OnItemClick != null) OnItemClick();
     }
 
     protected void RaiseGameEnd()

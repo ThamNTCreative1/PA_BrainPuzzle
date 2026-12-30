@@ -1,0 +1,17 @@
+den_pin.png
+size:472,304
+filter:Linear,Linear
+pma:false
+chum_den
+bounds:2,2,297,313
+rotate:90
+fx_lap
+bounds:317,11,52,52
+offsets:6,6,64,64
+fx_loe
+bounds:317,135,164,150
+offsets:8,15,180,180
+rotate:90
+item_den_pin
+bounds:317,65,112,68
+offsets:3,3,118,74

@@ -16,6 +16,12 @@ public class DriveStep
     [Header("Khi đang kéo (thả trượt -> trả lại)")]
     public List<GameObject> ShowWhileDragging = new List<GameObject>();   // vd ảnh đầy đủ theo tay, nắp xe mở
     public List<GameObject> HideWhileDragging = new List<GameObject>();   // vd hình cắt trong ba lô
+    // Đồ lấy ra từ người nhân vật (vd áo khoác, tóc giả): lúc kéo đổi anim/skin, thả trượt thì trả lại
+    public SkeletonGraphic PickupSkeleton;
+    public string PickupAnim;
+    public string RestoreAnim;
+    public string PickupSkin;
+    public string RestoreSkin;
 
     [Header("Khi hoàn thành")]
     public List<DriveToggle> Toggles = new List<DriveToggle>();
@@ -23,6 +29,7 @@ public class DriveStep
     public List<DriveSkinPart> SkinParts = new List<DriveSkinPart>();
     public List<DriveFade> Fades = new List<DriveFade>();
     public List<DriveMove> Moves = new List<DriveMove>();
+    public List<DriveScale> Scales = new List<DriveScale>();
     public List<DriveSfx> Sfx = new List<DriveSfx>();
 
     [System.NonSerialized] public bool Done;
@@ -43,6 +50,7 @@ public class DriveToggle
 }
 
 // Sau Delay giây: chạy Anim (lặp) trong Time giây -> [Then trong ThenTime giây] -> Next (lặp). Next rỗng = giữ anim cuối.
+// Once: Anim chỉ chạy 1 lần, không lặp (vd đèn pin chiếu rồi tắt).
 [System.Serializable]
 public class DriveAnim
 {
@@ -53,15 +61,28 @@ public class DriveAnim
     public string Then;
     public float ThenTime;
     public string Next;
+    public bool Once;
 }
 
-// Mờ dần (CanvasGroup alpha -> 0) sau Delay giây
+// Mờ dần CanvasGroup alpha -> To sau Delay giây (To mặc định 0 = biến mất)
 [System.Serializable]
 public class DriveFade
 {
     public GameObject Target;
     public float Delay;
     public float Duration;
+    public float To;
+}
+
+// Đổi localScale tới To sau Delay giây
+[System.Serializable]
+public class DriveScale
+{
+    public Transform Target;
+    public float Delay;
+    public Vector3 To = Vector3.one;
+    public float Duration;
+    public DG.Tweening.Ease Ease = DG.Tweening.Ease.Linear;
 }
 
 // Dời anchoredPosition tới To sau Delay giây (Duration 0 = dịch ngay)

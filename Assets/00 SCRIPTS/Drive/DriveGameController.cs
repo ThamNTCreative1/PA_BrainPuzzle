@@ -39,6 +39,8 @@ public class DriveGameController : LevelGameBase
     public int HintCount = 1;
     public RectTransform Hand;
     public int TutorialStepIndex = 0;
+    public float DragCountTime = 0.5f;  // item kéo thả: nhấc lên giữ kéo đủ chừng này giây mới tính 1 count. LunaController ghi đè bằng field Luna
+    public float IdleHintDelay = 2f;    // không thao tác quá chừng này giây -> tay gợi ý bước kế (không trừ lượt Hint); <= 0: tắt. LunaController ghi đè bằng field Luna
 
     [Header("Sound")]
     public AudioClip DefaultPickupSfx;
@@ -55,6 +57,10 @@ public class DriveGameController : LevelGameBase
     private DriveStep dragging;
     private Vector3 dragOffset;
     private float lockUntil;
+    private float idleTime;
+    private bool frozen;
+    private float dragTime;
+    private bool dragCounted;
     private readonly Dictionary<SkeletonGraphic, Coroutine> animRoutines = new Dictionary<SkeletonGraphic, Coroutine>();
     private readonly Dictionary<SkeletonGraphic, List<string>> wornParts = new Dictionary<SkeletonGraphic, List<string>>();
     private readonly List<RaycastResult> rayResults = new List<RaycastResult>();
@@ -92,12 +98,50 @@ public class DriveGameController : LevelGameBase
     {
         if (Ended) return;
 
-        if (Input.GetMouseButtonDown(0)) PointerDown();
+        // Đã phủ màn CTA: không nhận thao tác mới (món đang cầm đã bị trả về chỗ cũ trong Freeze)
+        if (!frozen && Input.GetMouseButtonDown(0)) PointerDown();
         if (dragging != null)
         {
             MoveDrag();
-            if (Input.GetMouseButtonUp(0)) PointerUp();
+            dragTime += Time.deltaTime;
+            if (!dragCounted && dragTime >= DragCountTime)
+            {
+                dragCounted = true;
+                RaiseItemClick();   // đủ count -> EndGame, Freeze() trả item về chỗ cũ
+            }
+            if (dragging != null && Input.GetMouseButtonUp(0)) PointerUp();
         }
+        if (!frozen) UpdateIdleHint();
+    }
+
+    // Người chơi đứng yên IdleHintDelay giây (không chạm, không kéo, không đang chờ anim) -> hiện tay chỉ bước kế
+    private void UpdateIdleHint()
+    {
+        if (IdleHintDelay <= 0f || handMode != HandMode.None || dragging != null || Locked || Input.GetMouseButton(0))
+        {
+            idleTime = 0f;
+            return;
+        }
+        idleTime += Time.deltaTime;
+        if (idleTime < IdleHintDelay) return;
+        idleTime = 0f;
+        DriveStep step = FirstAvailable();
+        if (step == null) return;
+        PlayHandOn(step);
+        handMode = HandMode.Tutorial; // ẩn ở lần chạm kế tiếp
+    }
+
+    // Màn CTA đã phủ (đủ số click cấu hình): không nhận thao tác mới; món đang cầm bay về chỗ cũ ngay, anim đang chạy vẫn tiếp tục
+    public override void Freeze()
+    {
+        if (frozen) return;
+        frozen = true;
+        if (dragging != null)
+        {
+            ReturnStep(dragging);
+            dragging = null;
+        }
+        HideHand();
     }
 
     private void PointerDown()
@@ -109,9 +153,11 @@ public class DriveGameController : LevelGameBase
         if (step == null) return;
         if (step.IsTap)
         {
-            CompleteStep(step);
+            CompleteStep(step);   // item chạm: phản ứng chạy rồi mới tính click (CTA có thể phủ ngay sau)
+            RaiseItemClick();
             return;
         }
+        // Item kéo thả: nhấc lên rồi giữ kéo đủ DragCountTime giây mới tính 1 count (xem Update); thả sớm hơn thì không tính
         BeginDrag(step);
     }
 
@@ -145,9 +191,12 @@ public class DriveGameController : LevelGameBase
         step.Drag.SetParent(DragLayer, true);
         step.Drag.SetAsLastSibling();
         dragOffset = step.Drag.position - (Vector3)(Vector2)Input.mousePosition;
+        dragTime = 0f;
+        dragCounted = false;
 
         foreach (GameObject go in step.ShowWhileDragging) if (go) go.SetActive(true);
         foreach (GameObject go in step.HideWhileDragging) if (go) go.SetActive(false);
+        PoseSkeleton(step.PickupSkeleton, step.PickupAnim, step.PickupSkin);
         if (DefaultPickupSfx) PlayClip(DefaultPickupSfx);
 
         if (handMode == HandMode.Guide && Hand) Hand.gameObject.SetActive(false);
@@ -199,7 +248,25 @@ public class DriveGameController : LevelGameBase
             step.Drag.localPosition = local;
             foreach (GameObject go in step.ShowWhileDragging) if (go) go.SetActive(false);
             foreach (GameObject go in step.HideWhileDragging) if (go) go.SetActive(true);
+            PoseSkeleton(step.PickupSkeleton, step.RestoreAnim, step.RestoreSkin);
         });
+    }
+
+    // Đổi anim (lặp) và/hoặc skin của nhân vật ngay lập tức (rỗng = giữ nguyên)
+    private void PoseSkeleton(SkeletonGraphic sg, string anim, string skin)
+    {
+        if (sg == null || sg.Skeleton == null) return;
+        if (!string.IsNullOrEmpty(skin))
+        {
+            sg.Skeleton.SetSkin(skin);
+            sg.Skeleton.SetSlotsToSetupPose();
+            sg.AnimationState.Apply(sg.Skeleton);
+        }
+        if (!string.IsNullOrEmpty(anim))
+        {
+            StopAnimRoutine(sg);
+            sg.AnimationState.SetAnimation(0, anim, true);
+        }
     }
 
     // ---------------- Bước hoàn thành ----------------
@@ -214,14 +281,25 @@ public class DriveGameController : LevelGameBase
         foreach (DriveAnim a in step.Anims) if (a.Skeleton) Delayed(a.Delay, () => PlayTimed(a));
         foreach (DriveFade f in step.Fades) if (f.Target) Delayed(f.Delay, () => Fade(f));
         foreach (DriveMove mv in step.Moves) if (mv.Target) Delayed(mv.Delay, () => Move(mv));
+        foreach (DriveScale sc in step.Scales) if (sc.Target) Delayed(sc.Delay, () => Scale(sc));
         foreach (DriveSfx s in step.Sfx) if (s.Clip) Delayed(s.Delay, () => PlayClip(s.Clip));
 
         if (guideStep == step) HideHand();
 
         CurrentStep++;
         UpdateProgressUI();
+        OnStepCompleted(step);
         RaiseStepDone();
         if (CurrentStep >= MaxStep) StartCoroutine(EndRoutine(true));
+    }
+
+    // Level con thêm phản ứng phụ thuộc số bước đã xong (CurrentStep đã tăng). Có thể đổi WinDelay / LockTime ở đây.
+    protected virtual void OnStepCompleted(DriveStep step) { }
+
+    // Khoá mọi thao tác tới thời điểm Time.time + seconds (< 0: khoá luôn)
+    protected void LockFor(float seconds)
+    {
+        lockUntil = seconds < 0 ? -1f : Time.time + seconds;
     }
 
     private bool CanDo(int index)
@@ -237,7 +315,14 @@ public class DriveGameController : LevelGameBase
         CanvasGroup cg = f.Target.GetComponent<CanvasGroup>();
         if (cg == null) cg = f.Target.AddComponent<CanvasGroup>();
         cg.DOKill();
-        cg.DOFade(0f, f.Duration);
+        cg.DOFade(f.To, f.Duration);
+    }
+
+    private static void Scale(DriveScale s)
+    {
+        s.Target.DOKill();
+        if (s.Duration <= 0f) s.Target.localScale = s.To;
+        else s.Target.DOScale(s.To, s.Duration).SetEase(s.Ease);
     }
 
     private static void Move(DriveMove m)
@@ -247,7 +332,7 @@ public class DriveGameController : LevelGameBase
         else m.Target.DOAnchorPos(m.To, m.Duration).SetEase(m.Ease);
     }
 
-    private void Delayed(float delay, System.Action action)
+    protected void Delayed(float delay, System.Action action)
     {
         if (delay <= 0f) action();
         else StartCoroutine(DelayedRoutine(delay, action));
@@ -301,10 +386,10 @@ public class DriveGameController : LevelGameBase
 
     public void OnHintClick()
     {
-        if (Ended) return;
+        if (Ended || frozen) return;
         if (HintCount <= 0)
         {
-            Luna.Unity.Playable.InstallFullGame();
+            LunaController.RequestStore();
             return;
         }
         DriveStep step = FirstAvailable();
@@ -393,7 +478,7 @@ public class DriveGameController : LevelGameBase
         sg.AnimationState.Apply(sg.Skeleton);
     }
 
-    private void PlayTimed(DriveAnim a)
+    protected void PlayTimed(DriveAnim a)
     {
         StopAnimRoutine(a.Skeleton);
         animRoutines[a.Skeleton] = StartCoroutine(TimedAnim(a));
@@ -402,7 +487,7 @@ public class DriveGameController : LevelGameBase
     private IEnumerator TimedAnim(DriveAnim a)
     {
         SkeletonGraphic sg = a.Skeleton;
-        sg.AnimationState.SetAnimation(0, a.Anim, true);
+        sg.AnimationState.SetAnimation(0, a.Anim, !a.Once);
         if (!string.IsNullOrEmpty(a.Then))
         {
             yield return new WaitForSeconds(a.Time);
@@ -418,7 +503,7 @@ public class DriveGameController : LevelGameBase
         sg.AnimationState.SetAnimation(0, a.Next, true);
     }
 
-    private void StopAnimRoutine(SkeletonGraphic sg)
+    protected void StopAnimRoutine(SkeletonGraphic sg)
     {
         Coroutine c;
         if (animRoutines.TryGetValue(sg, out c) && c != null) StopCoroutine(c);
@@ -426,7 +511,7 @@ public class DriveGameController : LevelGameBase
     }
 
     // ---------------- Sound ----------------
-    private void PlayClip(AudioClip clip)
+    protected void PlayClip(AudioClip clip)
     {
         if (AudioController.Ins && clip) AudioController.Ins.PlaySFX(clip);
     }

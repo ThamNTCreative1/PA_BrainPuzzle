@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: 20acc1447e54dc445b610dbac22fe331
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4936234680845217407
+    second: chuot_0
+  - first:
+      213: -3256885663696803684
+    second: chuot_1
+  - first:
+      213: -3246092997746223517
+    second: chuot_2
+  - first:
+      213: 5963181879662509848
+    second: chuot_3
+  - first:
+      213: -4680577053803371817
+    second: chuot_4
+  - first:
+      213: -7338602646545256543
+    second: chuot_5
+  - first:
+      213: -7883813197001720421
+    second: chuot_6
+  - first:
+      213: 5185881154883881963
+    second: chuot_7
+  - first:
+      213: -2011167118254210743
+    second: chuot_8
+  - first:
+      213: 6335087660776056602
+    second: chuot_9
+  - first:
+      213: 6875059699245775999
+    second: chuot_10
+  - first:
+      213: -7677872836042285078
+    second: chuot_11
+  - first:
+      213: 3281918815079473117
+    second: chuot_12
+  - first:
+      213: -1506211792778791839
+    second: chuot_13
+  - first:
+      213: 1567760851449309714
+    second: chuot_14
+  - first:
+      213: 7270616741118744783
+    second: chuot_15
+  - first:
+      213: 5553500728391745358
+    second: chuot_16
+  - first:
+      213: 8596187642502125627
+    second: chuot_17
+  - first:
+      213: 1900455800058020606
+    second: chuot_18
+  - first:
+      213: 5726451082756060904
+    second: chuot_19
+  - first:
+      213: 3765181944841214058
+    second: chuot_20
+  - first:
+      213: -2565311030162701960
+    second: chuot_21
+  - first:
+      213: -6445033219701947133
+    second: chuot_22
+  - first:
+      213: 6365647612199717473
+    second: chuot_23
+  - first:
+      213: 4256833116376138054
+    second: chuot_24
+  - first:
+      213: -3295623595215360480
+    second: chuot_25
+  - first:
+      213: -7760745259798747453
+    second: chuot_26
+  - first:
+      213: 8381121256108909407
+    second: chuot_27
+  - first:
+      213: -599736746572607880
+    second: chuot_28
+  - first:
+      213: -6954288423262517743
+    second: chuot_29
+  - first:
+      213: -8091133085551413838
+    second: chuot_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: chuot_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1
+        width: 373
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e2eb7f947018440800000000000000
+      internalID: 4936234680845217407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 388
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c982a4d9eb73dc2d0800000000000000
+      internalID: -3256885663696803684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_2
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 1
+        width: 362
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3661479fd9f83f2d0800000000000000
+      internalID: -3246092997746223517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_3
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1
+        width: 362
+        height: 418
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f7454435a71c250800000000000000
+      internalID: 5963181879662509848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_4
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 414
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2a434e7ff3b0fb0800000000000000
+      internalID: -4680577053803371817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_5
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 412
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afade846cb082a90800000000000000
+      internalID: -7338602646545256543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_6
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 290
+        width: 103
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9dfc25eaa1179290800000000000000
+      internalID: -7883813197001720421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_7
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 290
+        width: 116
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb0f343f63f7f740800000000000000
+      internalID: 5185881154883881963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_8
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 1
+        width: 399
+        height: 408
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941038c5926e614e0800000000000000
+      internalID: -2011167118254210743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_9
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 373
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a176489a9a0cae750800000000000000
+      internalID: 6335087660776056602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 230
+        width: 70
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cf52fee5e196f50800000000000000
+      internalID: 6875059699245775999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_11
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 250
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef1411b557b27590800000000000000
+      internalID: -7677872836042285078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_12
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 235
+        width: 60
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf9b7226c7bb8d20800000000000000
+      internalID: 3281918815079473117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_13
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 252
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1647aeeca5cd81be0800000000000000
+      internalID: -1506211792778791839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_14
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 217
+        width: 44
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a6663203ec1c510800000000000000
+      internalID: 1567760851449309714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_15
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 183
+        width: 204
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc81468976b66e460800000000000000
+      internalID: 7270616741118744783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_16
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 249
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fb9af1d7ff11d40800000000000000
+      internalID: 5553500728391745358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_17
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 199
+        width: 46
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3811f5cd1bcb4770800000000000000
+      internalID: 8596187642502125627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_18
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 216
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef20ac92b76cf5a10800000000000000
+      internalID: 1900455800058020606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_19
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 183
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e673537be0787f40800000000000000
+      internalID: 5726451082756060904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_20
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 194
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6899f0b70d904430800000000000000
+      internalID: 3765181944841214058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_21
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 123
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871c2cca53f266cd0800000000000000
+      internalID: -2565311030162701960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_22
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 1
+        width: 230
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305c2161f64ae86a0800000000000000
+      internalID: -6445033219701947133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_23
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 151
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a4a72d6c2575850800000000000000
+      internalID: 6365647612199717473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_24
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 135
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64108b96a2f431b30800000000000000
+      internalID: 4256833116376138054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_25
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 79
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02eeac51dc79342d0800000000000000
+      internalID: -3295623595215360480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_26
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 133
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6266ded4b4c4490800000000000000
+      internalID: -7760745259798747453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_27
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 48
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53e8d99069bf4470800000000000000
+      internalID: 8381121256108909407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_28
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 46
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e8ac54b9e4da7f0800000000000000
+      internalID: -599736746572607880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_29
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 26
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11683d146876d7f90800000000000000
+      internalID: -6954288423262517743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chuot_30
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 1
+        width: 63
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b53c4dc35586bf80800000000000000
+      internalID: -8091133085551413838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      chuot_0: 4936234680845217407
+      chuot_1: -3256885663696803684
+      chuot_10: 6875059699245775999
+      chuot_11: -7677872836042285078
+      chuot_12: 3281918815079473117
+      chuot_13: -1506211792778791839
+      chuot_14: 1567760851449309714
+      chuot_15: 7270616741118744783
+      chuot_16: 5553500728391745358
+      chuot_17: 8596187642502125627
+      chuot_18: 1900455800058020606
+      chuot_19: 5726451082756060904
+      chuot_2: -3246092997746223517
+      chuot_20: 3765181944841214058
+      chuot_21: -2565311030162701960
+      chuot_22: -6445033219701947133
+      chuot_23: 6365647612199717473
+      chuot_24: 4256833116376138054
+      chuot_25: -3295623595215360480
+      chuot_26: -7760745259798747453
+      chuot_27: 8381121256108909407
+      chuot_28: -599736746572607880
+      chuot_29: -6954288423262517743
+      chuot_3: 5963181879662509848
+      chuot_30: -8091133085551413838
+      chuot_4: -4680577053803371817
+      chuot_5: -7338602646545256543
+      chuot_6: -7883813197001720421
+      chuot_7: 5185881154883881963
+      chuot_8: -2011167118254210743
+      chuot_9: 6335087660776056602
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

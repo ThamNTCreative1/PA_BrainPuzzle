@@ -1,0 +1,9 @@
+curtain.png
+size:548,412
+filter:Linear,Linear
+pma:false
+fx_lap
+bounds:491,355,52,52
+offsets:6,6,64,64
+item_rem
+bounds:2,2,487,405
