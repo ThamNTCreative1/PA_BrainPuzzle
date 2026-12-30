@@ -192,7 +192,7 @@ namespace Spine.Unity {
 			public Texture originalTexture;
 			public Material replacementMaterial;
 
-			public bool Equals ([Bridge.Ref] AtlasMaterialOverride other) {
+			public bool Equals (AtlasMaterialOverride other) {
 				return overrideEnabled == other.overrideEnabled && originalTexture == other.originalTexture && replacementMaterial == other.replacementMaterial;
 			}
 		}
@@ -203,7 +203,7 @@ namespace Spine.Unity {
 			public Texture originalTexture;
 			public Texture replacementTexture;
 
-			public bool Equals ([Bridge.Ref] AtlasTextureOverride other) {
+			public bool Equals (AtlasTextureOverride other) {
 				return overrideEnabled == other.overrideEnabled && originalTexture == other.originalTexture && replacementTexture == other.replacementTexture;
 			}
 		}

@@ -671,7 +671,7 @@ namespace Spine.Unity.AttachmentTools {
 			return newTexture;
 		}
 
-		static void CopyTexture (Texture2D source, Rect sourceRect, Texture2D destination) {
+		static void CopyTexture (Texture2D source, [Bridge.Ref] Rect sourceRect, Texture2D destination) {
 			if (SystemInfo.copyTextureSupport == UnityEngine.Rendering.CopyTextureSupport.None) {
 				// GetPixels fallback for old devices.
 				Color[] pixelBuffer = source.GetPixels((int)sourceRect.x, (int)sourceRect.y, (int)sourceRect.width, (int)sourceRect.height);
@@ -682,7 +682,7 @@ namespace Spine.Unity.AttachmentTools {
 			}
 		}
 
-		static void CopyTextureApplyPMA (Texture2D source, Rect sourceRect, Texture2D destination) {
+		static void CopyTextureApplyPMA (Texture2D source, [Bridge.Ref] Rect sourceRect, Texture2D destination) {
 			Color[] pixelBuffer = source.GetPixels((int)sourceRect.x, (int)sourceRect.y, (int)sourceRect.width, (int)sourceRect.height);
 			for (int i = 0, n = pixelBuffer.Length; i < n; i++) {
 				Color p = pixelBuffer[i];
@@ -754,7 +754,7 @@ namespace Spine.Unity.AttachmentTools {
 
 		/// <summary>
 		/// Creates a new Spine AtlasRegion according to a Unity UV Rect (x-right, y-up, uv-normalized).</summary>
-		static AtlasRegion UVRectToAtlasRegion (Rect uvRect, AtlasRegion referenceRegion, AtlasPage page) {
+		static AtlasRegion UVRectToAtlasRegion ([Bridge.Ref] Rect uvRect, AtlasRegion referenceRegion, AtlasPage page) {
 			Rect tr = UVRectToTextureRect(uvRect, page.width, page.height);
 			Rect rr = tr.SpineUnityFlipRect(page.height);
 

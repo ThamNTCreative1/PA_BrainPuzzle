@@ -18,11 +18,14 @@ public class LunaController : MonoBehaviour
     [LunaPlaygroundField("AppLovin", 1, "02 Store")] public bool AppLovin = true;
     // Người chơi không thao tác quá số giây này -> tay hướng dẫn chỉ bước tiếp theo (không trừ lượt Hint); 0 = tắt
     [LunaPlaygroundField("Idle Hint Delay (seconds)", 1, "03 Tutorial", false, "Khong tuong tac qua so giay nay thi hien tay huong dan buoc tiep theo (0 = tat)")] public float IdleHintDelay = 2f;
-    [LunaPlaygroundField("BG Color", 1, "04 UI")] public Color BGColor;
-    [LunaPlaygroundField("Game BG Color", 2, "04 UI")] public Color GameBGColor;
-    [LunaPlaygroundField("Level Text Color", 3, "04 UI")] public Color LevelTextColor;
-    [LunaPlaygroundField("Header Text Color", 4, "04 UI")] public Color TitleTextColor;
-    [LunaPlaygroundField("Sub BG Color", 5, "04 UI")] public Color SubBGColor;
+    // Chữ trên Header; để trống = giữ chữ đang có trong scene
+    [LunaPlaygroundField("Level Text", 1, "04 UI", false, "Chu dong Level tren cung (vd: Level 2). De trong = giu nguyen")] public string LevelTextValue = "";
+    [LunaPlaygroundField("Header Text", 2, "04 UI", false, "Chu tieu de duoi dong Level. De trong = giu nguyen")] public string TitleTextValue = "";
+    [LunaPlaygroundField("BG Color", 3, "04 UI")] public Color BGColor;
+    [LunaPlaygroundField("Game BG Color", 4, "04 UI")] public Color GameBGColor;
+    [LunaPlaygroundField("Level Text Color", 5, "04 UI")] public Color LevelTextColor;
+    [LunaPlaygroundField("Header Text Color", 6, "04 UI")] public Color TitleTextColor;
+    [LunaPlaygroundField("Sub BG Color", 7, "04 UI")] public Color SubBGColor;
 
     [SerializeField] private Text time;
     [SerializeField] private Image BGImage;
@@ -67,6 +70,8 @@ public class LunaController : MonoBehaviour
 
         BGImage.color = BGColor;
         GameBGImage.color = GameBGColor;
+        if (!string.IsNullOrEmpty(LevelTextValue)) levelText.text = LevelTextValue;
+        if (!string.IsNullOrEmpty(TitleTextValue)) titleText.text = TitleTextValue;
         levelText.color = LevelTextColor;
         titleText.color = TitleTextColor;
         subBG.color = SubBGColor;

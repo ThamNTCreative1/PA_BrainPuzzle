@@ -39,7 +39,7 @@ namespace Spine.Unity {
 		/// Returns the linear interpolation ratio of <c>a</c> to <c>b</c> that <c>value</c> lies on.
 		/// This is the t value that fulfills <c>value = lerp(a, b, t)</c>.
 		/// </summary>
-		public static Vector2 InverseLerp (Vector2 a, Vector2 b, Vector2 value) {
+		public static Vector2 InverseLerp ([Bridge.Ref] Vector2 a, [Bridge.Ref] Vector2 b, [Bridge.Ref] Vector2 value) {
 			return new Vector2(
 				(value.x - a.x) / (b.x - a.x),
 				(value.y - a.y) / (b.y - a.y));
@@ -49,7 +49,7 @@ namespace Spine.Unity {
 		/// Returns the linear interpolation ratio of <c>a</c> to <c>b</c> that <c>value</c> lies on.
 		/// This is the t value that fulfills <c>value = lerp(a, b, t)</c>.
 		/// </summary>
-		public static Vector3 InverseLerp (Vector3 a, Vector3 b, Vector3 value) {
+		public static Vector3 InverseLerp ([Bridge.Ref] Vector3 a, [Bridge.Ref] Vector3 b, [Bridge.Ref] Vector3 value) {
 			return new Vector3(
 				(value.x - a.x) / (b.x - a.x),
 				(value.y - a.y) / (b.y - a.y),
@@ -60,7 +60,7 @@ namespace Spine.Unity {
 		/// Returns the linear interpolation ratio of <c>a</c> to <c>b</c> that <c>value</c> lies on.
 		/// This is the t value that fulfills <c>value = lerp(a, b, t)</c>.
 		/// </summary>
-		public static Vector4 InverseLerp (Vector4 a, Vector4 b, Vector4 value) {
+		public static Vector4 InverseLerp ([Bridge.Ref] Vector4 a, [Bridge.Ref] Vector4 b, [Bridge.Ref] Vector4 value) {
 			return new Vector4(
 				(value.x - a.x) / (b.x - a.x),
 				(value.y - a.y) / (b.y - a.y),

@@ -122,7 +122,7 @@ public class CrushGameController : LevelGameBase
         BeginDrag(item);
     }
 
-    private CrushItem RaycastItem([Bridge.Ref] Vector2 screenPos)
+    private CrushItem RaycastItem(Vector2 screenPos)
     {
         if (EventSystem.current == null) return null;
         if (pointerData == null) pointerData = new PointerEventData(EventSystem.current);

@@ -100,11 +100,11 @@ namespace Spine {
 		public class AnimationPairComparer : IEqualityComparer<AnimationPair> {
 			public static readonly AnimationPairComparer Instance = new AnimationPairComparer();
 
-			bool IEqualityComparer<AnimationPair>.Equals (AnimationPair x, AnimationPair y) {
+			bool IEqualityComparer<AnimationPair>.Equals ([Bridge.Ref] AnimationPair x, [Bridge.Ref] AnimationPair y) {
 				return ReferenceEquals(x.a1, y.a1) && ReferenceEquals(x.a2, y.a2);
 			}
 
-			int IEqualityComparer<AnimationPair>.GetHashCode (AnimationPair obj) {
+			int IEqualityComparer<AnimationPair>.GetHashCode ([Bridge.Ref] AnimationPair obj) {
 				// from Tuple.CombineHashCodes // return (((h1 << 5) + h1) ^ h2);
 				int h1 = obj.a1.GetHashCode();
 				return (((h1 << 5) + h1) ^ obj.a2.GetHashCode());

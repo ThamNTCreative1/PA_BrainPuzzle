@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 58757f4b9e23d8c44b6c6c5931b93454
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6786862071863117157
+    second: gay_0
+  - first:
+      213: 1921690557823152914
+    second: gay_1
+  - first:
+      213: -6173829781436137677
+    second: gay_2
+  - first:
+      213: -3546175241470038099
+    second: gay_3
+  - first:
+      213: 8161384658210545398
+    second: gay_4
+  - first:
+      213: 2597887920103271576
+    second: gay_5
+  - first:
+      213: -8561486670738242265
+    second: gay_6
+  - first:
+      213: -8664049192215444429
+    second: gay_7
+  - first:
+      213: 3983756813641855308
+    second: gay_8
+  - first:
+      213: -1937282837513551013
+    second: gay_9
+  - first:
+      213: -4745586112605641736
+    second: gay_10
+  - first:
+      213: 2989371021129220194
+    second: gay_11
+  - first:
+      213: -3842176936062643291
+    second: gay_12
+  - first:
+      213: -6559152288872106360
+    second: gay_13
+  - first:
+      213: -4180563337830677749
+    second: gay_14
+  - first:
+      213: -2265416023785575888
+    second: gay_15
+  - first:
+      213: 1386286859703221620
+    second: gay_16
+  - first:
+      213: 6281023274116926161
+    second: gay_17
+  - first:
+      213: -1810086147679921874
+    second: gay_18
+  - first:
+      213: 2816753345672042051
+    second: gay_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gay_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 667
+        width: 438
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56509f49817cf2e50800000000000000
+      internalID: 6786862071863117157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_1
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 817
+        width: 227
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213754b71673baa10800000000000000
+      internalID: 1921690557823152914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_2
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 818
+        width: 198
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f75cd2686225aa0800000000000000
+      internalID: -6173829781436137677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_3
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 920
+        width: 103
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dafa4e4086479cec0800000000000000
+      internalID: -3546175241470038099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_4
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 934
+        width: 78
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe56f31b10134170800000000000000
+      internalID: 8161384658210545398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_5
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 799
+        width: 67
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ca8049c4d8d0420800000000000000
+      internalID: 2597887920103271576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_6
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 221
+        width: 440
+        height: 596
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725c761db3d7f2980800000000000000
+      internalID: -8561486670738242265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_7
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 817
+        width: 133
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3340d7de92d13c780800000000000000
+      internalID: -8664049192215444429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_8
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 755
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c413aa417b5294730800000000000000
+      internalID: 3983756813641855308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_9
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 755
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b534b8006836d15e0800000000000000
+      internalID: -1937282837513551013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_10
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 664
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f32d13e29a442eb0800000000000000
+      internalID: -4745586112605641736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_11
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 489
+        width: 98
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2600148fa116c7920800000000000000
+      internalID: 2989371021129220194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 222
+        width: 465
+        height: 413
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a399c1fe68ddaac0800000000000000
+      internalID: -3842176936062643291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_13
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 606
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8867612ceb539f4a0800000000000000
+      internalID: -6559152288872106360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_14
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 549
+        width: 85
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03c4973bc7abf5c0800000000000000
+      internalID: -4180563337830677749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_15
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 488
+        width: 67
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a68c90120af80e0800000000000000
+      internalID: -2265416023785575888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_16
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 222
+        width: 99
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47df665dd841d3310800000000000000
+      internalID: 1386286859703221620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_17
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 3
+        width: 356
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da43b7b36daa2750800000000000000
+      internalID: 6281023274116926161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_18
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 3
+        width: 501
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29deaa2d3841e6e0800000000000000
+      internalID: -1810086147679921874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gay_19
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 3
+        width: 202
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346dcac7e3e171720800000000000000
+      internalID: 2816753345672042051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gay_0: 6786862071863117157
+      gay_1: 1921690557823152914
+      gay_10: -4745586112605641736
+      gay_11: 2989371021129220194
+      gay_12: -3842176936062643291
+      gay_13: -6559152288872106360
+      gay_14: -4180563337830677749
+      gay_15: -2265416023785575888
+      gay_16: 1386286859703221620
+      gay_17: 6281023274116926161
+      gay_18: -1810086147679921874
+      gay_19: 2816753345672042051
+      gay_2: -6173829781436137677
+      gay_3: -3546175241470038099
+      gay_4: 8161384658210545398
+      gay_5: 2597887920103271576
+      gay_6: -8561486670738242265
+      gay_7: -8664049192215444429
+      gay_8: 3983756813641855308
+      gay_9: -1937282837513551013
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

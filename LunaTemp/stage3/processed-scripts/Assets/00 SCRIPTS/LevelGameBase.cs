@@ -138,7 +138,7 @@ public abstract class LevelGameBase : MonoBehaviour
         }
     }
 
-    private IEnumerator PopChat(Transform chat, [Bridge.Ref] Vector3 scale, float delay)
+    private IEnumerator PopChat(Transform chat, Vector3 scale, float delay)
     {
         if (delay > 0) yield return new WaitForSeconds(delay);
         chat.gameObject.SetActive(true);

@@ -560,7 +560,7 @@ namespace Spine.Unity {
 			//submeshes.Items[0].Clear(false);
 		}
 
-		public void AddSubmesh (SubmeshInstruction instruction, bool updateTriangles = true) {
+		public void AddSubmesh ([Bridge.Ref] SubmeshInstruction instruction, bool updateTriangles = true) {
 			Settings settings = this.settings;
 
 			int newSubmeshCount = submeshIndex + 1;
@@ -1152,7 +1152,7 @@ namespace Spine.Unity {
 			meshBoundsThickness *= scale;
 		}
 
-		public void ScaleAndOffsetVertexData (float scale, Vector2 offset2D) {
+		public void ScaleAndOffsetVertexData (float scale, [Bridge.Ref] Vector2 offset2D) {
 			Vector3 offset = new Vector3(offset2D.x, offset2D.y);
 			Vector3[] vbi = vertexBuffer.Items;
 			for (int i = 0, n = vertexBuffer.Count; i < n; i++) {

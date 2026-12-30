@@ -113,7 +113,7 @@ public class FocusGameController : LevelGameBase
     }
 
     // Lấy bước còn làm được nằm trên cùng dưới ngón tay (vùng của bước đã xong thì bỏ qua, xuyên xuống dưới)
-    private FocusStep RaycastStep([Bridge.Ref] Vector2 screenPos)
+    private FocusStep RaycastStep(Vector2 screenPos)
     {
         if (EventSystem.current == null) return null;
         if (pointerData == null) pointerData = new PointerEventData(EventSystem.current);

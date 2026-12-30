@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: fd4a36c7eae9fe74b98afca044cff7bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1032039262693989627
+    second: girl2_0
+  - first:
+      213: 6872913634138682043
+    second: girl2_1
+  - first:
+      213: -5409812361742326216
+    second: girl2_2
+  - first:
+      213: -2310330221310862393
+    second: girl2_3
+  - first:
+      213: 7769610928048786560
+    second: girl2_4
+  - first:
+      213: -9105030168173267407
+    second: girl2_5
+  - first:
+      213: 4700846266567427904
+    second: girl2_6
+  - first:
+      213: 5847507079958504498
+    second: girl2_7
+  - first:
+      213: -8187234974392256360
+    second: girl2_8
+  - first:
+      213: -5451651611633437425
+    second: girl2_9
+  - first:
+      213: -4991642204478423132
+    second: girl2_10
+  - first:
+      213: -490439158257876419
+    second: girl2_11
+  - first:
+      213: -4379916053888220517
+    second: girl2_12
+  - first:
+      213: 8544698007716049522
+    second: girl2_13
+  - first:
+      213: -5514767379189471092
+    second: girl2_14
+  - first:
+      213: 3154508903628262257
+    second: girl2_15
+  - first:
+      213: 1723333883951916583
+    second: girl2_16
+  - first:
+      213: 5783580701761294410
+    second: girl2_17
+  - first:
+      213: -3176804011893008748
+    second: girl2_18
+  - first:
+      213: 2850131542427757148
+    second: girl2_19
+  - first:
+      213: -6958969259413714772
+    second: girl2_20
+  - first:
+      213: 1092301691732914879
+    second: girl2_21
+  - first:
+      213: -2303021522835150183
+    second: girl2_22
+  - first:
+      213: 7604186065571047877
+    second: girl2_23
+  - first:
+      213: 6993671117927529679
+    second: girl2_24
+  - first:
+      213: -4148455524515108316
+    second: girl2_25
+  - first:
+      213: 6807175924139358443
+    second: girl2_26
+  - first:
+      213: 8042385862104063506
+    second: girl2_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: girl2_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 842
+        width: 132
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc912fcd3a825e00800000000000000
+      internalID: 1032039262693989627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_1
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1011
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb276c6398e716f50800000000000000
+      internalID: 6872913634138682043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_2
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1011
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836e4d4c15c7ce4b0800000000000000
+      internalID: -5409812361742326216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_3
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1014
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb9ae487ee00ffd0800000000000000
+      internalID: -2310330221310862393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_4
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1011
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c475159f333db60800000000000000
+      internalID: 7769610928048786560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_5
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 837
+        width: 262
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13631d47d4f64a180800000000000000
+      internalID: -9105030168173267407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_6
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 842
+        width: 256
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0470976f5c2cc3140800000000000000
+      internalID: 4700846266567427904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_7
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 836
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234228235b4862150800000000000000
+      internalID: 5847507079958504498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_8
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 840
+        width: 53
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898f1ba2b29116e80800000000000000
+      internalID: -8187234974392256360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_9
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 680
+        width: 372
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0537694eb7d754b0800000000000000
+      internalID: -5451651611633437425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_10
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 686
+        width: 197
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af3734acdf1abab0800000000000000
+      internalID: -4991642204478423132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 743
+        width: 116
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32091c1f2c9139f0800000000000000
+      internalID: -490439158257876419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_12
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 796
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9246f50e896733c0800000000000000
+      internalID: -4379916053888220517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_13
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 742
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27237e6f09dd49670800000000000000
+      internalID: 8544698007716049522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_14
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 683
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88ef70894c9773b0800000000000000
+      internalID: -5514767379189471092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_15
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 679
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bc191722117cb20800000000000000
+      internalID: 3154508903628262257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_16
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 685
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726295e69038ae710800000000000000
+      internalID: 1723333883951916583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_17
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 690
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40594a6108634050800000000000000
+      internalID: 5783580701761294410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_18
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 679
+        width: 78
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496d4162599b9e3d0800000000000000
+      internalID: -3176804011893008748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_19
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 547
+        width: 372
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5aea858983bd8720800000000000000
+      internalID: 2850131542427757148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_20
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 377
+        width: 218
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca848c92456cc6f90800000000000000
+      internalID: -6958969259413714772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_21
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 536
+        width: 144
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb27c43f992a82f00800000000000000
+      internalID: 1092301691732914879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_22
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 380
+        width: 374
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ae45d70260a00e0800000000000000
+      internalID: -2303021522835150183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_23
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 380
+        width: 145
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9665c10fe778960800000000000000
+      internalID: 7604186065571047877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 605
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccbaf3e3d28e0160800000000000000
+      internalID: 6993671117927529679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_25
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 169
+        width: 115
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a25ce0ea9bd66c0800000000000000
+      internalID: -4148455524515108316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_26
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 104
+        width: 123
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8fae1ef62f77e50800000000000000
+      internalID: 6807175924139358443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: girl2_27
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1
+        width: 133
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e1659c45b4c9f60800000000000000
+      internalID: 8042385862104063506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      girl2_0: 1032039262693989627
+      girl2_1: 6872913634138682043
+      girl2_10: -4991642204478423132
+      girl2_11: -490439158257876419
+      girl2_12: -4379916053888220517
+      girl2_13: 8544698007716049522
+      girl2_14: -5514767379189471092
+      girl2_15: 3154508903628262257
+      girl2_16: 1723333883951916583
+      girl2_17: 5783580701761294410
+      girl2_18: -3176804011893008748
+      girl2_19: 2850131542427757148
+      girl2_2: -5409812361742326216
+      girl2_20: -6958969259413714772
+      girl2_21: 1092301691732914879
+      girl2_22: -2303021522835150183
+      girl2_23: 7604186065571047877
+      girl2_24: 6993671117927529679
+      girl2_25: -4148455524515108316
+      girl2_26: 6807175924139358443
+      girl2_27: 8042385862104063506
+      girl2_3: -2310330221310862393
+      girl2_4: 7769610928048786560
+      girl2_5: -9105030168173267407
+      girl2_6: 4700846266567427904
+      girl2_7: 5847507079958504498
+      girl2_8: -8187234974392256360
+      girl2_9: -5451651611633437425
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

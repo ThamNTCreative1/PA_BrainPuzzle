@@ -20,6 +20,9 @@ public class DriveGameController : LevelGameBase
     public float ReturnTime = 0.25f;
     public string BaseSkin = "default";
     public bool StrictOrder;            // true: bước i chỉ làm được khi các bước trước đã xong (RequireSteps bên BrainyV5)
+    // Pool kéo dùng chung (vd 9 xấp tiền Story3 L2): bước có Drag = null là "vùng nhận", món nào trong pool thả vào cũng hoàn thành.
+    // Thả trúng nhiều vùng chồng nhau -> vùng có sibling index cao nhất (vẽ sau) nhận trước.
+    public List<RectTransform> DragPool = new List<RectTransform>();
 
     [Header("Progress (UI giữ nguyên)")]
     public Text CurrentStepText;
@@ -55,6 +58,7 @@ public class DriveGameController : LevelGameBase
     private Sequence handSeq;
 
     private DriveStep dragging;
+    private DriveStep poolCarrier;      // bước tạm bọc món đang kéo từ DragPool
     private Vector3 dragOffset;
     private float lockUntil;
     private float idleTime;
@@ -162,7 +166,7 @@ public class DriveGameController : LevelGameBase
     }
 
     // Lấy bước còn làm được nằm trên cùng dưới ngón tay (vùng của bước đã xong thì bỏ qua, xuyên xuống dưới)
-    private DriveStep RaycastStep(Vector2 screenPos)
+    private DriveStep RaycastStep([Bridge.Ref] Vector2 screenPos)
     {
         if (EventSystem.current == null) return null;
         if (pointerData == null) pointerData = new PointerEventData(EventSystem.current);
@@ -175,9 +179,46 @@ public class DriveGameController : LevelGameBase
             for (int i = 0; i < Steps.Count; i++)
             {
                 DriveStep s = Steps[i];
-                if (CanDo(i) && s.Drag.gameObject == hit) return s;
+                if (s.Drag != null && CanDo(i) && s.Drag.gameObject == hit) return s;
+            }
+            for (int p = 0; p < DragPool.Count; p++)
+            {
+                RectTransform item = DragPool[p];
+                if (item == null || item.gameObject != hit || !HasPoolTarget()) continue;
+                poolCarrier = new DriveStep { Name = item.name, Drag = item };
+                return poolCarrier;
             }
         }
+        return null;
+    }
+
+    private bool HasPoolTarget()
+    {
+        for (int i = 0; i < Steps.Count; i++) if (Steps[i].Drag == null && CanDo(i)) return true;
+        return false;
+    }
+
+    // Vùng nhận của pool dưới điểm thả (vẽ sau = ưu tiên)
+    private DriveStep PoolTargetAt([Bridge.Ref] Vector2 screen)
+    {
+        DriveStep best = null;
+        int bestOrder = int.MinValue;
+        for (int i = 0; i < Steps.Count; i++)
+        {
+            DriveStep s = Steps[i];
+            if (s.Drag != null || !CanDo(i)) continue;
+            if (!RectTransformUtility.RectangleContainsScreenPoint(s.Target, screen, null)) continue;
+            int order = s.Target.GetSiblingIndex();
+            if (order > bestOrder) { best = s; bestOrder = order; }
+        }
+        return best;
+    }
+
+    // Món trên cùng (vẽ sau cùng) còn lại trong pool
+    private RectTransform TopPoolItem()
+    {
+        for (int p = DragPool.Count - 1; p >= 0; p--)
+            if (DragPool[p] && DragPool[p].gameObject.activeInHierarchy) return DragPool[p];
         return null;
     }
 
@@ -222,18 +263,25 @@ public class DriveGameController : LevelGameBase
         dragging = null;
 
         Vector2 screen = Input.mousePosition;
-        bool hit = step.Target && step.Target.gameObject.activeInHierarchy
-                   && RectTransformUtility.RectangleContainsScreenPoint(step.Target, screen, null);
+        DriveStep done = step;
+        if (step == poolCarrier)
+        {
+            poolCarrier = null;
+            done = PoolTargetAt(screen);
+        }
+        bool hit = done != null && done.Target && done.Target.gameObject.activeInHierarchy
+                   && RectTransformUtility.RectangleContainsScreenPoint(done.Target, screen, null);
         if (hit)
         {
             step.Drag.gameObject.SetActive(false);
-            CompleteStep(step);
+            CompleteStep(done);
         }
         else
         {
             ReturnStep(step);
         }
-        if (handMode == HandMode.Guide && guideStep != null && !guideStep.Done && Hand) Hand.gameObject.SetActive(true);
+        // Gợi ý chưa xong: chạy lại tay (bước pool: món vừa dùng đã ẩn -> tay chuyển sang món trên cùng còn lại)
+        if (handMode == HandMode.Guide && guideStep != null && !guideStep.Done && Hand) PlayHandOn(guideStep);
     }
 
     // Bay về chỗ cũ (chỗ cũ nằm trong khung bám xương xe nên lấy theo local của parent cũ)
@@ -416,10 +464,11 @@ public class DriveGameController : LevelGameBase
     private void PlayHandOn(DriveStep step)
     {
         if (!Hand) return;
+        Transform drag = step.Drag != null ? step.Drag : TopPoolItem();
+        if (drag == null) return;
         KillHand();
         Hand.gameObject.SetActive(true);
         Hand.localScale = Vector3.one;
-        Transform drag = step.Drag;
         if (step.IsTap || !step.Target)
         {
             Hand.position = drag.position;

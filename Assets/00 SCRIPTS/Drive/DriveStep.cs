@@ -37,7 +37,8 @@ public class DriveStep
     [System.NonSerialized] public Transform StartParent;
     [System.NonSerialized] public int StartSibling;
 
-    public bool Available => !Done && Drag && Drag.gameObject.activeInHierarchy;
+    // Drag = null: vùng nhận của DragPool (DriveGameController) -> còn làm được khi vùng nhận đang hiện
+    public bool Available => !Done && (Drag != null ? Drag.gameObject.activeInHierarchy : Target != null && Target.gameObject.activeInHierarchy);
 }
 
 // Bật/tắt GameObject sau Delay giây

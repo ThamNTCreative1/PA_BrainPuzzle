@@ -114,12 +114,12 @@ public struct ItemAction
     public List<ActiveObject> activeObj;
     public float TimeDelayAnim;
     public List<Anim> Anim;
-    public bool IsEmpty => !ActionItem || !ActionArea || (Anim == null);
+    public readonly bool IsEmpty => !ActionItem || !ActionArea || (Anim == null);
 }
 [System.Serializable]
 public struct ActiveObject
 {
     public GameObject Obj;
     public float TimeDelayActive;
-    public bool IsSkip => !Obj || Obj.activeSelf;
+    public readonly bool IsSkip => !Obj || Obj.activeSelf;
 }

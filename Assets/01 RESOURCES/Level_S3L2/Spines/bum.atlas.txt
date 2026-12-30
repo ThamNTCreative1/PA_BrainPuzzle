@@ -1,0 +1,15 @@
+bum.png
+size:252,108
+filter:Linear,Linear
+pma:false
+fx_khoi
+bounds:2,2,131,101
+fx_lap
+bounds:198,51,52,52
+offsets:6,6,64,64
+fx_sao
+bounds:135,27,61,76
+fx_xu
+bounds:198,7,42,43
+offsets:1,1,44,44
+rotate:90

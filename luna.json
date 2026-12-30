@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "5b44dfd2230fe054ca8da1b65d37e310",
     "applicationID": 44827,
-    "creativeName": "C1_2612_HuyNQ_TPBT_V04_NgocNDL",
+    "creativeName": "C1_2612_HuyNQ_TPBT_V05_NgocNDL",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -19912,7 +19912,7 @@
                     },
                     {
                         "name": "OnTransformParentChanged",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PixelAdjustPoint",
@@ -19994,7 +19994,7 @@
                     },
                     {
                         "name": "OnTransformParentChanged",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ParentMaskStateChanged",
@@ -37509,6 +37509,18 @@
                     {
                         "name": "LockFor",
                         "excluded": false
+                    },
+                    {
+                        "name": "HasPoolTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PoolTargetAt",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TopPoolItem",
+                        "excluded": false
                     }
                 ]
             },
@@ -38044,6 +38056,136 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/01 RESOURCES/Level_S3L4/Spines/den_pin.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Images/l2_bg.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Spines/congtu.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Results/Chap_2_Block_1_Background.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Results/Chap_2_Block_4_Background.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Spines/girl2.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Spines/gay.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Images/l2_bg_vip__floor_vip.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Spines/beo.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Spines/girl1.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Images/l2_bg_vip__wall_vip.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Results/Chap_2_Block_3_Background.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Results/Chap_2_Block_2_Background.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Images/l2_bg_vip__window_vip.png"
                     }
                 ]
             },
@@ -38507,6 +38649,106 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/01 RESOURCES/Level_S3L4/Sounds/swoosh #49866.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:05.039",
+                        "lengthInSeconds": 5.039000034332275,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Sounds/Sparkle.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:10.279",
+                        "lengthInSeconds": 10.279000282287598,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Sounds/Am_thanh_love_tinh_yeu-www_tiengdong_com (mp3cut.net).ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:10.279",
+                        "lengthInSeconds": 10.279000282287598,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Sounds/anime-wow-sound-effect.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:10.279",
+                        "lengthInSeconds": 10.279000282287598,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Sounds/Magic.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:10.279",
+                        "lengthInSeconds": 10.279000282287598,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Sounds/magic-fairy.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:10.279",
+                        "lengthInSeconds": 10.279000282287598,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Sounds/car-stop-breaks-screech-engine-rev-6171 (mp3cut.net).ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:10.279",
+                        "lengthInSeconds": 10.279000282287598,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Sounds/kaching-money-sound-fx.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:10.279",
+                        "lengthInSeconds": 10.279000282287598,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Sounds/girl-gasp.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:10.279",
+                        "lengthInSeconds": 10.279000282287598,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Sounds/munch-sound-effect.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:10.279",
+                        "lengthInSeconds": 10.279000282287598,
+                        "bitrate": 56,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/Level_S3L2/Sounds/wood put.ogg"
                     }
                 ]
             },

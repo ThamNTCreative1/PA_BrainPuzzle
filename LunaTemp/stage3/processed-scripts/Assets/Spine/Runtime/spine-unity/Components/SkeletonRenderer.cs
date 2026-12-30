@@ -391,7 +391,7 @@ namespace Spine.Unity {
 		}
 
 		/// <summary>Applies MeshGenerator settings to the SkeletonRenderer and its internal MeshGenerator.</summary>
-		public void SetMeshSettings ([Bridge.Ref] MeshGenerator.Settings settings) {
+		public void SetMeshSettings (MeshGenerator.Settings settings) {
 			this.calculateTangents = settings.calculateTangents;
 			this.immutableTriangles = settings.immutableTriangles;
 			this.pmaVertexColors = settings.pmaVertexColors;

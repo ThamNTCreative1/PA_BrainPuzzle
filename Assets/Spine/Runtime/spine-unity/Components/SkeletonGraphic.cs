@@ -727,7 +727,7 @@ namespace Spine.Unity {
 			return true;
 		}
 
-		private void SetRectTransformBounds (Bounds combinedBounds) {
+		private void SetRectTransformBounds ([Bridge.Ref] Bounds combinedBounds) {
 			Vector3 size = combinedBounds.size;
 			Vector3 center = combinedBounds.center;
 			Vector2 p = new Vector2(
@@ -754,11 +754,11 @@ namespace Spine.Unity {
 			layoutScale = 1f;
 		}
 
-		public static void SetRectTransformSize (Graphic target, Vector2 size) {
+		public static void SetRectTransformSize (Graphic target, [Bridge.Ref] Vector2 size) {
 			SetRectTransformSize(target.rectTransform, size);
 		}
 
-		public static void SetRectTransformSize (RectTransform targetRectTransform, Vector2 size) {
+		public static void SetRectTransformSize (RectTransform targetRectTransform, [Bridge.Ref] Vector2 size) {
 			Vector2 parentSize = Vector2.zero;
 			if (targetRectTransform.parent != null) {
 				RectTransform parentTransform = targetRectTransform.parent.GetComponent<RectTransform>();
@@ -1424,7 +1424,7 @@ namespace Spine.Unity {
 			return pivotOffset * GetLayoutScale(layoutScaleMode);
 		}
 #endif
-		public void SetScaledPivotOffset (Vector2 pivotOffsetScaled) {
+		public void SetScaledPivotOffset ([Bridge.Ref] Vector2 pivotOffsetScaled) {
 			pivotOffset = pivotOffsetScaled / GetLayoutScale(layoutScaleMode);
 		}
 

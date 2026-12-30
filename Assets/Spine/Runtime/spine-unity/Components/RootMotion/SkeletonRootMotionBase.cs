@@ -591,7 +591,7 @@ namespace Spine.Unity {
 				PhysicsUpdate(usesFixedUpdate);
 		}
 
-		void ApplyRootMotion (Vector2 skeletonTranslationDelta, float skeletonRotationDelta, Vector2 parentBoneScale,
+		void ApplyRootMotion ([Bridge.Ref] Vector2 skeletonTranslationDelta, float skeletonRotationDelta, [Bridge.Ref] Vector2 parentBoneScale,
 			bool skeletonAnimationUsesFixedUpdate) {
 
 			// Accumulated displacement is applied on the next Physics update in FixedUpdate.
@@ -696,12 +696,12 @@ namespace Spine.Unity {
 			return skeletonDelta;
 		}
 
-		float GetSkeletonSpaceRotationDelta (float boneLocalDelta, Vector2 totalScaleAffectingRootMotion) {
+		float GetSkeletonSpaceRotationDelta (float boneLocalDelta, [Bridge.Ref] Vector2 totalScaleAffectingRootMotion) {
 			float rotationSign = totalScaleAffectingRootMotion.x * totalScaleAffectingRootMotion.y > 0 ? 1 : -1;
 			return rotationSign * boneLocalDelta;
 		}
 
-		void SetEffectiveBoneOffsetsTo (Vector2 displacementSkeletonSpace, float rotationSkeletonSpace, Vector2 parentBoneScale) {
+		void SetEffectiveBoneOffsetsTo ([Bridge.Ref] Vector2 displacementSkeletonSpace, float rotationSkeletonSpace, [Bridge.Ref] Vector2 parentBoneScale) {
 
 			ApplyTransformConstraints();
 
@@ -739,7 +739,7 @@ namespace Spine.Unity {
 			}
 		}
 
-		void ClearEffectiveBoneOffsets (Vector2 parentBoneScale) {
+		void ClearEffectiveBoneOffsets ([Bridge.Ref] Vector2 parentBoneScale) {
 			SetEffectiveBoneOffsetsTo(Vector2.zero, 0, parentBoneScale);
 		}
 
