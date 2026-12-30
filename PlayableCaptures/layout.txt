@@ -1,0 +1,45 @@
+# layout (portrait 1080x1920) — x,y = top-left corner in % of screen, w,h in %; origin top-left
+# path | kind | x% y% w% h% | sorting | extra
+L_064/Environment/Spine GameObject (Dog) | MeshRenderer | 38 66 15 9 | <unknown layer>/20 | 
+L_064/Environment/Spine GameObject (Boy) | MeshRenderer | 0 17 100 65 | <unknown layer>/10 | 
+L_064/Environment/Spine GameObject (Girl_Outro) | MeshRenderer | 16 14 19 11 | <unknown layer>/11 | 
+L_064/Environment/Spine GameObject (Level_64_Brain 4) | MeshRenderer | 13 47 19 19 | <unknown layer>/20 | 
+L_064/Environment/Sprite Mask | SpriteMask | 16 12 19 5 | Default/0 | 
+L_064/Items/Item_Boiler | SpriteRenderer | 40 19 13 7 | <unknown layer>/12 | sprite=boiler
+L_064/Items/Item_Dog | SpriteRenderer | 39 66 13 9 | <unknown layer>/30 | sprite=dog_sad
+L_064/Items/Item_Mirror | SpriteRenderer | 38 31 14 11 | <unknown layer>/12 | sprite=mirror
+L_064/Items/Item_Pot | SpriteRenderer | 62 67 18 15 | <unknown layer>/32 | sprite=tree
+L_064/tut_hand2 | SpriteRenderer | 42 55 14 9 | <unknown layer>/210 | sprite=tut_hand2
+L_064/Items/Item_Chair | SpriteRenderer | 37 75 14 7 | <unknown layer>/30 | sprite=chair
+L_064/Items/Item_Ac | SpriteRenderer | 72 20 25 5 | <unknown layer>/12 | sprite=AC_new
+L_064/Items/Item_Tap | SpriteRenderer | 3 27 11 19 | <unknown layer>/12 | sprite=tap
+L_064/Items/Item_Bin | SpriteRenderer | 43 55 11 7 | <unknown layer>/12 | sprite=trash_bin
+L_064/Items/Item_Tub | SpriteRenderer | 0 71 28 11 | <unknown layer>/30 | sprite=bathtub
+L_064/Items/Item_Cabinet | SpriteRenderer | 35 44 19 5 | <unknown layer>/12 | sprite=cabinet
+Canvas_UI/HeaderUI Variant/ProgressBar/Background | UI | 28 13 45 3 | canvas 200 | Image sprite=bg2_0
+Canvas_UI/Subtitle/Text | UI | 2 77 96 5 | canvas 200 | Text text="Open the door. Why did you reject my confession?"
+Canvas_UI/Subtitle | UI | 0 76 100 6 | canvas 200 | Image
+Canvas_UI/HeaderUI Variant/ProgressBar/FillArea/Fill | UI | 28 13 0 2 | canvas 200 | Image sprite=fill1_0
+Canvas_UI/HeaderUI Variant/Level | UI | 31 2 39 6 | canvas 200 | Text text="LEVEL 64"
+Canvas_UI/ButtonCTA/BG1 (1) | UI | 100 0 297 114 | canvas 200 | Image (disabled)
+Canvas_UI/Footer Variant/Next/Text (TMP) | UI | 73 88 19 6 | canvas 200 | TextMeshProUGUI
+Canvas_UI/Footer Variant | UI | 0 83 100 31 | canvas 200 | Image (disabled)
+Canvas_UI/Footer Variant/Hint | UI | 6 88 24 6 | canvas 200 | RawImage
+Canvas_UI/HeaderUI Variant/Clock_Object/Clock_Icon | UI | 83 8 13 7 | canvas 200 | Image sprite=clock
+Canvas_UI/ButtonCTA/Logo | UI | -82 37 61 25 | canvas 200 | Image sprite=BEQ OFFSCREEN
+Canvas_UI/ButtonCTA/CTA | UI | 134 44 47 12 | canvas 200 | RawImage OFFSCREEN
+Canvas_UI/HeaderUI Variant/ProgressBar/TextStepsSmooth | UI | 39 12 22 3 | canvas 200 | Text text="0/10"
+Canvas_UI/HeaderUI Variant/Title | UI | 11 7 74 5 | canvas 200 | Text text="Help the girl climb"
+Canvas_UI/Footer Variant/Logo | UI | 34 85 32 13 | canvas 200 | Image sprite=BEQ
+Canvas_UI/HeaderUI Variant/Clock_Object/Clock_WhiteBG | UI | 85 9 9 5 | canvas 200 | Image sprite=whitedot
+Canvas_UI/HeaderUI Variant/ProgressBar/TextSteps | UI | 39 12 22 3 | canvas 200 | TextMeshProUGUI (disabled)
+Canvas_UI/HeaderUI Variant | UI | 0 0 100 17 | canvas 200 | Image (disabled)
+Canvas_UI/HeaderUI Variant/Clock_Object/TextClock/SDFClock | UI | 86 9 6 4 | canvas 200 | TextMeshProUGUI (disabled)
+L_064/Environment/Spine GameObject (Level_64_Brain 4)/DogBalloon/Balloon | UI | 26 33 33 16 | canvas 150 | Image sprite=ChatBalloon_0
+Canvas_UI/ButtonCTA/BG1 | UI | -238 0 238 114 | canvas 200 | Image (disabled) OFFSCREEN
+Canvas_BG/BGImage | UI | 0 0 100 100 | canvas -1000 | RawImage
+Canvas_UI/Footer Variant/Hint/Label | UI | 9 88 19 6 | canvas 200 | TextMeshProUGUI
+Canvas_UI/Footer Variant/Next | UI | 70 88 24 6 | canvas 200 | RawImage
+Canvas_UI/HeaderUI Variant/Clock_Object/TextClock | UI | 85 9 7 5 | canvas 200 | Text text="60"
+L_064/Environment/Spine GameObject (Level_64_Brain 4)/DogBalloon/Text | UI | 31 35 25 8 | canvas 150 | Text text="Sorry, my dog!"
+Canvas_UI/HeaderUI Variant/Clock_Object/Clock | UI | 83 7 12 8 | canvas 200 | RawImage

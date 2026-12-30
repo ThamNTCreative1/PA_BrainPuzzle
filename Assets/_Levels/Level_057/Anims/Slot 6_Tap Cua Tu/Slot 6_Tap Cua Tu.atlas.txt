@@ -1,0 +1,18 @@
+Slot 6_Tap Cua Tu.png
+size:384,128
+filter:Linear,Linear
+pma:true
+cabinet_closed
+bounds:2,2,276,48
+offsets:1,1,278,50
+cabinet_opened
+bounds:2,52,317,72
+offsets:1,1,319,74
+grass_killer
+bounds:321,62,62,58
+offsets:1,1,64,60
+rotate:90
+lighter
+bounds:321,13,47,42
+offsets:1,1,49,45
+rotate:90

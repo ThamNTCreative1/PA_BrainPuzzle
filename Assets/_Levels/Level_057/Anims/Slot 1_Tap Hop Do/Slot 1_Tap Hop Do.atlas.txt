@@ -1,0 +1,23 @@
+Slot 1_Tap Hop Do.png
+size:496,188
+filter:Linear,Linear
+pma:true
+lock
+bounds:397,11,46,65
+offsets:1,1,48,67
+lock_full
+bounds:445,12,46,65
+offsets:1,1,48,67
+plier
+bounds:420,79,105,61
+offsets:1,1,107,63
+rotate:90
+tool_box_closed
+bounds:2,22,208,162
+offsets:1,1,210,164
+toolbox_lid
+bounds:212,2,183,74
+offsets:1,1,185,77
+toolbox_opened
+bounds:212,78,206,106
+offsets:1,1,208,109

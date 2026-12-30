@@ -1,0 +1,8 @@
+{
+  "time": "2026-11-17T09:45:26",
+  "scene": "Assets/Scenes/L64.unity",
+  "play_mode": false,
+  "files": ["portrait.png", "landscape.png", "tall.png"],
+  "layout": "layout.txt",
+  "error": null
+}

@@ -1,0 +1,11 @@
+Girl_Outro.png
+size:552,208
+filter:Linear,Linear
+pma:true
+exit
+bounds:342,2,204,207
+offsets:1,1,206,209
+rotate:90
+girl_2
+bounds:2,33,173,338
+rotate:90

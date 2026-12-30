@@ -1,0 +1,6 @@
+Dog.png
+size:148,176
+filter:Linear,Linear
+pma:true
+dog_sad
+bounds:2,2,141,169

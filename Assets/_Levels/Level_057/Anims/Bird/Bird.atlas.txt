@@ -1,0 +1,6 @@
+Bird.png
+size:128,160
+filter:Linear,Linear
+pma:true
+hawk
+bounds:2,2,121,154

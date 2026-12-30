@@ -1,0 +1,11 @@
+Mouse.png
+size:124,96
+filter:Linear,Linear
+pma:true
+mouse_body
+bounds:66,2,92,53
+rotate:90
+mouse_head
+bounds:2,11,83,62
+offsets:1,1,86,65
+rotate:90
