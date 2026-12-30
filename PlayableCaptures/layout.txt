@@ -1,0 +1,59 @@
+# layout (portrait 1080x1920) — x,y = top-left corner in % of screen, w,h in %; origin top-left
+# path | kind | x% y% w% h% | sorting | extra
+L055/Environment/TransformList/Spine GameObject (Ghost)_5 | MeshRenderer | -23 21 29 26 | Default/25 | 
+L055/Environment/TransformList/Spine GameObject (Ghost)_2 | MeshRenderer | -6 34 29 26 | Default/28 | 
+L055/Environment/Spine GameObject (Slot 6_Tap Cua So) | MeshRenderer | 62 21 33 13 | Default/20 | 
+L055/Environment/TransformList/Spine GameObject (Ghost)_7 | MeshRenderer | -34 12 29 26 | Default/23 |  OFFSCREEN
+L055/Environment/TransformList/Spine GameObject (Ghost)_8 | MeshRenderer | -40 8 29 26 | Default/22 |  OFFSCREEN
+L055/Environment/TransformList/Spine GameObject (Ghost)_3 | MeshRenderer | -11 29 29 26 | Default/27 | 
+L055/Environment/TransformList/Spine GameObject (Ghost)_10 | MeshRenderer | -51 0 29 26 | Default/20 |  OFFSCREEN
+L055/Environment/TransformList/Spine GameObject (Ghost)_4 | MeshRenderer | -17 25 29 26 | Default/26 | 
+L055/Environment/Spine GameObject (Girl) | MeshRenderer | 50 43 50 28 | Default/40 | 
+L055/Environment/Spine GameObject (Slot 3_Tap Ket Sat) | MeshRenderer | 34 39 18 10 | Default/14 | 
+L055/Environment/Spine GameObject (BG) | MeshRenderer | 0 17 100 65 | Default/10 | 
+L055/Environment/Spine GameObject (Slot 8_Keo Hut Bui) | MeshRenderer | 79 73 13 6 | Default/60 | 
+L055/Environment/TransformList/Spine GameObject (Ghost) | MeshRenderer | 0 38 29 26 | Default/29 | 
+L055/Environment/TransformList/Spine GameObject (Ghost)_9 | MeshRenderer | -45 4 29 26 | Default/21 |  OFFSCREEN
+L055/Environment/TransformList/Spine GameObject (Ghost)_6 | MeshRenderer | -28 17 29 26 | Default/24 | 
+L055/Environment/Spine GameObject (Slot 6,1_Keo Con Cho) | MeshRenderer | 50 50 0 0 | Default/30 | 
+L055/Environment/Sprite Mask | SpriteMask | 0 82 100 16 | Default/0 | 
+L055/Items/Item_Gundam | SpriteRenderer | 61 36 6 5 | Default/42 | sprite=gundam
+L055/Items/Item_Manga/Rendered Sprite Renderer | SpriteRenderer | 36 32 12 11 | Default/0 | sprite=manga_drag
+L055/Items/Item_Poster/Rendered Sprite Renderer | SpriteRenderer | 37 22 13 10 | Default/0 | sprite=poster_drag
+L055/Frame/Frame_T | SpriteRenderer | 0 -296 100 313 | Default/90 | sprite=Square
+L055/Items/Item_Switch | SpriteRenderer | 85 58 11 3 | Default/42 | sprite=switch
+L055/Items/Item_Milktea | SpriteRenderer | 41 62 9 9 | Default/55 | sprite=milktea
+L055/Items/Item_Manga | SpriteRenderer | 37 36 11 2 | Default/20 | sprite=manga
+L055/Items/Item_PC | SpriteRenderer | 52 62 23 12 | Default/55 | sprite=laptop
+L055/Environment/table | SpriteRenderer | 34 64 45 21 | Default/50 | sprite=table
+L055/Items/Item_Robot | SpriteRenderer | 75 31 28 33 | Default/30 | sprite=robot
+L055/Frame/Frame_R | SpriteRenderer | 100 -263 556 625 | Default/90 | sprite=Square OFFSCREEN
+L055/Frame/Frame_B | SpriteRenderer | 0 82 100 313 | Default/90 | sprite=Square
+L055/Frame/Frame_L | SpriteRenderer | -556 -263 556 625 | Default/90 | sprite=Square OFFSCREEN
+L055/Items/Item_Machine/Rendered Sprite Renderer | SpriteRenderer | 78 71 19 9 | Default/0 | sprite=roomba_drag
+L055/Items/Item_PC/Rendered Sprite Renderer | SpriteRenderer | 51 62 24 13 | Default/0 | sprite=laptop_drag
+L055/Items/Item_Machine | SpriteRenderer | 88 76 0 0 | Default/55 | 
+L055/Items/Item_Poster | SpriteRenderer | 37 22 12 10 | Default/20 | sprite=poster
+L055/Items/Item_Milktea/Rendered Sprite Renderer | SpriteRenderer | 38 60 14 14 | Default/0 | sprite=milktea_drag
+L055_Canvas/ButtonCTA/Logo | UI | -82 37 61 25 | canvas 300 | Image sprite=BEQ OFFSCREEN
+L055_Canvas/HeaderUI/ProgressBar/TextSteps | UI | 39 12 22 3 | canvas 300 | TextMeshProUGUI (disabled)
+L055_Canvas/ButtonCTA/BG1 (1) | UI | 100 0 297 114 | canvas 300 | Image
+L055_Canvas/HeaderUI/Clock_Object/Clock_WhiteBG | UI | 85 9 9 5 | canvas 300 | Image sprite=whitedot
+L055_Canvas/Footer | UI | 0 82 100 31 | canvas 300 | Image
+L055_Canvas/HeaderUI/Clock_Object/Clock_Icon | UI | 83 8 13 7 | canvas 300 | Image sprite=clock
+L055_Canvas/HeaderUI/Level | UI | 31 2 39 6 | canvas 300 | Text text="LEVEL 55"
+L055_Canvas/ButtonCTA/BG1 | UI | -238 0 238 114 | canvas 300 | Image OFFSCREEN
+L055_Canvas/ButtonCTA/CTA | UI | 134 44 47 12 | canvas 300 | RawImage OFFSCREEN
+L055_Canvas/HeaderUI/ProgressBar/TextStepsSmooth | UI | 39 12 22 3 | canvas 300 | Text text="0/10"
+L055_Canvas/HeaderUI/ProgressBar/FillArea/Fill | UI | 28 13 0 2 | canvas 300 | Image sprite=fill1_0
+L055_Canvas/Footer/Hint/Text (TMP) | UI | 9 88 19 6 | canvas 300 | TextMeshProUGUI
+L055_Canvas/HeaderUI/Clock_Object/Clock | UI | 83 7 12 8 | canvas 300 | RawImage
+L055_Canvas/HeaderUI/Clock_Object/TextClock | UI | 85 9 7 5 | canvas 300 | Text text="120"
+L055_Canvas/HeaderUI/Clock_Object/TextClock/SDFClock | UI | 86 9 6 4 | canvas 300 | TextMeshProUGUI (disabled)
+L055_Canvas/Footer/Next/Text (TMP) | UI | 73 88 19 6 | canvas 300 | TextMeshProUGUI
+L055_Canvas/Footer/Logo | UI | 34 85 32 13 | canvas 300 | Image sprite=BEQ
+L055_Canvas/Footer/Next | UI | 70 88 24 6 | canvas 300 | RawImage
+L055_Canvas/Footer/Hint | UI | 6 88 24 6 | canvas 300 | RawImage
+L055_Canvas/HeaderUI/ProgressBar/Background | UI | 28 13 45 3 | canvas 300 | Image sprite=bg2_0
+L055_Canvas/HeaderUI | UI | 0 0 100 17 | canvas 300 | Image
+L055_Canvas/HeaderUI/Title | UI | 11 7 74 5 | canvas 300 | Text text="Help her feel safe"

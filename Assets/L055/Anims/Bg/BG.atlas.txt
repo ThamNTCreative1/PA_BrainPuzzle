@@ -1,0 +1,14 @@
+BG.png
+size:1340,1188
+filter:Linear,Linear
+pma:false
+BG
+bounds:2,106,1080,1256
+offsets:1,1,1082,1258
+rotate:90
+door
+bounds:1264,96,71,1090
+wall
+bounds:2,2,102,1260
+offsets:1,1,104,1262
+rotate:90

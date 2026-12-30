@@ -1,0 +1,13 @@
+Slot 6,1_Keo Con Cho.png
+size:300,180
+filter:Linear,Linear
+pma:false
+dog_bark1
+bounds:2,2,176,218
+rotate:90
+dog_bark_fx
+bounds:222,100,73,78
+offsets:1,1,75,80
+dog_bark_mouth
+bounds:222,76,33,22
+offsets:1,1,35,24

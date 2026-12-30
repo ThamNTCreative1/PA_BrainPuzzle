@@ -1,0 +1,22 @@
+Slot 6_Tap Cua So.png
+size:936,184
+filter:Linear,Linear
+pma:false
+dog_bark
+bounds:832,58,99,122
+offsets:1,1,101,124
+window_door_closed_L
+bounds:2,2,178,257
+offsets:1,1,180,259
+rotate:90
+window_door_closed_R
+bounds:261,2,178,257
+offsets:1,1,180,259
+rotate:90
+window_door_opened_L
+bounds:520,14,82,309
+offsets:1,1,84,311
+rotate:90
+window_door_opened_R
+bounds:520,98,82,310
+rotate:90

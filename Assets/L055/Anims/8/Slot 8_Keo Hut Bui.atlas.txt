@@ -1,0 +1,7 @@
+Slot 8_Keo Hut Bui.png
+size:144,124
+filter:Linear,Linear
+pma:false
+roomba
+bounds:2,2,139,120
+offsets:1,1,141,122
