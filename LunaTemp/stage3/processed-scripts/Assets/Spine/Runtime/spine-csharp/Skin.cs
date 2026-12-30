@@ -192,11 +192,11 @@ namespace Spine {
 		class SkinKeyComparer : IEqualityComparer<SkinKey> {
 			internal static readonly SkinKeyComparer Instance = new SkinKeyComparer();
 
-			bool IEqualityComparer<SkinKey>.Equals (SkinKey e1, SkinKey e2) {
+			bool IEqualityComparer<SkinKey>.Equals ([Bridge.Ref] SkinKey e1, [Bridge.Ref] SkinKey e2) {
 				return e1.slotIndex == e2.slotIndex && string.Equals(e1.name, e2.name, StringComparison.Ordinal);
 			}
 
-			int IEqualityComparer<SkinKey>.GetHashCode (SkinKey e) {
+			int IEqualityComparer<SkinKey>.GetHashCode ([Bridge.Ref] SkinKey e) {
 				return e.hashCode;
 			}
 		}

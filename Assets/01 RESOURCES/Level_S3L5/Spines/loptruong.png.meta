@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 8d1047c1c7bbef446b31a04a2c20f046
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3630607106122468352
+    second: loptruong_0
+  - first:
+      213: -3130633583917855803
+    second: loptruong_1
+  - first:
+      213: 1712541831882304377
+    second: loptruong_2
+  - first:
+      213: 2213434171427767773
+    second: loptruong_3
+  - first:
+      213: -4925215926061807896
+    second: loptruong_4
+  - first:
+      213: -1020055405568680764
+    second: loptruong_5
+  - first:
+      213: 9122734961926662029
+    second: loptruong_6
+  - first:
+      213: 908363568663052361
+    second: loptruong_7
+  - first:
+      213: 8609315164145829702
+    second: loptruong_8
+  - first:
+      213: 1703186211447472342
+    second: loptruong_9
+  - first:
+      213: -2333619032605358776
+    second: loptruong_10
+  - first:
+      213: 2514479444183856892
+    second: loptruong_11
+  - first:
+      213: -2845336732746470608
+    second: loptruong_12
+  - first:
+      213: 4447818449123445144
+    second: loptruong_13
+  - first:
+      213: -4836549824718686796
+    second: loptruong_14
+  - first:
+      213: -7655686139495859629
+    second: loptruong_15
+  - first:
+      213: 8947159578438600548
+    second: loptruong_16
+  - first:
+      213: 2354656391370266529
+    second: loptruong_17
+  - first:
+      213: 6294088130867273903
+    second: loptruong_18
+  - first:
+      213: -3675398801632995649
+    second: loptruong_19
+  - first:
+      213: -4964581436938048348
+    second: loptruong_20
+  - first:
+      213: 7825860578724570351
+    second: loptruong_21
+  - first:
+      213: -2553917176110570404
+    second: loptruong_22
+  - first:
+      213: -5873548319685030029
+    second: loptruong_23
+  - first:
+      213: -1204250523322401821
+    second: loptruong_24
+  - first:
+      213: 2814938348649111649
+    second: loptruong_25
+  - first:
+      213: 587967105641330161
+    second: loptruong_26
+  - first:
+      213: 6735057143564363464
+    second: loptruong_27
+  - first:
+      213: 5836784551543941515
+    second: loptruong_28
+  - first:
+      213: -7171767986847627770
+    second: loptruong_29
+  - first:
+      213: -7512516971380317353
+    second: loptruong_30
+  - first:
+      213: -794223915019102585
+    second: loptruong_31
+  - first:
+      213: -9223269336866510921
+    second: loptruong_32
+  - first:
+      213: 8948914968819168525
+    second: loptruong_33
+  - first:
+      213: -2228999540022907754
+    second: loptruong_34
+  - first:
+      213: -7894732626217445116
+    second: loptruong_35
+  - first:
+      213: -6891098356159109062
+    second: loptruong_36
+  - first:
+      213: 2805596716618759974
+    second: loptruong_37
+  - first:
+      213: 6527837263917796381
+    second: loptruong_38
+  - first:
+      213: 7726772703556746956
+    second: loptruong_39
+  - first:
+      213: 6075848518379728832
+    second: loptruong_40
+  - first:
+      213: 4795424420250626564
+    second: loptruong_41
+  - first:
+      213: 5526791516066397869
+    second: loptruong_42
+  - first:
+      213: -6011777402252982022
+    second: loptruong_43
+  - first:
+      213: 7582491811493156745
+    second: loptruong_44
+  - first:
+      213: -8591145370665055492
+    second: loptruong_45
+  - first:
+      213: -5944310576144975873
+    second: loptruong_46
+  - first:
+      213: -7300523820133019957
+    second: loptruong_47
+  - first:
+      213: -3570386739939169275
+    second: loptruong_48
+  - first:
+      213: 1077133840854401294
+    second: loptruong_49
+  - first:
+      213: 1990083925550064451
+    second: loptruong_50
+  - first:
+      213: -1855344139289683481
+    second: loptruong_51
+  - first:
+      213: -4761592856853636047
+    second: loptruong_52
+  - first:
+      213: -3678736586962186069
+    second: loptruong_53
+  - first:
+      213: 6512087322576033873
+    second: loptruong_54
+  - first:
+      213: 4858646952309838195
+    second: loptruong_55
+  - first:
+      213: -6327620849681706032
+    second: loptruong_56
+  - first:
+      213: 4956249269111200551
+    second: loptruong_57
+  - first:
+      213: -4712467754963509080
+    second: loptruong_58
+  - first:
+      213: 8709200622963800900
+    second: loptruong_59
+  - first:
+      213: -8632061463149647516
+    second: loptruong_60
+  - first:
+      213: 5312386945953925665
+    second: loptruong_61
+  - first:
+      213: -120044268397566172
+    second: loptruong_62
+  - first:
+      213: -5616834734956153051
+    second: loptruong_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: loptruong_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 725
+        width: 324
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004bf80a21e7d9dc0800000000000000
+      internalID: -3630607106122468352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_1
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 720
+        width: 321
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb0bac9751cd84d0800000000000000
+      internalID: -3130633583917855803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_2
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 845
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b675009bb24c710800000000000000
+      internalID: 1712541831882304377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_3
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 845
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5c9a1d6a2b7be10800000000000000
+      internalID: 2213434171427767773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_4
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 798
+        width: 120
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e64dfcc53e16abb0800000000000000
+      internalID: -4925215926061807896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_5
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 797
+        width: 108
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc9cdb530908d1f0800000000000000
+      internalID: -1020055405568680764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_6
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 797
+        width: 78
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87eca11d177a9e70800000000000000
+      internalID: 9122734961926662029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_7
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 852
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940411d5ad72b9c00800000000000000
+      internalID: 908363568663052361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_8
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 790
+        width: 52
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647cb46178e6a7770800000000000000
+      internalID: 8609315164145829702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_9
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 811
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d08bafd5dee2a710800000000000000
+      internalID: 1703186211447472342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_10
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 811
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84587789ad15d9fd0800000000000000
+      internalID: -2333619032605358776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_11
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 766
+        width: 33
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6b9917bb935e220800000000000000
+      internalID: 2514479444183856892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_12
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 801
+        width: 93
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ba64a11555388d0800000000000000
+      internalID: -2845336732746470608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_13
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 717
+        width: 198
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8998e6d5053d9bd30800000000000000
+      internalID: 4447818449123445144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_14
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 822
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b53a2f3f8f11ecb0800000000000000
+      internalID: -4836549824718686796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_15
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 711
+        width: 114
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ab777840a81c590800000000000000
+      internalID: -7655686139495859629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_16
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 687
+        width: 114
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46701958b32ba2c70800000000000000
+      internalID: 8947159578438600548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_17
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 734
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a75abf238b6da020800000000000000
+      internalID: 2354656391370266529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_18
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 711
+        width: 120
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0a859bec7195750800000000000000
+      internalID: 6294088130867273903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_19
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 721
+        width: 122
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6d4c4534c5efcc0800000000000000
+      internalID: -3675398801632995649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_20
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 721
+        width: 96
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac2fc09c734a1bb0800000000000000
+      internalID: -4964581436938048348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_21
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 721
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe46c90bbba0b9c60800000000000000
+      internalID: 7825860578724570351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_22
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 696
+        width: 109
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54292c0cd9ae8cd0800000000000000
+      internalID: -2553917176110570404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_23
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 601
+        width: 68
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fc4123ce6fc7ea0800000000000000
+      internalID: -5873548319685030029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_24
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 0
+        width: 196
+        height: 718
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb3ac88784a94fe0800000000000000
+      internalID: -1204250523322401821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_25
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 0
+        width: 184
+        height: 718
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160eadf838ba01720800000000000000
+      internalID: 2814938348649111649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_26
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 0
+        width: 151
+        height: 718
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5bd57a7f0e82800800000000000000
+      internalID: 587967105641330161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_27
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 626
+        width: 110
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c66c18c9cab77d50800000000000000
+      internalID: 6735057143564363464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_28
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 637
+        width: 107
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89a34100ac600150800000000000000
+      internalID: 5836784551543941515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_29
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 581
+        width: 88
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606cd6c7303c87c90800000000000000
+      internalID: -7171767986847627770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_30
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 692
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75368c71e9d2eb790800000000000000
+      internalID: -7512516971380317353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_31
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 591
+        width: 114
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7869a29ae895af4f0800000000000000
+      internalID: -794223915019102585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_32
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 591
+        width: 109
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7a154b76d500080800000000000000
+      internalID: -9223269336866510921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 315
+        height: 664
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0574a130cee03c70800000000000000
+      internalID: 8948914968819168525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_34
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 582
+        width: 57
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cec646ab00111e0800000000000000
+      internalID: -2228999540022907754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_35
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 462
+        width: 120
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4095f992186407290800000000000000
+      internalID: -7894732626217445116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_36
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 619
+        width: 42
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38abd04e86ed50a0800000000000000
+      internalID: -6891098356159109062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_37
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 652
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f301d595b7fe620800000000000000
+      internalID: 2805596716618759974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_38
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 646
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cc063d769879a50800000000000000
+      internalID: 6527837263917796381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_39
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 656
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce3fafe5d20b3b60800000000000000
+      internalID: 7726772703556746956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_40
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 455
+        width: 172
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf6b174900c15450800000000000000
+      internalID: 6075848518379728832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_41
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 455
+        width: 144
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40aa54c5a15cc8240800000000000000
+      internalID: 4795424420250626564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_42
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 439
+        width: 89
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daeb7c60a9b13bc40800000000000000
+      internalID: 5526791516066397869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_43
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 556
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af88dfded40e19ca0800000000000000
+      internalID: -6011777402252982022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_44
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 337
+        width: 133
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9879b58f02c6a3960800000000000000
+      internalID: 7582491811493156745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_45
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 532
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa84cf9dce16c880800000000000000
+      internalID: -8591145370665055492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_46
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 433
+        width: 42
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7f74a7601918da0800000000000000
+      internalID: -5944310576144975873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_47
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 433
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce81b2f3445faa90800000000000000
+      internalID: -7300523820133019957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_48
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 349
+        width: 218
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c292f3d20737ec0800000000000000
+      internalID: -3570386739939169275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_49
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 444
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01cda7758fb2fe00800000000000000
+      internalID: 1077133840854401294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_50
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 3
+        width: 170
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34360af49c23e9b10800000000000000
+      internalID: 1990083925550064451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_51
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 374
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e91989d55e7046e0800000000000000
+      internalID: -1855344139289683481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_52
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 351
+        width: 125
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c9332568c6bedb0800000000000000
+      internalID: -4761592856853636047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_53
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 386
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0d2ef909082fcc0800000000000000
+      internalID: -3678736586962186069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_54
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 337
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1581878dae49f5a50800000000000000
+      internalID: 6512087322576033873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_55
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 362
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371567139a16d6340800000000000000
+      internalID: 4858646952309838195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_56
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 1
+        width: 243
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3dd55cc56cf28a0800000000000000
+      internalID: -6327620849681706032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_57
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 1
+        width: 117
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b99af637228c440800000000000000
+      internalID: 4956249269111200551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_58
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 222
+        width: 164
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0eae96b83f99eb0800000000000000
+      internalID: -4712467754963509080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_59
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 5
+        width: 126
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b3e51c2db4dd870800000000000000
+      internalID: 8709200622963800900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_60
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 114
+        width: 54
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46960a975d1c43880800000000000000
+      internalID: -8632061463149647516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_61
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 184
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a8107f7c369b940800000000000000
+      internalID: 5312386945953925665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_62
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 1
+        width: 68
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42767d8bf54855ef0800000000000000
+      internalID: -120044268397566172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: loptruong_63
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 184
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527fcdc519efc02b0800000000000000
+      internalID: -5616834734956153051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      loptruong_0: -3630607106122468352
+      loptruong_1: -3130633583917855803
+      loptruong_10: -2333619032605358776
+      loptruong_11: 2514479444183856892
+      loptruong_12: -2845336732746470608
+      loptruong_13: 4447818449123445144
+      loptruong_14: -4836549824718686796
+      loptruong_15: -7655686139495859629
+      loptruong_16: 8947159578438600548
+      loptruong_17: 2354656391370266529
+      loptruong_18: 6294088130867273903
+      loptruong_19: -3675398801632995649
+      loptruong_2: 1712541831882304377
+      loptruong_20: -4964581436938048348
+      loptruong_21: 7825860578724570351
+      loptruong_22: -2553917176110570404
+      loptruong_23: -5873548319685030029
+      loptruong_24: -1204250523322401821
+      loptruong_25: 2814938348649111649
+      loptruong_26: 587967105641330161
+      loptruong_27: 6735057143564363464
+      loptruong_28: 5836784551543941515
+      loptruong_29: -7171767986847627770
+      loptruong_3: 2213434171427767773
+      loptruong_30: -7512516971380317353
+      loptruong_31: -794223915019102585
+      loptruong_32: -9223269336866510921
+      loptruong_33: 8948914968819168525
+      loptruong_34: -2228999540022907754
+      loptruong_35: -7894732626217445116
+      loptruong_36: -6891098356159109062
+      loptruong_37: 2805596716618759974
+      loptruong_38: 6527837263917796381
+      loptruong_39: 7726772703556746956
+      loptruong_4: -4925215926061807896
+      loptruong_40: 6075848518379728832
+      loptruong_41: 4795424420250626564
+      loptruong_42: 5526791516066397869
+      loptruong_43: -6011777402252982022
+      loptruong_44: 7582491811493156745
+      loptruong_45: -8591145370665055492
+      loptruong_46: -5944310576144975873
+      loptruong_47: -7300523820133019957
+      loptruong_48: -3570386739939169275
+      loptruong_49: 1077133840854401294
+      loptruong_5: -1020055405568680764
+      loptruong_50: 1990083925550064451
+      loptruong_51: -1855344139289683481
+      loptruong_52: -4761592856853636047
+      loptruong_53: -3678736586962186069
+      loptruong_54: 6512087322576033873
+      loptruong_55: 4858646952309838195
+      loptruong_56: -6327620849681706032
+      loptruong_57: 4956249269111200551
+      loptruong_58: -4712467754963509080
+      loptruong_59: 8709200622963800900
+      loptruong_6: 9122734961926662029
+      loptruong_60: -8632061463149647516
+      loptruong_61: 5312386945953925665
+      loptruong_62: -120044268397566172
+      loptruong_63: -5616834734956153051
+      loptruong_7: 908363568663052361
+      loptruong_8: 8609315164145829702
+      loptruong_9: 1703186211447472342
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

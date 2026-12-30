@@ -275,7 +275,7 @@ namespace Spine.Unity {
 				ClearClipInfosForLayers();
 			}
 
-			private bool ApplyAnimation (Skeleton skeleton, AnimatorClipInfo info, AnimatorStateInfo stateInfo,
+			private bool ApplyAnimation (Skeleton skeleton, [Bridge.Ref] AnimatorClipInfo info, AnimatorStateInfo stateInfo,
 										int layerIndex, float layerWeight, MixBlend layerBlendMode,
 										bool useCustomClipWeight = false, float customClipWeight = 1.0f) {
 				float weight = info.weight * layerWeight;
@@ -296,7 +296,7 @@ namespace Spine.Unity {
 			}
 
 			private bool ApplyInterruptionAnimation (Skeleton skeleton,
-				bool interpolateWeightTo1, AnimatorClipInfo info, AnimatorStateInfo stateInfo,
+				bool interpolateWeightTo1, [Bridge.Ref] AnimatorClipInfo info, AnimatorStateInfo stateInfo,
 				int layerIndex, float layerWeight, MixBlend layerBlendMode, float interruptingClipTimeAddition,
 				bool useCustomClipWeight = false, float customClipWeight = 1.0f) {
 

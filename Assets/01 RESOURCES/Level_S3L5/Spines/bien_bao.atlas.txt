@@ -1,0 +1,10 @@
+bien_bao.png
+size:160,329
+filter:Linear,Linear
+pma:false
+fx_no
+bounds:2,218,137,109
+offsets:12,12,156,132
+prohibition sign
+bounds:2,2,156,214
+offsets:4,4,164,222

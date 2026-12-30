@@ -195,7 +195,7 @@ namespace Spine.Unity {
 			public string slotName;
 			public Material material;
 
-			public bool Equals (SlotMaterialOverride other) {
+			public bool Equals ([Bridge.Ref] SlotMaterialOverride other) {
 				return overrideDisabled == other.overrideDisabled && slotName == other.slotName && material == other.material;
 			}
 		}
@@ -206,7 +206,7 @@ namespace Spine.Unity {
 			public Material originalMaterial;
 			public Material replacementMaterial;
 
-			public bool Equals (AtlasMaterialOverride other) {
+			public bool Equals ([Bridge.Ref] AtlasMaterialOverride other) {
 				return overrideDisabled == other.overrideDisabled && originalMaterial == other.originalMaterial && replacementMaterial == other.replacementMaterial;
 			}
 		}

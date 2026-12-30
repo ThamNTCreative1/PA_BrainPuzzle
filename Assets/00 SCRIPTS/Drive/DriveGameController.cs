@@ -380,6 +380,11 @@ public class DriveGameController : LevelGameBase
         else m.Target.DOAnchorPos(m.To, m.Duration).SetEase(m.Ease);
     }
 
+    protected static void MoveTo(RectTransform target, [Bridge.Ref] Vector2 to, float duration)
+    {
+        Move(new DriveMove { Target = target, To = to, Duration = duration });
+    }
+
     protected void Delayed(float delay, System.Action action)
     {
         if (delay <= 0f) action();
@@ -478,11 +483,12 @@ public class DriveGameController : LevelGameBase
                 .SetLoops(-1, LoopType.Restart);
             return;
         }
-        Vector3 to = step.Target.position;
+        // Lấy vị trí sống mỗi frame: xoay màn hình giữa chừng tay vẫn chỉ đúng chỗ
+        Transform target = step.Target;
         handSeq = DOTween.Sequence()
             .AppendCallback(() => { Hand.position = drag.position; Hand.localScale = Vector3.one; })
             .Append(Hand.DOScale(0.8f, 0.3f))
-            .Append(Hand.DOMove(to, 1f).SetEase(Ease.InOutSine))
+            .Append(DOVirtual.Float(0f, 1f, 1f, t => Hand.position = Vector3.Lerp(drag.position, target.position, t)).SetEase(Ease.InOutSine))
             .Append(Hand.DOScale(1f, 0.2f))
             .AppendInterval(0.4f)
             .SetLoops(-1, LoopType.Restart);

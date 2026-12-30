@@ -177,7 +177,7 @@ namespace Spine.Unity {
 			}
 		}
 
-		void UpdateToMeshScaleAndOffset (MeshGeneratorBuffers ignoredParameter) {
+		void UpdateToMeshScaleAndOffset ([Bridge.Ref] MeshGeneratorBuffers ignoredParameter) {
 			if (skeletonGraphic == null) return;
 
 			positionScale = skeletonGraphic.MeshScale;

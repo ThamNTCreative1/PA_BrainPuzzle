@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: 0e626b7a8addb444184b10a264dc13af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6408846903061350470
+    second: xo_nuoc_0
+  - first:
+      213: 4516777797246349388
+    second: xo_nuoc_1
+  - first:
+      213: -2670354156183114330
+    second: xo_nuoc_2
+  - first:
+      213: -3147153356481010796
+    second: xo_nuoc_3
+  - first:
+      213: -351456048195842461
+    second: xo_nuoc_4
+  - first:
+      213: 4317536587463733713
+    second: xo_nuoc_5
+  - first:
+      213: 6235522447277576226
+    second: xo_nuoc_6
+  - first:
+      213: -1544754578770849191
+    second: xo_nuoc_7
+  - first:
+      213: 7868482544692565677
+    second: xo_nuoc_8
+  - first:
+      213: 1457008841703324211
+    second: xo_nuoc_9
+  - first:
+      213: 3186418000384735092
+    second: xo_nuoc_10
+  - first:
+      213: -2670269901459921421
+    second: xo_nuoc_11
+  - first:
+      213: 5540477927343953956
+    second: xo_nuoc_12
+  - first:
+      213: -1950771671572981168
+    second: xo_nuoc_13
+  - first:
+      213: 5969943964151230377
+    second: xo_nuoc_14
+  - first:
+      213: 6125399763849551221
+    second: xo_nuoc_15
+  - first:
+      213: -7469781194680062219
+    second: xo_nuoc_16
+  - first:
+      213: 5383625627964504369
+    second: xo_nuoc_17
+  - first:
+      213: -790432721270573365
+    second: xo_nuoc_18
+  - first:
+      213: 16059107265184164
+    second: xo_nuoc_19
+  - first:
+      213: -8458440466335082009
+    second: xo_nuoc_20
+  - first:
+      213: -8385121606660453666
+    second: xo_nuoc_21
+  - first:
+      213: 5248665935519952419
+    second: xo_nuoc_22
+  - first:
+      213: 549418014672373382
+    second: xo_nuoc_23
+  - first:
+      213: 753072325331041239
+    second: xo_nuoc_24
+  - first:
+      213: 5694053221247962456
+    second: xo_nuoc_25
+  - first:
+      213: -4143701831009295318
+    second: xo_nuoc_26
+  - first:
+      213: -2522778795059508010
+    second: xo_nuoc_27
+  - first:
+      213: -5033491555580814864
+    second: xo_nuoc_28
+  - first:
+      213: 8215261721535774911
+    second: xo_nuoc_29
+  - first:
+      213: -8869490594741830700
+    second: xo_nuoc_30
+  - first:
+      213: 9090035783542740811
+    second: xo_nuoc_31
+  - first:
+      213: -7831252157970242406
+    second: xo_nuoc_32
+  - first:
+      213: -4278218383612089109
+    second: xo_nuoc_33
+  - first:
+      213: -321359011602427584
+    second: xo_nuoc_34
+  - first:
+      213: -1454410006570290727
+    second: xo_nuoc_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: xo_nuoc_0
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 647
+        width: 421
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab77a2b72b33f07a0800000000000000
+      internalID: -6408846903061350470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_1
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 796
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c407d36c971deae30800000000000000
+      internalID: 4516777797246349388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_2
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 647
+        width: 200
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ada7380b0ff0fad0800000000000000
+      internalID: -2670354156183114330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_3
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 394
+        width: 150
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493654552b01354d0800000000000000
+      internalID: -3147153356481010796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 695
+        width: 52
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ecf1516906f1bf0800000000000000
+      internalID: -351456048195842461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_5
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 647
+        width: 174
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d13788a6a8faeb30800000000000000
+      internalID: 4317536587463733713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_6
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 667
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22054fae0a6098650800000000000000
+      internalID: 6235522447277576226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_7
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 226
+        width: 151
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952943325edef8ae0800000000000000
+      internalID: -1544754578770849191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_8
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 226
+        width: 151
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da613c57f27723d60800000000000000
+      internalID: 7868482544692565677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_9
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 423
+        width: 65
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a745c62d5583410800000000000000
+      internalID: 1457008841703324211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_10
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 479
+        width: 421
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477b7daf94e683c20800000000000000
+      internalID: 3186418000384735092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_11
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 628
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5601d1cab41fad0800000000000000
+      internalID: -2670269901459921421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 499
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4289a39f15bb3ec40800000000000000
+      internalID: 5540477927343953956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_13
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 499
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a5ff510877de4e0800000000000000
+      internalID: -1950771671572981168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_14
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 527
+        width: 53
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afa830c76089d250800000000000000
+      internalID: 5969943964151230377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_15
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 355
+        width: 41
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d9387a1aac10550800000000000000
+      internalID: 6125399763849551221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_16
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 423
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fea33d7491065890800000000000000
+      internalID: -7469781194680062219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_17
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 423
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13973862cfa76ba40800000000000000
+      internalID: 5383625627964504369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_18
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 58
+        width: 150
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc672ddb0a1d705f0800000000000000
+      internalID: -790432721270573365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_19
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 199
+        width: 120
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a183f74cad093000800000000000000
+      internalID: 16059107265184164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_20
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 331
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9de4ae5359d9a80800000000000000
+      internalID: -8458440466335082009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_21
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 338
+        width: 23
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda0d84335012ab80800000000000000
+      internalID: -8385121606660453666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_22
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 170
+        width: 421
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e2c571cd107d840800000000000000
+      internalID: 5248665935519952419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_23
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 319
+        width: 42
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6864fbdf5ccef9700800000000000000
+      internalID: 549418014672373382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_24
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 170
+        width: 23
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbb8893a43737a00800000000000000
+      internalID: 753072325331041239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_25
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 170
+        width: 23
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d47a08c37550f40800000000000000
+      internalID: 5694053221247962456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_26
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 169
+        width: 41
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a242e83932d9e76c0800000000000000
+      internalID: -4143701831009295318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_27
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 218
+        width: 53
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc07995d0a4dfcd0800000000000000
+      internalID: -2522778795059508010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_28
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 151
+        width: 43
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f95da94912752ab0800000000000000
+      internalID: -5033491555580814864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_29
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 169
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb001096209720270800000000000000
+      internalID: 8215261721535774911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_30
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 151
+        width: 42
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbbeb1fb4d39e480800000000000000
+      internalID: -8869490594741830700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_31
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 50
+        width: 52
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4797a1526b462e70800000000000000
+      internalID: 9090035783542740811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_32
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 2
+        width: 421
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a942ca177adc15390800000000000000
+      internalID: -7831252157970242406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_33
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 2
+        width: 23
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec614d0c07b0a4c0800000000000000
+      internalID: -4278218383612089109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_34
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 50
+        width: 53
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041111c7ead4a8bf0800000000000000
+      internalID: -321359011602427584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: xo_nuoc_35
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 2
+        width: 421
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1ba980ec5e0dbe0800000000000000
+      internalID: -1454410006570290727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      xo_nuoc_0: -6408846903061350470
+      xo_nuoc_1: 4516777797246349388
+      xo_nuoc_10: 3186418000384735092
+      xo_nuoc_11: -2670269901459921421
+      xo_nuoc_12: 5540477927343953956
+      xo_nuoc_13: -1950771671572981168
+      xo_nuoc_14: 5969943964151230377
+      xo_nuoc_15: 6125399763849551221
+      xo_nuoc_16: -7469781194680062219
+      xo_nuoc_17: 5383625627964504369
+      xo_nuoc_18: -790432721270573365
+      xo_nuoc_19: 16059107265184164
+      xo_nuoc_2: -2670354156183114330
+      xo_nuoc_20: -8458440466335082009
+      xo_nuoc_21: -8385121606660453666
+      xo_nuoc_22: 5248665935519952419
+      xo_nuoc_23: 549418014672373382
+      xo_nuoc_24: 753072325331041239
+      xo_nuoc_25: 5694053221247962456
+      xo_nuoc_26: -4143701831009295318
+      xo_nuoc_27: -2522778795059508010
+      xo_nuoc_28: -5033491555580814864
+      xo_nuoc_29: 8215261721535774911
+      xo_nuoc_3: -3147153356481010796
+      xo_nuoc_30: -8869490594741830700
+      xo_nuoc_31: 9090035783542740811
+      xo_nuoc_32: -7831252157970242406
+      xo_nuoc_33: -4278218383612089109
+      xo_nuoc_34: -321359011602427584
+      xo_nuoc_35: -1454410006570290727
+      xo_nuoc_4: -351456048195842461
+      xo_nuoc_5: 4317536587463733713
+      xo_nuoc_6: 6235522447277576226
+      xo_nuoc_7: -1544754578770849191
+      xo_nuoc_8: 7868482544692565677
+      xo_nuoc_9: 1457008841703324211
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

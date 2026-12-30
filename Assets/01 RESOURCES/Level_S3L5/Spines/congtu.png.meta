@@ -1,0 +1,1352 @@
+fileFormatVersion: 2
+guid: 3944fe651c489be4bae47383b8cfcb07
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1583882778909773416
+    second: congtu_0
+  - first:
+      213: 504102179577751359
+    second: congtu_1
+  - first:
+      213: -6465647185660359566
+    second: congtu_2
+  - first:
+      213: 1397752658888933652
+    second: congtu_3
+  - first:
+      213: 3914770391306378280
+    second: congtu_4
+  - first:
+      213: -4124103292075158716
+    second: congtu_5
+  - first:
+      213: 8283559932765392916
+    second: congtu_6
+  - first:
+      213: 8117554694014676605
+    second: congtu_7
+  - first:
+      213: -2463547604954064982
+    second: congtu_8
+  - first:
+      213: 8204729564684210710
+    second: congtu_9
+  - first:
+      213: 4917405194585693430
+    second: congtu_10
+  - first:
+      213: 4385912359375535174
+    second: congtu_11
+  - first:
+      213: -8162350007678877013
+    second: congtu_12
+  - first:
+      213: -2002237306688138104
+    second: congtu_13
+  - first:
+      213: -819961646626323587
+    second: congtu_14
+  - first:
+      213: -8527507168878791534
+    second: congtu_15
+  - first:
+      213: 2274436416359615756
+    second: congtu_16
+  - first:
+      213: 2371674192280821074
+    second: congtu_17
+  - first:
+      213: -7607470413474090397
+    second: congtu_18
+  - first:
+      213: 4412258010164118320
+    second: congtu_19
+  - first:
+      213: 7529320174808248624
+    second: congtu_20
+  - first:
+      213: 6937410752578575933
+    second: congtu_21
+  - first:
+      213: -1185541498920773974
+    second: congtu_22
+  - first:
+      213: 8983250107096952141
+    second: congtu_23
+  - first:
+      213: -8326194640778379327
+    second: congtu_24
+  - first:
+      213: -7944164515631968021
+    second: congtu_25
+  - first:
+      213: 4166922098984583698
+    second: congtu_26
+  - first:
+      213: 1763859494473251580
+    second: congtu_27
+  - first:
+      213: -5892205298781773219
+    second: congtu_28
+  - first:
+      213: -7784506960908695166
+    second: congtu_29
+  - first:
+      213: 2961799694957618904
+    second: congtu_30
+  - first:
+      213: 94203748560337200
+    second: congtu_31
+  - first:
+      213: -3665086783316575685
+    second: congtu_32
+  - first:
+      213: 6118975324811847440
+    second: congtu_33
+  - first:
+      213: 2009143012823145423
+    second: congtu_34
+  - first:
+      213: -6000711935243084101
+    second: congtu_35
+  - first:
+      213: 553315872879513456
+    second: congtu_36
+  - first:
+      213: -1303360270347997494
+    second: congtu_37
+  - first:
+      213: -5087670634103455085
+    second: congtu_38
+  - first:
+      213: -862994306772453384
+    second: congtu_39
+  - first:
+      213: -7504784043967309455
+    second: congtu_40
+  - first:
+      213: 8879798758603898790
+    second: congtu_41
+  - first:
+      213: -1579995494893572859
+    second: congtu_42
+  - first:
+      213: -2402819320142410001
+    second: congtu_43
+  - first:
+      213: -366876466691851619
+    second: congtu_44
+  - first:
+      213: -1622586807953885772
+    second: congtu_45
+  - first:
+      213: -352011497498747734
+    second: congtu_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: congtu_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 643
+        width: 186
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e86c2eef41bf510800000000000000
+      internalID: 1583882778909773416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_1
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 632
+        width: 319
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f376b30f24eeef600800000000000000
+      internalID: 504102179577751359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_2
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 856
+        width: 212
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27cc5bf14286546a0800000000000000
+      internalID: -6465647185660359566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_3
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 853
+        width: 219
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411ceec33a0d56310800000000000000
+      internalID: 1397752658888933652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_4
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 852
+        width: 216
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c9807fdee045630800000000000000
+      internalID: 3914770391306378280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_5
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 844
+        width: 216
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44357d208ed34c6c0800000000000000
+      internalID: -4124103292075158716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_6
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 814
+        width: 210
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410d324eedd15f270800000000000000
+      internalID: 8283559932765392916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_7
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 809
+        width: 165
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7eac8d4cf857a070800000000000000
+      internalID: 8117554694014676605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_8
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 796
+        width: 163
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7d2777188bfcdd0800000000000000
+      internalID: -2463547604954064982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_9
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3
+        width: 154
+        height: 638
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612d52d811e0dd170800000000000000
+      internalID: 8204729564684210710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_10
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 544
+        width: 109
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcd0ff88f12e3440800000000000000
+      internalID: 4917405194585693430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_11
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 632
+        width: 172
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cf294ad04eddc30800000000000000
+      internalID: 4385912359375535174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_12
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 627
+        width: 175
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2c4ebf9e189be80800000000000000
+      internalID: -8162350007678877013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_13
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 626
+        width: 162
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88491d227cf9634e0800000000000000
+      internalID: -2002237306688138104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_14
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 602
+        width: 174
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73c46b0a39ee94f0800000000000000
+      internalID: -819961646626323587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_15
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 599
+        width: 165
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294f16b196538a980800000000000000
+      internalID: -8527507168878791534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_16
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 588
+        width: 161
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dc355cedb609f10800000000000000
+      internalID: 2274436416359615756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_17
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 569
+        width: 234
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d1cd9bc11e9e020800000000000000
+      internalID: 2371674192280821074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_18
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 544
+        width: 107
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362359d07f5dc6690800000000000000
+      internalID: -7607470413474090397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_19
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 595
+        width: 52
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0334439784d7b3d30800000000000000
+      internalID: 4412258010164118320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_20
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 534
+        width: 132
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031b0a39ec48d7860800000000000000
+      internalID: 7529320174808248624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_21
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 595
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3edb60d252a64060800000000000000
+      internalID: 6937410752578575933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_22
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 595
+        width: 71
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6d75ab94c1c8fe0800000000000000
+      internalID: -1185541498920773974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_23
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 303
+        width: 171
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4de00a806aeaac70800000000000000
+      internalID: 8983250107096952141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_24
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 428
+        width: 211
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfb4a9961a637c80800000000000000
+      internalID: -8326194640778379327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_25
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 424
+        width: 415
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be05e788678a0c190800000000000000
+      internalID: -7944164515631968021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_26
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 321
+        width: 59
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21283bc5291e3d930800000000000000
+      internalID: 4166922098984583698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_27
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 323
+        width: 79
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa37c96ddc7a7810800000000000000
+      internalID: 1763859494473251580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_28
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 321
+        width: 64
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52207ebf7eaa3ea0800000000000000
+      internalID: -5892205298781773219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_29
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 314
+        width: 329
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2894b73c920e7f390800000000000000
+      internalID: -7784506960908695166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_30
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 214
+        width: 172
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d62fc9512d6a1920800000000000000
+      internalID: 2961799694957618904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_31
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 213
+        width: 172
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039f2796fcdae4100800000000000000
+      internalID: 94203748560337200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_32
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 213
+        width: 161
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3abf613dfef22dc0800000000000000
+      internalID: -3665086783316575685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_33
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 210
+        width: 163
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0176ac063a7fae450800000000000000
+      internalID: 6118975324811847440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_34
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 418
+        width: 105
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb184edce8e1eb10800000000000000
+      internalID: 2009143012823145423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_35
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 0
+        width: 319
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe936cb94039bca0800000000000000
+      internalID: -6000711935243084101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_36
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 223
+        width: 51
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f8193dad5cda700800000000000000
+      internalID: 553315872879513456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_37
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 0
+        width: 167
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aceec875db889ede0800000000000000
+      internalID: -1303360270347997494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_38
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 224
+        width: 113
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392c3109386f469b0800000000000000
+      internalID: -5087670634103455085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_39
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 223
+        width: 138
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7b4a510470604f0800000000000000
+      internalID: -862994306772453384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_40
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 219
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1791f4f8ca6a9d790800000000000000
+      internalID: -7504784043967309455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_41
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 0
+        width: 157
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af3a8b7ce16b3b70800000000000000
+      internalID: 8879798758603898790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_42
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 0
+        width: 161
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50da624f77ab21ae0800000000000000
+      internalID: -1579995494893572859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_43
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 0
+        width: 176
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee477b1f8877aed0800000000000000
+      internalID: -2402819320142410001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_44
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 0
+        width: 160
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ab16e1cc798eaf0800000000000000
+      internalID: -366876466691851619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_45
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 0
+        width: 169
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b57cae15e96b79e0800000000000000
+      internalID: -1622586807953885772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: congtu_46
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 0
+        width: 125
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacdbb678676d1bf0800000000000000
+      internalID: -352011497498747734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      congtu_0: 1583882778909773416
+      congtu_1: 504102179577751359
+      congtu_10: 4917405194585693430
+      congtu_11: 4385912359375535174
+      congtu_12: -8162350007678877013
+      congtu_13: -2002237306688138104
+      congtu_14: -819961646626323587
+      congtu_15: -8527507168878791534
+      congtu_16: 2274436416359615756
+      congtu_17: 2371674192280821074
+      congtu_18: -7607470413474090397
+      congtu_19: 4412258010164118320
+      congtu_2: -6465647185660359566
+      congtu_20: 7529320174808248624
+      congtu_21: 6937410752578575933
+      congtu_22: -1185541498920773974
+      congtu_23: 8983250107096952141
+      congtu_24: -8326194640778379327
+      congtu_25: -7944164515631968021
+      congtu_26: 4166922098984583698
+      congtu_27: 1763859494473251580
+      congtu_28: -5892205298781773219
+      congtu_29: -7784506960908695166
+      congtu_3: 1397752658888933652
+      congtu_30: 2961799694957618904
+      congtu_31: 94203748560337200
+      congtu_32: -3665086783316575685
+      congtu_33: 6118975324811847440
+      congtu_34: 2009143012823145423
+      congtu_35: -6000711935243084101
+      congtu_36: 553315872879513456
+      congtu_37: -1303360270347997494
+      congtu_38: -5087670634103455085
+      congtu_39: -862994306772453384
+      congtu_4: 3914770391306378280
+      congtu_40: -7504784043967309455
+      congtu_41: 8879798758603898790
+      congtu_42: -1579995494893572859
+      congtu_43: -2402819320142410001
+      congtu_44: -366876466691851619
+      congtu_45: -1622586807953885772
+      congtu_46: -352011497498747734
+      congtu_5: -4124103292075158716
+      congtu_6: 8283559932765392916
+      congtu_7: 8117554694014676605
+      congtu_8: -2463547604954064982
+      congtu_9: 8204729564684210710
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
