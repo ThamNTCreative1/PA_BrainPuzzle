@@ -1,0 +1,11 @@
+BG.png
+size:1620,1084
+filter:Linear,Linear
+pma:true
+BG
+bounds:2,2,1080,1256
+offsets:1,1,1082,1258
+rotate:90
+tree
+bounds:1260,63,355,1019
+offsets:12,2,368,1022

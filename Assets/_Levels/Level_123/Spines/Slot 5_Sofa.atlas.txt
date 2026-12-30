@@ -1,0 +1,10 @@
+Slot 5_Sofa.png
+size:423,201
+filter:Linear,Linear
+pma:true
+ghost 4
+bounds:2,2,197,279
+rotate:90
+ghost_dismissed
+bounds:283,33,138,166
+offsets:15,24,155,191

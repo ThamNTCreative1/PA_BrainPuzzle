@@ -1,0 +1,11 @@
+Slot 3_Vien Gach.png
+size:519,142
+filter:Linear,Linear
+pma:true
+ghost_2
+bounds:2,15,347,125
+offsets:0,404,347,529
+ghost_dismissed
+bounds:351,2,138,166
+offsets:15,24,155,191
+rotate:90

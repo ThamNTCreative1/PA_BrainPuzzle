@@ -1,0 +1,7 @@
+BG_b.png
+size:315,229
+filter:Linear,Linear
+pma:true
+BG_b
+bounds:2,2,311,225
+offsets:1,1,313,227

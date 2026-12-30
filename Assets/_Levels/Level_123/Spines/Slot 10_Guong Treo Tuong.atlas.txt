@@ -1,0 +1,14 @@
+Slot 10_Guong Treo Tuong.png
+size:449,244
+filter:Linear,Linear
+pma:true
+ghost _10
+bounds:2,64,178,305
+rotate:90
+ghost_dismissed
+bounds:309,76,138,166
+offsets:15,24,155,191
+mirror_glass
+bounds:2,2,60,312
+offsets:1,1,62,314
+rotate:90

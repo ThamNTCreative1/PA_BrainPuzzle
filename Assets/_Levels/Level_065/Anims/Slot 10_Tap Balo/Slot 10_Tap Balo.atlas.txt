@@ -1,0 +1,19 @@
+Slot 10_Tap Balo.png
+size:512,156
+filter:Linear,Linear
+pma:true
+bag_closed
+bounds:2,2,150,222
+offsets:1,1,152,224
+rotate:90
+bag_opened
+bounds:226,2,150,221
+offsets:1,2,152,224
+rotate:90
+flashlight
+bounds:449,6,37,61
+offsets:1,1,39,63
+smoke_grenade
+bounds:449,69,83,58
+offsets:1,1,85,60
+rotate:90

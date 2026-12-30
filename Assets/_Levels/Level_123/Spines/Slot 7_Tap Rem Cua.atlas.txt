@@ -1,0 +1,13 @@
+Slot 7_Tap Rem Cua.png
+size:662,188
+filter:Linear,Linear
+pma:true
+curtain_closed
+bounds:310,9,177,210
+rotate:90
+ghost_8
+bounds:2,2,184,306
+rotate:90
+ghost_dismissed
+bounds:522,20,138,166
+offsets:15,24,155,191

@@ -1,0 +1,15 @@
+Slot 7.1_Tap Cua So.png
+size:549,375
+filter:Linear,Linear
+pma:true
+ghost_7
+bounds:2,2,252,371
+ghost_dismissed
+bounds:409,207,138,166
+offsets:15,24,155,191
+window_door
+bounds:256,158,151,215
+offsets:1,1,153,217
+window_door_R
+bounds:256,5,151,215
+rotate:90

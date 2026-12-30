@@ -1,0 +1,6 @@
+BG_f.png
+size:544,632
+filter:Linear,Linear
+pma:true
+BG_f
+bounds:2,2,540,628

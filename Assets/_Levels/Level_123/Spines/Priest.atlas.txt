@@ -1,0 +1,10 @@
+Priest.png
+size:466,278
+filter:Linear,Linear
+pma:true
+cross1
+bounds:411,190,53,86
+offsets:1,1,55,88
+priest
+bounds:2,2,274,407
+rotate:90

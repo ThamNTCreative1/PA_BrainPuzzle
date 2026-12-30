@@ -1,0 +1,23 @@
+Slot 2_Scissors.png
+size:754,273
+filter:Linear,Linear
+pma:true
+Scissors-1
+bounds:390,24,138,114
+offsets:1,1,140,116
+Scissors-2
+bounds:585,63,167,40
+offsets:2,1,170,42
+cut_b
+bounds:585,9,130,52
+cut_f
+bounds:530,2,136,53
+rotate:90
+ghost _5
+bounds:2,9,262,386
+rotate:90
+ghost_dismissed
+bounds:601,105,138,166
+offsets:15,24,155,191
+sofa
+bounds:390,140,209,131

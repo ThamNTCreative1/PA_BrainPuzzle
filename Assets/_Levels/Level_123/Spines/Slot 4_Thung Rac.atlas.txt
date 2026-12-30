@@ -1,0 +1,23 @@
+Slot 4_Thung Rac.png
+size:786,160
+filter:Linear,Linear
+pma:true
+ghost_3
+bounds:406,3,155,153
+rotate:90
+ghost_dismissed
+bounds:561,20,138,166
+offsets:15,24,155,191
+rotate:90
+trashbin_b
+bounds:2,2,156,205
+offsets:2,2,159,209
+rotate:90
+trashbin_f
+bounds:209,2,156,195
+offsets:2,1,159,198
+rotate:90
+trashbin_lid
+bounds:729,12,146,55
+offsets:1,1,148,57
+rotate:90

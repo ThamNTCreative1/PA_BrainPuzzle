@@ -1,0 +1,19 @@
+Slot 1_Khan Trai Ban.png
+size:578,196
+filter:Linear,Linear
+pma:true
+Table
+bounds:156,21,173,150
+rotate:90
+cloth_l
+bounds:448,99,95,128
+rotate:90
+cloth_r
+bounds:448,2,95,128
+rotate:90
+ghost_1
+bounds:2,6,188,152
+rotate:90
+ghost_dismissed
+bounds:308,28,138,166
+offsets:15,24,155,191

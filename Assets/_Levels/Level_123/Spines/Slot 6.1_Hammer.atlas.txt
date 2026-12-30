@@ -1,0 +1,31 @@
+Slot 6.1_Hammer.png
+size:723,310
+filter:Linear,Linear
+pma:true
+1
+bounds:660,2,43,30
+offsets:1,2,45,33
+2
+bounds:660,34,57,55
+offsets:1,1,59,57
+3
+bounds:660,91,71,61
+offsets:1,2,73,64
+rotate:90
+crack
+bounds:591,164,144,118
+offsets:0,0,145,118
+rotate:90
+ghost _9
+bounds:2,3,305,447
+rotate:90
+ghost_dismissed
+bounds:451,142,138,166
+offsets:15,24,155,191
+hammer
+bounds:594,29,133,64
+offsets:1,1,135,66
+rotate:90
+hole
+bounds:451,23,141,117
+offsets:0,0,144,117
